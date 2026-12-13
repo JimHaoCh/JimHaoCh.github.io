@@ -1,0 +1,157 @@
+{
+  "intro_zh": "百洑傳息實驗室（Bioflumen & Xensor Lab）由張鈞豪助理教授主持，隸屬國立陽明交通大學醫學生物技術暨檢驗學系，位於臺北陽明校區。我們從檢體處理與醫學檢驗問題出發，研究微流體、生物感測與體外診斷（IVD）。本頁協助有意參與大學專題或研究所研究的學生了解題目、準備研究洽詢，並查找適用的招生資訊。",
+  "intro_en": "Bioflumen & Xensor Lab is led by Assistant Professor Chun-Hao Chang in the Department of Biotechnology and Laboratory Science in Medicine at National Yang Ming Chiao Tung University (NYCU), Yang Ming campus, Taipei, Taiwan. Our research connects sample handling and laboratory diagnostic questions with microfluidics, biosensing and in vitro diagnostics (IVD). This guide helps prospective undergraduate and graduate researchers explore our work, prepare an inquiry and find the relevant admissions information.",
+  "fit_cards": [
+    {
+      "title_zh": "從檢體處理到晶片檢測",
+      "title_en": "From sample handling to chip-based testing",
+      "body_zh": "如何處理黏稠檢體，或把樣本中的微生物集中到可讀取的位置？主持人參與的既有研究包含聲學微流體痰液液化及離心式活菌檢測。具有醫技、生科或生醫背景的學生，可從檢體特性、對照設計與結果判讀切入，討論感興趣的研究問題。這些成果於本實驗室成立前完成。",
+      "body_en": "How can a viscous specimen be processed, or microorganisms concentrated for detection? Previous studies involving the PI include acoustic microfluidic sputum liquefaction and centrifugal detection of viable bacteria. Students with laboratory science, life science or biomedical backgrounds can use sample properties, controls and data interpretation to frame a research discussion. These studies were completed before this lab was established.",
+      "href": "./#research",
+      "label_zh": "閱讀既有研究與原始論文",
+      "label_en": "Explore previous studies and papers"
+    },
+    {
+      "title_zh": "微流體與微生物抗藥性",
+      "title_en": "Microfluidics and antimicrobial resistance",
+      "body_zh": "目前研究探索在微流體平台中觀察微生物對抗菌藥物的反應，並發展抗藥性相關基因的檢測方向。微生物學、分子生物學及醫學檢驗背景，可對應培養條件、檢測標的與驗證設計等問題。方法、設備配置與驗證範圍仍依研究進度調整。",
+      "body_en": "Current work explores microbial responses to antimicrobial agents in microfluidic platforms, alongside detection approaches for resistance-associated genes. Microbiology, molecular biology and laboratory science backgrounds connect with questions about culture conditions, detection targets and validation design. Methods, equipment configurations and validation scope continue to develop with the research.",
+      "href": "./#current-amr",
+      "label_zh": "了解進行中的抗藥性研究",
+      "label_en": "Read about current AMR research"
+    },
+    {
+      "title_zh": "晶片製作、訊號讀取與系統整合",
+      "title_en": "Chip fabrication, readout and system integration",
+      "body_zh": "如何將流道設計做成原型，再取得可以比較的量測資料？技術頁介紹雷射加工、微銑切、3D 列印與表面功能化。感測、訊號處理、機構或材料背景，可對應製作條件、量測介面及操作流程的研究問題。自動化二維掃描與 AI 分析目前列為規劃與評估方向，實際採用的工具依題目決定。",
+      "body_en": "How can a channel design become a prototype that produces comparable measurements? Our techniques page describes laser machining, micromilling, 3D printing and surface functionalization. Backgrounds in sensing, signal processing, mechanical design or materials connect with questions about fabrication, readout interfaces and operating workflows. Automated two-dimensional scanning and AI analysis are planned or being evaluated; tools are selected for each research question.",
+      "href": "techniques.html",
+      "label_zh": "查看製作與實驗技術",
+      "label_en": "Explore fabrication and experimental techniques"
+    }
+  ],
+  "admissions_intro_zh": "這些資訊供台灣、香港、澳門、馬來西亞、新加坡及其他華語地區的學生查閱。請依個人資格確認適用的招生管道；使用語言或目前居住地不能單獨決定申請身分。當年度開放系所、資格與名額，請查閱學校招生簡章。",
+  "admissions_intro_en": "Students in Taiwan, Hong Kong, Macau, Malaysia, Singapore and other Chinese-speaking communities can use these resources to identify the appropriate application route. Eligibility depends on individual circumstances; language or current residence alone does not determine an applicant's category. Consult the university's current guidelines for eligible programs, requirements and available places.",
+  "admission_links": [
+    {
+      "title_zh": "本國學生招生資訊",
+      "title_en": "Admissions for domestic applicants",
+      "body_zh": "由陽明交大招生網站查閱學士、碩士或博士班的當年度公告，再確認適用的系所與申請方式。研究方向洽詢可另與老師聯繫。",
+      "body_en": "Use NYCU Admissions to find current undergraduate, master's or doctoral announcements and confirm the relevant program and application process. Research interests can be discussed separately with the PI.",
+      "href": "https://exam.nycu.edu.tw/"
+    },
+    {
+      "title_zh": "境外學生招生入口",
+      "title_en": "Admissions routes for overseas applicants",
+      "body_zh": "官方入口列有僑生與港澳生、陸生及外國學生等管道。請依個人資格進入對應頁面，並核對當年度系所是否開放申請；有疑問時向招生承辦單位確認。",
+      "body_en": "The official portal lists routes for overseas Chinese and Hong Kong/Macau applicants, Mainland Chinese applicants, and international students. Follow the route relevant to your eligibility, check whether your intended program is open in the current cycle, and contact the admissions office if needed.",
+      "href": "https://exam.nycu.edu.tw/en.html"
+    }
+  ],
+  "faq": [
+    {
+      "id": "explore-research",
+      "question_zh": "想做微流體或生物感測研究，應從哪裡開始了解？",
+      "question_en": "Where should I start if I am interested in microfluidics or biosensing research?",
+      "answer_zh": "請先閱讀研究方向與著作論文，找出你想進一步探討的檢測問題。研究頁分開呈現進行中的抗藥性檢測方向，以及主持人在實驗室成立前參與的研究；閱讀時可留意研究對象、方法與驗證條件，再提出想討論的問題。",
+      "answer_en": "Start with our research and publications, and identify a diagnostic question you would like to explore. The research page distinguishes current antimicrobial resistance work from earlier studies involving the PI. Look at each study's target, methods and validation conditions to prepare questions for a discussion.",
+      "source_href": "./#research",
+      "source_label_zh": "研究方向與成果",
+      "source_label_en": "Research and previous studies"
+    },
+    {
+      "id": "first-inquiry",
+      "question_zh": "詢問學生專題或研究所研究時，第一封信要寫什麼？",
+      "question_en": "What should I include in my first inquiry about a student project or graduate research?",
+      "answer_zh": "請說明目前學校與系所、年級或學位階段、感興趣的研究問題，以及預計開始與可投入的期間。有相關專題、實驗或程式作品，可附上簡短介紹。可寄信至 jimhao@nycu.edu.tw，或在聯絡表單選擇「加入實驗室」或「學生專題」。",
+      "answer_en": "Include your institution and department, study stage, research interests and intended research period. A short description of relevant projects, experiments or coding work can help explain your preparation. Email jimhao@nycu.edu.tw or select joining the lab or student project in the contact form.",
+      "source_href": "./#contact",
+      "source_label_zh": "聯絡方式與表單",
+      "source_label_en": "Contact details and inquiry form"
+    },
+    {
+      "id": "domestic-admissions",
+      "question_zh": "台灣本國學生應從哪裡確認報考資訊？",
+      "question_en": "Where can domestic applicants check admission requirements?",
+      "answer_zh": "請查閱陽明交大招生網站與醫技系當年度公告，確認報考資格、系所組別、申請方式及時間。實驗室頁面介紹研究與訓練方向；正式招生條件以學校與系所簡章為準。",
+      "answer_en": "Check NYCU Admissions and the department's current announcements for eligibility, program options, application procedures and dates. This lab website explains research and training; formal admission requirements are set by the university and department.",
+      "source_href": "https://exam.nycu.edu.tw/",
+      "source_label_zh": "陽明交大招生資訊",
+      "source_label_en": "NYCU Admissions"
+    },
+    {
+      "id": "overseas-admissions",
+      "question_zh": "香港、澳門或其他華語地區的學生，應走哪一種申請途徑？",
+      "question_en": "Which application route applies to students from Hong Kong, Macau or other Chinese-speaking communities?",
+      "answer_zh": "請依個人資格確認適用的招生管道。陽明交大列有僑生與港澳生、陸生及外國學生等不同入口，不能只依使用語言或居住地判斷。請從官方入口查詢當年度規定，以及欲申請系所是否開放招生；不確定時向招生承辦單位確認。",
+      "answer_en": "Choose an admission route based on your individual eligibility. NYCU provides separate routes for overseas Chinese and Hong Kong/Macau applicants, Mainland Chinese applicants, and international students. Language or residence alone is insufficient to determine the route. Check the current guidelines and program availability through the official portal, or ask the admissions office.",
+      "source_href": "https://exam.nycu.edu.tw/en.html",
+      "source_label_zh": "境外學生官方招生入口",
+      "source_label_en": "Official admissions routes for overseas applicants"
+    },
+    {
+      "id": "research-discussion",
+      "question_zh": "可以先與老師討論研究，再提出學位申請嗎？",
+      "question_en": "Can I discuss research with the PI before submitting a degree application?",
+      "answer_zh": "可以先寄信討論研究興趣與預計參與時間。研究洽談與學校招生審查是分別進行的程序；是否能參與特定研究，以及正式入學資格，仍須分別確認。學位申請請依適用管道的當年度簡章辦理。",
+      "answer_en": "You may email the PI to discuss your research interests and intended timing. A research discussion and university admission are separate processes. Participation in a particular project and eligibility for admission each require confirmation. Follow the current guidelines for your applicable application route.",
+      "source_href": "https://exam.nycu.edu.tw/",
+      "source_label_zh": "查詢學校招生程序",
+      "source_label_en": "Check university admissions procedures"
+    },
+    {
+      "id": "location",
+      "question_zh": "實驗室位在哪裡，如何安排到訪？",
+      "question_en": "Where is the lab, and how can I arrange a visit?",
+      "answer_zh": "百洑傳息實驗室位於國立陽明交通大學陽明校區生醫工程館 223 室，地址為臺北市北投區立農街二段 155 號。主持人辦公室為同館 220 室。希望到訪或討論學生研究，請先寄信至 jimhao@nycu.edu.tw 聯繫時間。",
+      "answer_en": "Bioflumen & Xensor Lab is in Room 223 of the Biomedical Engineering Building at NYCU's Yang Ming campus, No. 155, Sec. 2, Li-Nong Street, Beitou District, Taipei, Taiwan. The PI's office is Room 220 in the same building. Email jimhao@nycu.edu.tw in advance to arrange a visit or student research discussion.",
+      "source_href": "https://dmt.nycu.edu.tw/%E5%BC%B5%E9%88%9E%E8%B1%AA%E8%80%81%E5%B8%AB/",
+      "source_label_zh": "系上教師介紹與聯絡資訊",
+      "source_label_en": "Official faculty profile and contact information"
+    }
+  ],
+  "glossary": [
+    {
+      "zh_hant": "微流體",
+      "zh_hans": "微流控／微流体",
+      "en": "Microfluidics",
+      "note_zh": "控制微小流道中的液體，用於輸送、混合、分離或反應。",
+      "note_en": "Control of liquid in small channels for transport, mixing, separation or reactions."
+    },
+    {
+      "zh_hant": "生物晶片",
+      "zh_hans": "生物芯片",
+      "en": "Biochip",
+      "note_zh": "生物晶片是廣義用語，可能指微流體晶片或微陣列等不同平台。",
+      "note_en": "A broad term that may refer to different platforms, including microfluidic chips and microarrays."
+    },
+    {
+      "zh_hant": "生物感測／生物感測器",
+      "zh_hans": "生物传感／生物传感器",
+      "en": "Biosensing / biosensor",
+      "note_zh": "生物感測描述量測方法；生物感測器則指進行生物辨識與訊號轉換的元件或裝置。",
+      "note_en": "Biosensing describes a measurement approach; a biosensor is a component or device that combines biorecognition with signal transduction."
+    },
+    {
+      "zh_hant": "體外診斷",
+      "zh_hans": "体外诊断",
+      "en": "In vitro diagnostics (IVD)",
+      "note_zh": "本站以體外診斷作為研究應用方向，涵蓋檢體前處理、反應與訊號讀取。",
+      "note_en": "An application area for the lab’s research in sample preparation, reactions and signal readout."
+    },
+    {
+      "zh_hant": "抗藥性",
+      "zh_hans": "耐药性／抗微生物药物耐药性",
+      "en": "Antimicrobial resistance (AMR)",
+      "note_zh": "表現型反應與抗藥性基因提供不同資訊，不能只依名稱將兩種檢測視為相同。",
+      "note_en": "Phenotypic responses and resistance-associated genes provide different information; the two types of testing are not interchangeable."
+    },
+    {
+      "zh_hant": "抗微生物藥物感受性試驗",
+      "zh_hans": "药物敏感性试验／药敏试验",
+      "en": "Antimicrobial susceptibility testing (AST)",
+      "note_zh": "觀察微生物在抗菌藥物條件下的生長或反應，評估其藥物感受性。",
+      "note_en": "Assessment of microbial growth or responses under antimicrobial exposure to evaluate susceptibility."
+    }
+  ]
+}

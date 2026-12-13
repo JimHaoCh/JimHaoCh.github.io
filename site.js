@@ -310,10 +310,21 @@ if (courseForm) {
   filterCourses();
 }
 
-// Collaboration entry: preselect the existing inquiry category without overwriting user input.
-if (new URLSearchParams(location.search).get('inquiry') === 'industry') {
-  const inquiryType = document.querySelector('#contact-type');
-  if (inquiryType && !inquiryType.value) inquiryType.value = '產學合作 / Industry–academia collaboration';
-  const message = document.querySelector('#contact-message');
-  if (message) message.placeholder = '請提供用途、尺寸／線寬／深度、材料、數量、圖面準備狀態及預計時程。 / Application, dimensions, material, quantity, drawings and timeline.';
+// Public enquiry links select an existing form category without overwriting user input.
+{
+  const inquiryPresets = {
+    industry: { value: '產學合作 / Industry–academia collaboration', placeholder: '請提供用途、尺寸／線寬／深度、材料、數量、圖面準備狀態及預計時程。 / Application, dimensions, material, quantity, drawings and timeline.' },
+    join: { value: '加入實驗室 / Joining the lab', placeholder: '請介紹目前學校與系所、學位階段、研究興趣及預計參與期間。 / Institution, department, study stage, research interests and intended research period.' },
+    student: { value: '學生專題 / Student project', placeholder: '請介紹學校與系所、年級、感興趣的專題及可投入的期間。 / Institution, department, year of study, project interests and available research period.' }
+  };
+  const inquiryKey = new URLSearchParams(location.search).get('inquiry');
+  const preset = Object.prototype.hasOwnProperty.call(inquiryPresets, inquiryKey) ? inquiryPresets[inquiryKey] : null;
+  if (preset) {
+    const inquiryType = document.querySelector('#contact-type');
+    if (inquiryType && !inquiryType.value) {
+      inquiryType.value = preset.value;
+      const message = document.querySelector('#contact-message');
+      if (message) message.placeholder = preset.placeholder;
+    }
+  }
 }

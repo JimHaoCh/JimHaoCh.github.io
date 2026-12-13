@@ -1,0 +1,58 @@
+/* Student guide and collaboration questions use the existing site palette. */
+.join-guide main [lang=en]{display:block;color:var(--muted);margin-top:8px}
+.join-guide main p{line-height:1.85}
+.join-hero{padding-top:64px;padding-bottom:48px}
+.join-hero h1{font-size:clamp(30px,3.5vw,48px);line-height:1.4;max-width:1050px;margin:16px 0 24px}
+.join-hero h1>span{font-family:var(--serif);font-size:.6em;font-weight:400;color:var(--blue)}
+.join-identity{font-size:20px;font-weight:600;color:var(--blue)}
+.join-identity>span{font-size:17px;font-weight:400}
+.join-intro{max-width:950px;margin:24px 0}
+.join-actions{display:flex;align-items:center;flex-wrap:wrap;gap:24px;margin-top:28px}
+.join-actions .button{max-width:100%;white-space:normal}
+.join-guide .button [lang=en]{color:inherit;font-size:14px;margin:4px 0 0}
+.join-section-nav{display:flex;flex-wrap:wrap;gap:14px 32px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.join-section-nav a{font-size:16px;color:var(--blue)}
+.join-section-nav a>span{font-size:14px;margin-top:2px}
+.join-band{background:#edf3f9}
+.join-section{padding-top:60px;padding-bottom:60px}
+.join-section h2{font-size:clamp(26px,2.6vw,36px);line-height:1.5;margin:12px 0 28px}
+.join-section h2>span{font-family:var(--serif);font-size:.65em;font-weight:400}
+.join-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.join-card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+.join-card h3{font-size:22px;line-height:1.5;margin:12px 0 20px}
+.join-card h3>span{font-size:17px;font-weight:400}
+.join-card p{font-size:16px}
+.join-card p[lang=en]{font-size:15px}
+.join-card .text-link{display:block;margin-top:22px;font-size:16px}
+.join-number{font-size:14px;color:var(--blue)}
+.join-note{font-size:14px;color:var(--muted);margin-top:24px}
+.join-admissions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.join-existing{margin-top:32px;padding:28px;border-left:4px solid var(--orange);background:#fff4e6;border-radius:0 16px 16px 0}
+.join-existing h3{font-size:22px;line-height:1.5}
+.join-existing h3>span{font-size:17px;font-weight:400}
+.join-terms{margin-top:30px;overflow-x:auto}
+.join-terms table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left}
+.join-terms caption{text-align:left;padding-bottom:14px;font-size:15px;color:var(--muted)}
+.join-terms th,.join-terms td{padding:15px 18px;vertical-align:top;overflow-wrap:anywhere;line-height:1.6}
+.join-terms thead th{background:var(--blue);color:#fff;font-size:16px}
+.join-guide .join-terms td[lang=en],.join-guide .join-terms th[lang=en]{display:table-cell;margin:0}
+.join-guide .join-terms thead th[lang=en]{color:#fff}
+.join-term-row th,.join-term-row td{border-top:2px solid var(--orange);padding-bottom:4px;font-size:17px}
+.join-term-note td{padding-top:0;padding-bottom:22px}
+.join-term-note p{margin:6px 0 0;font-size:15px}
+.join-contact{max-width:1000px}
+.join-guide main h1,.join-guide main h2,.join-guide main h3,.join-guide main a{overflow-wrap:anywhere}
+.discovery-faq>details,#project-questions .student-faq>details{border-top:1px solid var(--line);padding:22px 0}
+.discovery-faq>details:last-child,#project-questions .student-faq>details:last-child{border-bottom:1px solid var(--line)}
+.discovery-faq summary,#project-questions summary{cursor:pointer;font-size:20px;font-weight:600;line-height:1.6}
+.discovery-faq summary>span[lang=en],#project-questions summary>span[lang=en]{display:block;margin:6px 0 0 20px;font-family:var(--serif);font-size:18px;line-height:1.5;font-weight:400;color:var(--muted)}
+.discovery-faq details p,#project-questions details p{margin:16px 0 0;font-size:17px;line-height:1.85}
+.discovery-faq details p[lang=en],#project-questions details p[lang=en]{font-size:16px;color:var(--muted)}
+.discovery-faq .text-link,#project-questions details a{display:inline-block;margin-top:18px;font-size:15px}
+.discovery-faq summary:focus-visible,#project-questions summary:focus-visible{outline:3px solid var(--orange);outline-offset:5px}
+.discovery-faq details[open] summary,#project-questions details[open] summary{color:var(--blue)}
+.discovery-home-links{display:flex;flex-wrap:wrap;gap:18px 30px;margin:28px 0}
+.discovery-home-links a{display:block;color:var(--blue);font-size:17px}
+.discovery-home-links a>span{display:block;margin-top:5px;color:var(--muted);font-size:15px}
+@media(max-width:1000px){.join-cards{grid-template-columns:1fr}.join-card{padding:26px}.join-hero{padding-top:40px}}
+@media(max-width:600px){.join-hero{padding-top:32px;padding-bottom:36px}.join-section{padding-top:40px;padding-bottom:40px}.join-admissions{grid-template-columns:1fr}.join-actions{align-items:flex-start;flex-direction:column;gap:22px}.join-section-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.join-card{padding:24px}.join-terms th,.join-terms td{padding-left:10px;padding-right:10px;font-size:14px}.join-term-note p{font-size:14px}.join-existing{padding:22px}.discovery-faq summary,#project-questions summary{font-size:18px}.discovery-faq summary>span[lang=en],#project-questions summary>span[lang=en]{font-size:16px}}

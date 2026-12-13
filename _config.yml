@@ -9,3 +9,6 @@ exclude:
   - tests
   - Gemfile
   - Gemfile.lock
+  - docs/search-intents-students.md
+  - docs/search-intents-industry.md
+  - docs/search-discovery-2026-12-13.md

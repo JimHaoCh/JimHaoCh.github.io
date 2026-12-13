@@ -83,3 +83,11 @@ Only the owner is configured; no collaborators are added. FormSubmit contact rou
 - Footer links are shared through `_includes/footer.html`.
 
 See [content management guide](docs/content-guide.md) for the upload workflow.
+
+## 2026-12-13 Student and collaboration discovery
+
+`join.html` renders the public student guide from `_data/join_guide.json`. It connects research interests, official admissions routes, a terminology guide and enquiry links without duplicating the existing training policies. `_data/industry_faq.json` supplies six questions on the collaboration page. `discovery.css` styles these additions using the existing site palette; the original navigation and home anchors remain available.
+
+The home and footer link to both guides. Their canonical metadata, sitemap entries and the factual `llms.txt` directory are kept consistent. Student, undergraduate-project and industry links preselect existing contact categories only when the user has not already selected a category. The form recipient and submission flow are unchanged.
+
+The [change record](docs/search-discovery-2026-12-13.md) documents validation and official search guidance. The two keyword-planning documents contain 40 student and 36 industry candidate query groups; all three planning files are excluded from the built website. They are editorial references, not hidden public keyword blocks or measured search-volume data.

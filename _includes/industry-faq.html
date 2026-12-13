@@ -1,0 +1,14 @@
+<section class="collab-section wrap" id="project-questions" aria-labelledby="project-questions-title">
+  <p class="eyebrow">PROJECT QUESTIONS</p>
+  <h2 id="project-questions-title">微流體研發合作常見問題<span lang="en">Microfluidic research collaboration: common questions</span></h2>
+  <div class="student-faq">
+    {% for item in site.data.industry_faq %}
+    <details id="industry-faq-{{ item.id | escape }}">
+      <summary>{{ item.question_zh | escape }}<span lang="en">{{ item.question_en | escape }}</span></summary>
+      <p lang="zh-Hant">{{ item.answer_zh | escape }}</p>
+      <p lang="en">{{ item.answer_en | escape }}</p>
+      <p class="qa-source">相關內容 / Related information: <a href="{{ item.source_href | escape }}">{{ item.source_label | escape }} ↗</a></p>
+    </details>
+    {% endfor %}
+  </div>
+</section>

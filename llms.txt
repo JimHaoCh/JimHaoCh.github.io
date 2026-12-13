@@ -5,7 +5,7 @@ layout: null
 
 > An interdisciplinary research laboratory at National Yang Ming Chiao Tung University (NYCU), Taiwan, led by Dr. Chun-Hao Chang (張鈞豪博士), Assistant Professor. Research focuses on microfluidics, biosensing and in vitro diagnostics.
 
-This is a factual directory of public website content. Updated 2026-11-03. The website presents Traditional Chinese and English together.
+This is a factual directory of public website content. Updated 2026-12-13. The website presents Traditional Chinese and English together.
 
 ## Identity and contact
 - Laboratory: 百洑傳息實驗室 / Bioflumen & Xensor Lab
@@ -23,11 +23,22 @@ This is a factual directory of public website content. Updated 2026-11-03. The w
 - [Lab members](https://jimhaoch.github.io/#people): Current member names and roles are listed on the People page.
 - [Publications](https://jimhaoch.github.io/#publications): Selected publications with DOI links.
 - [Training and joining](https://jimhaoch.github.io/#join): Student training and inquiry information.
+- [Student research and admissions guide / 學生研究與申請指南](https://jimhaoch.github.io/join.html): Research fit, undergraduate projects, graduate research enquiries, first-contact information and official domestic and overseas admission routes.
 - [Questions](https://jimhaoch.github.io/#questions): Research topics, collaboration and joining inquiries.
 - [Contact](https://jimhaoch.github.io/#contact): Industry–academia collaboration, research collaboration, joining the lab and student projects. The form requests name, email, organization, inquiry type and message.
 
 ## Research context
 The antimicrobial resistance project is a current research direction, not a claim of completed clinical validation. The four featured prior research stories describe work completed with the PI's participation before this lab was established. AI-generated conceptual illustrations are labeled on the website. Original paper figures and DOI-linked publications document exact device structures and experimental results.
+
+## Student enquiries and terminology
+- [Admission routes](https://jimhaoch.github.io/join.html#admissions): The guide links to NYCU's official admissions portals. Research discussions and formal admission are separate; eligibility, available programs, places and funding follow current university announcements.
+- [Before contacting the lab](https://jimhaoch.github.io/join.html#student-questions): Institution, study stage, research interests and intended research period; lab location and contact details.
+- [Chinese and English terminology](https://jimhaoch.github.io/join.html#research-terms): A visible terminology guide covers microfluidics (微流體 / 微流控), biochips (生物晶片 / 生物芯片), biosensing, IVD, AMR and AST.
+- [Training questions](https://jimhaoch.github.io/#student-training-faq): Existing information about skills, the master's roadmap, funding and lab arrangements.
+
+## Industry and research collaboration
+- [Microfluidic prototyping and collaboration](https://jimhaoch.github.io/collaboration.html): Design, material and process selection, CNC and 3D-printed prototypes, wafer-level master molds, fluid handling, control integration and preliminary tests. Scope, fees and IP are agreed per project under NYCU procedures.
+- [Project questions](https://jimhaoch.github.io/collaboration.html#project-questions): Assay miniaturization, CAD-based fabrication enquiries, pump and valve integration, optical or image readout, and microbial/AMR research. Ongoing research is distinguished from published work.
 
 ## Selected publications
 {% for paper in site.data.publications %}{% unless paper.published == false %}- [{{ paper.title }}]({{ paper.doi }}) ({{ paper.year | round }}).
@@ -45,7 +56,4 @@ The antimicrobial resistance project is a current research direction, not a clai
 {% for category in site.data.resource_categories %}- [{{ category.name_zh }} / {{ category.name_en }}](https://jimhaoch.github.io{{ category.href }}): {{ category.intro_en }}
 {% endfor %}- [NE-501 Multi Pump Controller v1.0.0](https://jimhaoch.github.io/resources/engineering.html): Lab-developed Windows RS-232 four-pump controller, with a downloadable compact source ZIP and bilingual text documentation; no compiled EXE.
 - [行事曆 / Calendar](https://jimhaoch.github.io/calendar.html): A reserved public schedule page. No calendar is embedded and no events are currently listed.
-
-Industry collaboration: https://jimhaoch.github.io/collaboration.html
-Biomedical microfluidic design, CNC and 3D-printed prototypes, wafer-level master molds, fluid handling and control integration. Scope, fees and IP are agreed per project under NYCU procedures.
 
