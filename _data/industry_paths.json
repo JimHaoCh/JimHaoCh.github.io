@@ -1,0 +1,123 @@
+{
+  "paths": [
+    {
+      "id": "fabrication",
+      "title_zh": "已有圖面，想討論製作",
+      "title_en": "I have drawings and want to discuss fabrication",
+      "scope_zh": "從圖面與用途評估材料、加工方式、接合及接管需求，再確認原型與初步測試範圍。",
+      "scope_en": "Use the drawings and intended application to discuss materials, fabrication, bonding and connections, then define the prototype and preliminary tests.",
+      "process_label_zh": "CNC、母模、3D 列印與材料選擇",
+      "process_label_en": "CNC, master molds, 3D printing and materials",
+      "process_href": "/collaboration.html#fabrication-processes",
+      "case_label_zh": "過往研究：雷射製程與微流體反應器",
+      "case_label_en": "Previous study: laser fabrication and a microfluidic reactor",
+      "case_href": "/#ausic",
+      "prepare": [
+        { "zh": "用途、圖面準備狀態與預計數量", "en": "Application, drawing availability and quantity" },
+        { "zh": "材料、尺寸、流道寬度與深度", "en": "Material, dimensions, channel width and depth" },
+        { "zh": "接合與接管需求、預計時程", "en": "Bonding, connections and target timeline" }
+      ]
+    },
+    {
+      "id": "prototype",
+      "title_zh": "有檢測需求，想規劃原型",
+      "title_en": "I have an assay need and want to plan a prototype",
+      "scope_zh": "從目前流程中選出希望改善的步驟，例如檢體處理、混合、反應或讀值，再討論晶片結構與評估方式。",
+      "scope_en": "Identify a step to improve, such as sample preparation, mixing, reaction or readout, then discuss the chip structure and evaluation method.",
+      "process_label_zh": "應用需求與原型設計範圍",
+      "process_label_en": "Applications and prototype design scope",
+      "process_href": "/collaboration.html#collaboration-applications",
+      "case_label_zh": "過往研究：聲學微流體痰液前處理",
+      "case_label_en": "Previous study: acoustofluidic sputum preparation",
+      "case_href": "/#acoustic",
+      "prepare": [
+        { "zh": "樣本、待測物與目前操作流程", "en": "Sample, target analyte and current workflow" },
+        { "zh": "希望改善的步驟與已知限制", "en": "The step to improve and known constraints" },
+        { "zh": "現有資料、希望觀察的結果與預計時程", "en": "Available data, desired observations and timeline" }
+      ]
+    },
+    {
+      "id": "integration",
+      "title_zh": "已有晶片，想整合操作系統",
+      "title_en": "I have a chip and want to integrate fluid handling and controls",
+      "scope_zh": "從晶片、管路與操作順序討論幫浦、閥件和控制介面；讀值方式及測試項目依反應訊號與合作範圍確認。",
+      "scope_en": "Discuss pumps, valves and controls around the chip, tubing and operating sequence. Readout and tests are defined by the assay signal and project scope.",
+      "process_label_zh": "流體輸送、電控與初步測試",
+      "process_label_en": "Fluid handling, controls and preliminary testing",
+      "process_href": "/collaboration.html#integration-testing",
+      "case_label_zh": "過往研究：痰液處理的輸送與聲學控制整合",
+      "case_label_en": "Previous study: flow and acoustic control for sputum processing",
+      "case_href": "/#acoustic",
+      "prepare": [
+        { "zh": "現有晶片、接頭、幫浦及閥件資訊", "en": "Existing chip, connections, pumps and valves" },
+        { "zh": "流量或壓力需求、液體種類與切換順序", "en": "Flow or pressure needs, liquids and switching sequence" },
+        { "zh": "控制方式、觀察訊號與預計時程", "en": "Control method, observed signals and timeline" }
+      ]
+    }
+  ],
+  "technique_links": [
+    {
+      "title": "無光罩雷射微流體製程",
+      "reference_zh": "過往研究：雷射製程與微流體反應器",
+      "reference_en": "Previous study: laser fabrication and a microfluidic reactor",
+      "reference_href": "/#ausic",
+      "action_zh": "帶著圖面討論材料與製程",
+      "action_en": "Discuss materials and fabrication from your drawings",
+      "action_href": "/collaboration.html#collaboration-fabrication"
+    },
+    {
+      "title": "微銑切製程",
+      "reference_zh": "查看製程與材料的評估條件",
+      "reference_en": "Review fabrication and material considerations",
+      "reference_href": "/collaboration.html#fabrication-processes",
+      "action_zh": "整理流道或模具的製作需求",
+      "action_en": "Prepare a channel or mold fabrication enquiry",
+      "action_href": "/collaboration.html#collaboration-fabrication"
+    },
+    {
+      "title": "FDM／光固化 3D 列印",
+      "reference_zh": "原始論文：3D 列印腔室與比色感測整合",
+      "reference_en": "Paper: a 3D-printed chamber with integrated colorimetric sensing",
+      "reference_href": "https://doi.org/10.1002/admt.202201026",
+      "action_zh": "討論接頭、治具或原型零件",
+      "action_en": "Discuss connectors, fixtures or prototype components",
+      "action_href": "/collaboration.html#collaboration-fabrication"
+    },
+    {
+      "title": "生物表面嫁接技術",
+      "reference_zh": "查看生物感測與晶片研究方向",
+      "reference_en": "Explore biosensing and chip research directions",
+      "reference_href": "/#research",
+      "action_zh": "從待測物與晶片基材開始討論",
+      "action_en": "Start with the target analyte and chip substrate",
+      "action_href": "/collaboration.html#collaboration-prototype"
+    },
+    {
+      "title": "無菌操作實驗台",
+      "reference_zh": "查看初步測試的合作範圍",
+      "reference_en": "Review the scope of preliminary testing",
+      "reference_href": "/collaboration.html#integration-testing",
+      "action_zh": "說明樣本與預計測試流程",
+      "action_en": "Describe the sample and intended test workflow",
+      "action_href": "/collaboration.html#collaboration-prototype"
+    },
+    {
+      "title": "微生物實驗培養",
+      "reference_zh": "過往研究：濾膜濃縮與活菌比色",
+      "reference_en": "Previous study: membrane concentration and live-bacteria colorimetry",
+      "reference_href": "/#bacteria",
+      "action_zh": "討論微生物檢測的原型需求",
+      "action_en": "Discuss a microbial detection prototype",
+      "action_href": "/collaboration.html#collaboration-prototype"
+    },
+    {
+      "title": "共同細胞培養室",
+      "reference_zh": "查看培養腔室、灌流與連接介面的範圍",
+      "reference_en": "Review culture chamber, perfusion and interface scope",
+      "reference_href": "/collaboration.html#collaboration-applications",
+      "action_zh": "討論細胞研究的晶片原型需求",
+      "action_en": "Discuss chip prototype needs for a cell study",
+      "action_href": "/collaboration.html#collaboration-prototype"
+    }
+  ]
+}

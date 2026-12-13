@@ -25,20 +25,29 @@ document.addEventListener('keydown', event => {
 });
 // Measure the collapsed header; explicitly scroll even when the hash is unchanged.
 let anchorFrame = 0;
+function revealAnchor(target) {
+  for (let element = target; element; element = element.parentElement) {
+    if (element.tagName === 'DETAILS') element.open = true;
+  }
+}
 function scrollToAnchor(target, smooth = true, focus = false) {
+  revealAnchor(target);
   cancelAnimationFrame(anchorFrame);
   anchorFrame = requestAnimationFrame(() => {
     const offset = (pageHeader?.offsetHeight || 0) + 24;
     const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - offset);
     window.scrollTo({top, behavior: smooth && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'instant'});
-    if (focus) { target.setAttribute('tabindex', '-1'); target.focus({preventScroll: true}); }
+    if (focus) {
+      const focusTarget = target.tagName === 'DETAILS' ? target.querySelector('summary') : target;
+      if (focusTarget) { if (focusTarget.tagName !== 'SUMMARY') focusTarget.setAttribute('tabindex', '-1'); focusTarget.focus({preventScroll: true}); }
+    }
   });
 }
 function pagePath(path) { return path.replace(/index\.html$/, ''); }
 document.querySelectorAll('a[href]').forEach(link => link.addEventListener('click', event => {
   if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || link.target === '_blank' || link.hasAttribute('download')) return;
   const destination = new URL(link.href, location.href);
-  if (destination.origin !== location.origin || pagePath(destination.pathname) !== pagePath(location.pathname) || !destination.hash) return;
+  if (destination.origin !== location.origin || pagePath(destination.pathname) !== pagePath(location.pathname) || destination.search !== location.search || !destination.hash) return;
   let id;
   try { id = decodeURIComponent(destination.hash.slice(1)); } catch { return; }
   const target = document.getElementById(id);
@@ -53,8 +62,15 @@ window.addEventListener('popstate', () => {
   let target;
   try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }
   if (target) scrollToAnchor(target, false);
-  else if (!location.hash) window.scrollTo({top:0, behavior:'instant'});
+  // Without a hash, let native history restore the previous reading position.
 });
+function revealCurrentAnchor() {
+  let target;
+  try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }
+  if (target) scrollToAnchor(target, false);
+}
+window.addEventListener('hashchange', revealCurrentAnchor);
+if (location.hash) revealCurrentAnchor();
 window.addEventListener('load', () => {
   let target;
   try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }
@@ -310,21 +326,4 @@ if (courseForm) {
   filterCourses();
 }
 
-// Public enquiry links select an existing form category without overwriting user input.
-{
-  const inquiryPresets = {
-    industry: { value: '產學合作 / Industry–academia collaboration', placeholder: '請提供用途、尺寸／線寬／深度、材料、數量、圖面準備狀態及預計時程。 / Application, dimensions, material, quantity, drawings and timeline.' },
-    join: { value: '加入實驗室 / Joining the lab', placeholder: '請介紹目前學校與系所、學位階段、研究興趣及預計參與期間。 / Institution, department, study stage, research interests and intended research period.' },
-    student: { value: '學生專題 / Student project', placeholder: '請介紹學校與系所、年級、感興趣的專題及可投入的期間。 / Institution, department, year of study, project interests and available research period.' }
-  };
-  const inquiryKey = new URLSearchParams(location.search).get('inquiry');
-  const preset = Object.prototype.hasOwnProperty.call(inquiryPresets, inquiryKey) ? inquiryPresets[inquiryKey] : null;
-  if (preset) {
-    const inquiryType = document.querySelector('#contact-type');
-    if (inquiryType && !inquiryType.value) {
-      inquiryType.value = preset.value;
-      const message = document.querySelector('#contact-message');
-      if (message) message.placeholder = preset.placeholder;
-    }
-  }
-}
+// Enquiry category selection and optional drafts are handled by inquiry.js.

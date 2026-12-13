@@ -1,0 +1,47 @@
+{% assign audience = include.audience %}
+<details class="inquiry-preparation-panel">
+<summary>準備洽詢草稿<span lang="en">Prepare an optional inquiry draft</span></summary>
+<div class="inquiry-builder" id="inquiry-preparation" data-inquiry-builder="{{ audience }}" aria-labelledby="inquiry-builder-title">
+  <p class="eyebrow">PREPARE YOUR INQUIRY</p>
+  {% if audience == 'student' %}
+  <h3 id="inquiry-builder-title">整理想和老師討論的問題<span lang="en">Prepare a research inquiry.</span></h3>
+  {% else %}
+  <h3 id="inquiry-builder-title">整理這次想討論的需求<span lang="en">Prepare your project inquiry.</span></h3>
+  {% endif %}
+  <p>以下內容可略過；尚未確定的項目可寫「待討論」。先預覽，再帶到聯絡表單。<span lang="en">These fields are optional. Write “to discuss” for details you have not decided. Preview your draft before taking it to the contact form.</span></p>
+  <p data-builder-fallback><a class="text-link" href="/?inquiry={% if audience == 'student' %}join{% else %}industry{% endif %}#contact-form">直接填寫聯絡表單 / Go directly to the contact form →</a></p>
+  <div data-builder-controls hidden>
+    <div class="inquiry-field-grid">
+      <div class="inquiry-field">
+        <label for="draft-topic">想討論的主題<span lang="en">Topic</span></label>
+        <select id="draft-topic" data-draft-topic><option value="">尚未確定 / Not decided</option>{% for topic in site.data.inquiry_topics %}{% if topic.audience == audience %}<option value="{{ topic.id }}">{{ topic.zh | escape }} / {{ topic.en | escape }}</option>{% endif %}{% endfor %}</select>
+      </div>
+      {% if audience == 'student' %}
+      <div class="inquiry-field">
+        <label for="draft-type">詢問方式<span lang="en">Inquiry type</span></label>
+        <select id="draft-type" data-draft-type><option value="join">研究生與加入實驗室洽詢 / Graduate research and joining the lab</option><option value="student">大學生專題 / Undergraduate project</option></select>
+      </div>
+      <div class="inquiry-field inquiry-field-wide"><label for="draft-background">目前背景<span lang="en">Current background</span></label><textarea id="draft-background" data-draft-field="background" data-label-zh="目前背景" data-label-en="Current background" rows="2" maxlength="350" placeholder="學校、系所及年級／學位階段 / Institution, department and study stage"></textarea></div>
+      <div class="inquiry-field inquiry-field-wide"><label for="draft-interest">感興趣的研究問題<span lang="en">Research question or interest</span></label><textarea id="draft-interest" data-draft-field="interest" data-label-zh="感興趣的研究問題" data-label-en="Research question or interest" rows="2" maxlength="600"></textarea></div>
+      <div class="inquiry-field inquiry-field-wide"><label for="draft-period">預計參與時間<span lang="en">Intended research period</span></label><input id="draft-period" data-draft-field="period" data-label-zh="預計參與時間" data-label-en="Intended research period" maxlength="200" placeholder="預計開始與可投入期間 / Intended start and available period"></div>
+      {% else %}
+      <div class="inquiry-field inquiry-field-wide"><label for="draft-purpose">希望解決的問題<span lang="en">Problem to address</span></label><textarea id="draft-purpose" data-draft-field="purpose" data-label-zh="希望解決的問題" data-label-en="Problem to address" rows="2" maxlength="500"></textarea></div>
+      <div class="inquiry-field inquiry-field-wide"><label for="draft-sample">樣本或使用情境<span lang="en">Sample or use case</span></label><textarea id="draft-sample" data-draft-field="sample" data-label-zh="樣本或使用情境" data-label-en="Sample or use case" rows="2" maxlength="350"></textarea></div>
+      <div class="inquiry-field inquiry-field-wide"><label for="draft-existing">目前已有的圖面、裝置或資料<span lang="en">Existing drawings, equipment or information</span></label><textarea id="draft-existing" data-draft-field="existing" data-label-zh="目前已有的圖面、裝置或資料" data-label-en="Existing drawings, equipment or information" rows="2" maxlength="500" placeholder="可簡述尺寸、材料或目前進度 / A brief description of dimensions, materials or current progress"></textarea></div>
+      <div class="inquiry-field inquiry-field-wide"><label for="draft-scope">希望討論的部分<span lang="en">Scope to discuss</span></label><textarea id="draft-scope" data-draft-field="scope" data-label-zh="希望討論的部分" data-label-en="Scope to discuss" rows="2" maxlength="500"></textarea></div>
+      <div class="inquiry-field inquiry-field-wide"><label for="draft-timeline">預計時程<span lang="en">Target timeline</span></label><input id="draft-timeline" data-draft-field="timeline" data-label-zh="預計時程" data-label-en="Target timeline" maxlength="200"></div>
+      {% endif %}
+      <div class="inquiry-field"><label for="draft-language">草稿語言<span lang="en">Draft language</span></label><select id="draft-language" data-draft-language><option value="zh-Hant">中文</option><option value="en">English</option></select></div>
+    </div>
+    <p class="inquiry-note">草稿暫存於此瀏覽器分頁，可隨時清除。<span lang="en">Drafts are saved in this browser tab and can be cleared at any time.</span></p>
+    <div class="inquiry-actions"><button class="button" type="button" data-build-preview>產生／更新預覽<span lang="en">Build / update preview</span></button><button class="inquiry-secondary" type="button" data-builder-clear>清除這份草稿<span lang="en">Clear this draft</span></button></div>
+    <div class="inquiry-preview" data-draft-preview-region hidden>
+      <label for="draft-preview">可編輯的洽詢內容<span lang="en">Editable inquiry draft</span></label>
+      <p class="inquiry-note">可直接修改下方文字；再次「更新預覽」會依上方欄位重建內容。<span lang="en">Edit the text below as needed. Updating the preview rebuilds it from the fields above.</span></p>
+      <textarea id="draft-preview" data-draft-preview rows="8" maxlength="3200"></textarea>
+      <div class="inquiry-actions"><a class="button" data-transfer-draft href="/?inquiry={% if audience == 'student' %}join{% else %}industry{% endif %}#contact-form">帶到聯絡表單<span lang="en">Continue to contact form →</span></a><button class="inquiry-secondary" type="button" data-copy-draft>複製文字<span lang="en">Copy text</span></button></div>
+    </div>
+    <p class="inquiry-status" data-builder-status role="status" aria-live="polite"></p>
+  </div>
+</div>
+</details>

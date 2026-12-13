@@ -366,7 +366,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=prototype#contact-form"
         }
       ],
       "related": [
@@ -400,7 +400,11 @@
         "make a chip",
         "fabrication",
         "master mold",
-        "micromachining"
+        "micromachining",
+        "晶片制作",
+        "芯片制作",
+        "微流控加工",
+        "microfluidic fabrication"
       ],
       "links": [
         {
@@ -416,7 +420,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=fabrication#contact-form"
         }
       ],
       "related": [
@@ -465,7 +469,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=fabrication#contact-form"
         }
       ],
       "related": [
@@ -509,7 +513,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=fabrication#contact-form"
         }
       ],
       "related": [
@@ -644,7 +648,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=fabrication#contact-form"
         }
       ],
       "related": [
@@ -773,7 +777,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=prototype#contact-form"
         }
       ],
       "related": [
@@ -816,7 +820,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=prototype#contact-form"
         }
       ],
       "related": [
@@ -896,7 +900,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=prototype#contact-form"
         }
       ],
       "related": [
@@ -928,7 +932,12 @@
         "existing design",
         "existing drawing",
         "fabricate my design",
-        "fabrication service"
+        "fabrication service",
+        "已有图纸",
+        "有图纸",
+        "CAD 图纸",
+        "CAD drawings",
+        "existing drawings"
       ],
       "links": [
         {
@@ -939,7 +948,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=fabrication#contact-form"
         }
       ],
       "related": [
@@ -977,7 +986,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=prototype#contact-form"
         }
       ],
       "related": [
@@ -1006,7 +1015,13 @@
         "integrate pumps",
         "control system",
         "system integration",
-        "automated flow"
+        "automated flow",
+        "系统集成",
+        "自动化控制",
+        "泵阀控制",
+        "pump integration",
+        "valve integration",
+        "fluidic automation"
       ],
       "links": [
         {
@@ -1022,7 +1037,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=integration#contact-form"
         }
       ],
       "related": [
@@ -1063,7 +1078,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry&topic=integration#contact-form"
         }
       ],
       "related": [
@@ -1110,7 +1125,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry#contact-form"
         }
       ],
       "related": [
@@ -1142,7 +1157,10 @@
         "pricing",
         "quotation",
         "quote",
-        "fee"
+        "fee",
+        "报价",
+        "费用",
+        "价格"
       ],
       "links": [
         {
@@ -1153,7 +1171,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry#contact-form"
         }
       ],
       "related": [
@@ -1194,7 +1212,7 @@
         {
           "zh": "洽談合作",
           "en": "Discuss a project",
-          "href": "/?inquiry=industry#contact"
+          "href": "/?inquiry=industry#contact-form"
         }
       ],
       "related": [
@@ -1230,18 +1248,23 @@
         "join your lab",
         "student project",
         "apply to the lab",
-        "join"
+        "join",
+        "加入实验室",
+        "联系导师",
+        "找导师",
+        "学生课题",
+        "join the laboratory"
       ],
       "links": [
         {
           "zh": "加入實驗室",
           "en": "Join the lab",
-          "href": "/#join"
+          "href": "/join.html"
         },
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -1292,7 +1315,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -1386,7 +1409,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -1556,7 +1579,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/#contact-form"
         }
       ],
       "related": [
@@ -1591,7 +1614,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/#contact-form"
         },
         {
           "zh": "寄信給實驗室",
@@ -1635,7 +1658,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/#contact-form"
         }
       ],
       "related": [
@@ -1754,12 +1777,12 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         },
         {
           "zh": "加入實驗室",
           "en": "Join the lab",
-          "href": "/#join"
+          "href": "/join.html"
         }
       ],
       "related": [
@@ -1796,9 +1819,20 @@
         "contact the professor",
         "initial meeting",
         "resume",
-        "curriculum vitae"
+        "curriculum vitae",
+        "第一次联系",
+        "第一封信",
+        "联系教授",
+        "联系老师",
+        "email a professor",
+        "first email"
       ],
       "links": [
+        {
+          "zh": "第一封研究洽詢信",
+          "en": "Preparing your first enquiry",
+          "href": "/join.html#first-inquiry"
+        },
         {
           "zh": "研究方向",
           "en": "Research",
@@ -1812,7 +1846,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -1850,9 +1884,14 @@
       ],
       "links": [
         {
+          "zh": "地點與到訪方式",
+          "en": "Location and visits",
+          "href": "/join.html#location"
+        },
+        {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         },
         {
           "zh": "加入實驗室",
@@ -1901,7 +1940,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -1936,18 +1975,24 @@
         "undergraduate project",
         "undergraduates",
         "undergrad",
-        "bachelor student"
+        "bachelor student",
+        "本科生",
+        "本科研究",
+        "大学生专题",
+        "大學專題洽詢",
+        "undergraduate research",
+        "undergraduate enquiries"
       ],
       "links": [
         {
           "zh": "加入實驗室",
           "en": "Join the lab",
-          "href": "/#join"
+          "href": "/join.html"
         },
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=student#contact-form"
         }
       ],
       "related": [
@@ -1985,6 +2030,11 @@
       ],
       "links": [
         {
+          "zh": "背景與研究方向",
+          "en": "Research fit and backgrounds",
+          "href": "/join.html#research-fit"
+        },
+        {
           "zh": "加入實驗室",
           "en": "Join the lab",
           "href": "/#join"
@@ -1992,7 +2042,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2043,7 +2093,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2143,7 +2193,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2194,7 +2244,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2242,7 +2292,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2285,7 +2335,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2336,7 +2386,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2428,7 +2478,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2487,7 +2537,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2534,7 +2584,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2602,7 +2652,11 @@
         "幾點進實驗室",
         "幾點進研究室",
         "幾點進來",
-        "幾點到實驗室"
+        "幾點到實驗室",
+        "请假",
+        "工作时间",
+        "作息時間",
+        "作息时间"
       ],
       "links": [
         {
@@ -2613,7 +2667,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2656,7 +2710,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2701,7 +2755,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2749,7 +2803,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2801,7 +2855,12 @@
         "獎助學金",
         "nstc",
         "department scholarship",
-        "departmental scholarship"
+        "departmental scholarship",
+        "奖学金",
+        "薪资",
+        "补助",
+        "资助",
+        "scholarships"
       ],
       "links": [
         {
@@ -2812,7 +2871,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2842,7 +2901,6 @@
         "可以實習",
         "可以打工",
         "兼職",
-        "企業合作",
         "internship",
         "industry internship",
         "summer internship",
@@ -2870,7 +2928,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2914,7 +2972,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -2965,7 +3023,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -3016,7 +3074,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -3086,7 +3144,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -3164,18 +3222,25 @@
         "graduate admissions",
         "apply for a masters",
         "application deadline",
-        "admission requirements"
+        "admission requirements",
+        "研究生报名",
+        "硕士申请",
+        "碩士招生",
+        "硕士招生",
+        "研究所申請",
+        "研究所申请",
+        "研究所招生"
       ],
       "links": [
         {
-          "zh": "加入實驗室",
-          "en": "Join the lab",
-          "href": "/#join"
+          "zh": "招生管道與官方入口",
+          "en": "Admission routes and official links",
+          "href": "/join.html#admissions"
         },
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -3223,7 +3288,7 @@
         {
           "zh": "聯絡實驗室",
           "en": "Contact the lab",
-          "href": "/#contact"
+          "href": "/?inquiry=join#contact-form"
         }
       ],
       "related": [
@@ -3262,9 +3327,19 @@
         "antibiotic resistance",
         "multidrug resistance",
         "drug resistant bacteria",
-        "resistance detection"
+        "resistance detection",
+        "抗药性",
+        "耐药性",
+        "抗药性研究",
+        "耐药性研究",
+        "细菌耐药"
       ],
       "links": [
+        {
+          "zh": "學生研究方向",
+          "en": "Student research directions",
+          "href": "/join.html#research-fit"
+        },
         {
           "zh": "目前抗藥性研究",
           "en": "Current AMR research",
@@ -3273,7 +3348,12 @@
         {
           "zh": "聯絡研究合作",
           "en": "Discuss research",
-          "href": "/#contact"
+          "href": "/#contact-form"
+        },
+        {
+          "zh": "詢問抗藥性研究訓練",
+          "en": "Ask about AMR research training",
+          "href": "/?inquiry=join&topic=amr#contact-form"
         }
       ],
       "related": [
@@ -3308,7 +3388,14 @@
         "phenotypic resistance",
         "phenotypic susceptibility",
         "phenotypic ast",
-        "susceptibility testing"
+        "susceptibility testing",
+        "藥敏",
+        "药敏",
+        "細菌藥敏",
+        "细菌药敏",
+        "药敏试验",
+        "药物敏感性",
+        "antimicrobial susceptibility testing"
       ],
       "links": [
         {
@@ -3421,6 +3508,182 @@
         "amr-overview",
         "amr-phenotype",
         "amr-genotype"
+      ]
+    },
+    {
+      "id": "admission-routes",
+      "group": "join",
+      "student_section": "student-apply",
+      "title": {
+        "zh": "報考資格與申請管道要到哪裡確認？",
+        "en": "Where can I check eligibility and admission routes?"
+      },
+      "answer": {
+        "zh": "學生指南連結陽明交大本國及境外招生入口。請依個人資格確認適用管道，並查閱當年度系所、名額、日期與應備資料；語言或居住地不能單獨決定申請身分。研究洽詢、指導安排與正式錄取需要分別確認。",
+        "en": "The student guide links to NYCU admissions routes for domestic and overseas applicants. Check your individual eligibility and the current programs, places, dates and required documents. Language or residence alone does not determine your applicant category. Research discussions, supervision arrangements and formal admission each require confirmation."
+      },
+      "keywords": [
+        "招生",
+        "研究生招生",
+        "招生資訊",
+        "招生信息",
+        "申請管道",
+        "申请管道",
+        "申請資格",
+        "申请资格",
+        "境外申請",
+        "境外申请",
+        "本國生申請",
+        "本国生申请",
+        "香港學生申請",
+        "香港学生申请",
+        "港澳生申請",
+        "港澳生申请",
+        "僑生申請",
+        "侨生申请",
+        "陸生申請",
+        "陆生申请",
+        "國際學生申請",
+        "国际学生申请",
+        "博士申請",
+        "博士申请",
+        "博士招生",
+        "PhD admissions",
+        "doctoral admissions",
+        "international admissions",
+        "domestic admissions",
+        "admissions",
+        "admission route",
+        "application eligibility",
+        "Hong Kong admissions",
+        "Macau admissions"
+      ],
+      "links": [
+        {
+          "zh": "確認招生管道",
+          "en": "Check admission routes",
+          "href": "/join.html#admissions"
+        },
+        {
+          "zh": "境外學生常見問題",
+          "en": "Questions for overseas applicants",
+          "href": "/join.html#overseas-admissions"
+        },
+        {
+          "zh": "詢問研究與指導安排",
+          "en": "Discuss research and supervision",
+          "href": "/?inquiry=join#contact-form"
+        }
+      ],
+      "related": [
+        "student-openings",
+        "student-meeting-prepare",
+        "student-admissions"
+      ]
+    },
+    {
+      "id": "student-research-fit",
+      "group": "join",
+      "student_section": "student-research",
+      "title": {
+        "zh": "如何從自己的背景找到研究方向？",
+        "en": "How can I explore research that connects with my background?"
+      },
+      "answer": {
+        "zh": "可從檢體處理與晶片檢測、微生物抗藥性，或晶片製作與訊號讀取三個方向開始閱讀。研究指南提供既有成果與進行中題目的連結。請帶著感興趣的問題討論所需技能、參與時間與指導安排；這些選項用於整理洽詢，不代表已確認題目或名額。",
+        "en": "Start with sample preparation and chip-based testing, antimicrobial resistance, or chip fabrication and readout. The research guide links to previous studies and ongoing work. Bring a question you want to investigate and discuss skills, timing and supervision. These enquiry topics do not confirm a project or an available place."
+      },
+      "keywords": [
+        "研究方向怎麼選",
+        "研究方向怎么选",
+        "找研究方向",
+        "想做研究",
+        "研究興趣",
+        "研究兴趣",
+        "跨領域研究",
+        "跨领域研究",
+        "study microfluidics",
+        "study biosensing",
+        "research interests",
+        "research fit",
+        "choose a research topic",
+        "find a research topic",
+        "graduate research"
+      ],
+      "links": [
+        {
+          "zh": "閱讀研究方向與背景",
+          "en": "Explore research fit",
+          "href": "/join.html#research-fit"
+        },
+        {
+          "zh": "詢問檢體與晶片研究",
+          "en": "Ask about samples and chips",
+          "href": "/?inquiry=join&topic=sample#contact-form"
+        },
+        {
+          "zh": "詢問抗藥性研究",
+          "en": "Ask about AMR research",
+          "href": "/?inquiry=join&topic=amr#contact-form"
+        },
+        {
+          "zh": "詢問製作與量測研究",
+          "en": "Ask about fabrication and readout",
+          "href": "/?inquiry=join&topic=engineering#contact-form"
+        }
+      ],
+      "related": [
+        "background",
+        "student-topic",
+        "student-meeting-prepare"
+      ]
+    },
+    {
+      "id": "collaboration-overview",
+      "group": "collab",
+      "title": {
+        "zh": "想討論產學或研究合作，從哪裡開始？",
+        "en": "Where can we start an industry or research collaboration enquiry?"
+      },
+      "answer": {
+        "zh": "可以從已有圖面的加工、由需求開始的原型，或晶片與流體輸送及讀值整合等範圍討論。請先提供不含機密的用途、目前問題與預計時程；實際方法、測試、費用及交付項目需要逐案確認。合作頁及問答列出目前公開的範圍。",
+        "en": "Enquiries can start with fabrication from existing drawings, prototype development from an application need, or integration of chips, fluid handling and readout. Share a nonconfidential application summary, the current problem and timeline. Methods, tests, fees and deliverables are confirmed per project. The collaboration page and FAQ describe the public scope."
+      },
+      "keywords": [
+        "產學合作",
+        "产学合作",
+        "企業合作",
+        "企业合作",
+        "研究合作",
+        "合作研發",
+        "合作研发",
+        "合作諮詢",
+        "合作咨询",
+        "industry collaboration",
+        "industrial collaboration",
+        "industry-academia collaboration",
+        "industry academia collaboration",
+        "research collaboration",
+        "research partnership",
+        "collaborative research",
+        "company collaboration"
+      ],
+      "links": [
+        {
+          "zh": "合作範圍與常見問題",
+          "en": "Collaboration scope and questions",
+          "href": "/collaboration.html#project-questions"
+        },
+        {
+          "zh": "開始合作洽詢",
+          "en": "Start a collaboration enquiry",
+          "href": "/?inquiry=industry#contact-form"
+        }
+      ],
+      "related": [
+        "existing-design",
+        "chip-design",
+        "system-integration"
       ]
     }
   ],

@@ -1,0 +1,8 @@
+[
+  {"id":"sample","audience":"student","zh":"檢體處理與晶片檢測","en":"Sample handling and chip-based testing"},
+  {"id":"amr","audience":"student","zh":"微生物與抗藥性研究","en":"Microbiology and antimicrobial resistance"},
+  {"id":"engineering","audience":"student","zh":"晶片製作、量測與系統整合","en":"Chip fabrication, measurement and integration"},
+  {"id":"fabrication","audience":"industry","zh":"已有圖面的製作討論","en":"Fabrication from existing drawings"},
+  {"id":"prototype","audience":"industry","zh":"從檢測需求規劃原型","en":"Prototype planning from an assay need"},
+  {"id":"integration","audience":"industry","zh":"晶片、輸送與讀值整合","en":"Chip, fluid handling and readout integration"}
+]

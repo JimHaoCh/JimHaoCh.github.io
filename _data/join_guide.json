@@ -3,31 +3,97 @@
   "intro_en": "Bioflumen & Xensor Lab is led by Assistant Professor Chun-Hao Chang in the Department of Biotechnology and Laboratory Science in Medicine at National Yang Ming Chiao Tung University (NYCU), Yang Ming campus, Taipei, Taiwan. Our research connects sample handling and laboratory diagnostic questions with microfluidics, biosensing and in vitro diagnostics (IVD). This guide helps prospective undergraduate and graduate researchers explore our work, prepare an inquiry and find the relevant admissions information.",
   "fit_cards": [
     {
+      "topic_id": "sample",
       "title_zh": "從檢體處理到晶片檢測",
       "title_en": "From sample handling to chip-based testing",
       "body_zh": "如何處理黏稠檢體，或把樣本中的微生物集中到可讀取的位置？主持人參與的既有研究包含聲學微流體痰液液化及離心式活菌檢測。具有醫技、生科或生醫背景的學生，可從檢體特性、對照設計與結果判讀切入，討論感興趣的研究問題。這些成果於本實驗室成立前完成。",
       "body_en": "How can a viscous specimen be processed, or microorganisms concentrated for detection? Previous studies involving the PI include acoustic microfluidic sputum liquefaction and centrifugal detection of viable bacteria. Students with laboratory science, life science or biomedical backgrounds can use sample properties, controls and data interpretation to frame a research discussion. These studies were completed before this lab was established.",
       "href": "./#research",
       "label_zh": "閱讀既有研究與原始論文",
-      "label_en": "Explore previous studies and papers"
+      "label_en": "Explore previous studies and papers",
+      "evidence_links": [
+        {
+          "label_zh": "聲學微流體痰液處理｜既有研究",
+          "label_en": "Acoustic sputum processing | Previous study",
+          "href": "/#acoustic"
+        },
+        {
+          "label_zh": "離心式活菌檢測｜既有研究",
+          "label_en": "Centrifugal detection of viable bacteria | Previous study",
+          "href": "/#bacteria"
+        }
+      ],
+      "discussion_zh": "可從檢體特性、混合或濃縮前後的對照，以及影像讀取的誤差來源開始討論。實際題目再依樣本、設備與參與時間確認。",
+      "discussion_en": "Start with sample properties, comparisons before and after mixing or concentration, or sources of error in image readout. The specific project would be discussed in relation to samples, equipment and your available time.",
+      "starter_resource": {
+        "label_zh": "菌落影像計數教學",
+        "label_en": "Colony-counting teaching tool",
+        "href": "/web-cfu-lite/",
+        "body_zh": "以工具內建的合成範例，練習比較自動計數與人工檢查，並記錄可能的誤差來源。",
+        "body_en": "Use the built-in synthetic example to compare automated counting with manual inspection and note possible sources of error."
+      }
     },
     {
+      "topic_id": "amr",
       "title_zh": "微流體與微生物抗藥性",
       "title_en": "Microfluidics and antimicrobial resistance",
       "body_zh": "目前研究探索在微流體平台中觀察微生物對抗菌藥物的反應，並發展抗藥性相關基因的檢測方向。微生物學、分子生物學及醫學檢驗背景，可對應培養條件、檢測標的與驗證設計等問題。方法、設備配置與驗證範圍仍依研究進度調整。",
       "body_en": "Current work explores microbial responses to antimicrobial agents in microfluidic platforms, alongside detection approaches for resistance-associated genes. Microbiology, molecular biology and laboratory science backgrounds connect with questions about culture conditions, detection targets and validation design. Methods, equipment configurations and validation scope continue to develop with the research.",
       "href": "./#current-amr",
       "label_zh": "了解進行中的抗藥性研究",
-      "label_en": "Read about current AMR research"
+      "label_en": "Read about current AMR research",
+      "evidence_links": [
+        {
+          "label_zh": "表現型微流體分析｜進行中方向",
+          "label_en": "Phenotypic microfluidic analysis | Current direction",
+          "href": "/#amr-phenotype"
+        },
+        {
+          "label_zh": "抗藥性相關基因檢測｜進行中方向",
+          "label_en": "Resistance-associated gene detection | Current direction",
+          "href": "/#amr-genotype"
+        }
+      ],
+      "discussion_zh": "可先討論要觀察哪些生長或反應變化、需要何種對照，以及如何區分表現型訊號與基因資訊。研究標的與實驗條件再依目前計畫確認。",
+      "discussion_en": "Discuss which growth or response changes to observe, the controls they require, and how phenotypic signals differ from genetic information. Targets and experimental conditions would be confirmed within the current research plan.",
+      "starter_resource": {
+        "label_zh": "MIC 與 Checkerboard 教學",
+        "label_en": "MIC and checkerboard teaching tool",
+        "href": "/web-mic-checkerboard/",
+        "body_zh": "使用虛構微孔盤資料，練習辨認生長、抑制與 MIC。這個工具提供概念練習，所呈現的數值不是本實驗室研究結果。",
+        "body_en": "Use the synthetic plate data to practice identifying growth, inhibition and MIC. The tool illustrates concepts; its values are not research results from this lab."
+      }
     },
     {
+      "topic_id": "engineering",
       "title_zh": "晶片製作、訊號讀取與系統整合",
       "title_en": "Chip fabrication, readout and system integration",
       "body_zh": "如何將流道設計做成原型，再取得可以比較的量測資料？技術頁介紹雷射加工、微銑切、3D 列印與表面功能化。感測、訊號處理、機構或材料背景，可對應製作條件、量測介面及操作流程的研究問題。自動化二維掃描與 AI 分析目前列為規劃與評估方向，實際採用的工具依題目決定。",
       "body_en": "How can a channel design become a prototype that produces comparable measurements? Our techniques page describes laser machining, micromilling, 3D printing and surface functionalization. Backgrounds in sensing, signal processing, mechanical design or materials connect with questions about fabrication, readout interfaces and operating workflows. Automated two-dimensional scanning and AI analysis are planned or being evaluated; tools are selected for each research question.",
       "href": "techniques.html",
       "label_zh": "查看製作與實驗技術",
-      "label_en": "Explore fabrication and experimental techniques"
+      "label_en": "Explore fabrication and experimental techniques",
+      "evidence_links": [
+        {
+          "label_zh": "雷射微流道製程｜技術介紹",
+          "label_en": "Laser microchannel fabrication | Technique overview",
+          "href": "/techniques.html#tech-1"
+        },
+        {
+          "label_zh": "微銑切與原型製作｜技術介紹",
+          "label_en": "Micromilling and prototyping | Technique overview",
+          "href": "/techniques.html#tech-2"
+        }
+      ],
+      "discussion_zh": "可從流道幾何與加工限制、流體控制的操作流程，或影像與光譜讀取的資料品質選一個問題切入。依既有能力選擇可測試的小問題，再討論需要的工具與驗證。",
+      "discussion_en": "Choose a question about channel geometry and fabrication limits, fluid-control workflows, or data quality in imaging and spectral readout. Build on your existing skills to define a testable question, then discuss suitable tools and validation.",
+      "starter_resource": {
+        "label_zh": "微流體參數計算器",
+        "label_en": "Microfluidic parameter calculator",
+        "href": "/resources/microfluidic-calculator.html",
+        "body_zh": "固定流量，改變流道寬度或高度，觀察壓降與流速如何改變，並留意計算模型的假設。",
+        "body_en": "Hold flow rate constant, change channel width or height, and observe the effects on pressure drop and velocity while checking the model assumptions."
+      }
     }
   ],
   "admissions_intro_zh": "這些資訊供台灣、香港、澳門、馬來西亞、新加坡及其他華語地區的學生查閱。請依個人資格確認適用的招生管道；使用語言或目前居住地不能單獨決定申請身分。當年度開放系所、資格與名額，請查閱學校招生簡章。",

@@ -1,0 +1,13 @@
+<div class="contact-inquiry-context" id="contact-inquiry-context" hidden>
+  <label for="contact-topic">這次想討論的主題<span lang="en">Topic for this inquiry</span></label>
+  <select id="contact-topic"><option value="">自行描述 / Describe it in your message</option>{% for topic in site.data.inquiry_topics %}<option value="{{ topic.id }}">{{ topic.zh | escape }} / {{ topic.en | escape }}</option>{% endfor %}</select>
+  <input type="hidden" name="inquiry_topic" id="contact-topic-label" value="">
+  <p class="inquiry-note" id="contact-topic-note"></p>
+</div>
+<div class="incoming-inquiry" id="incoming-inquiry" hidden aria-labelledby="incoming-inquiry-title">
+  <h4 id="incoming-inquiry-title">您已有留言，請選擇如何處理新草稿<span lang="en">Your existing message is preserved. Choose what to do with the new draft.</span></h4>
+  <label for="incoming-inquiry-text">新草稿<span lang="en">New draft</span></label>
+  <textarea id="incoming-inquiry-text" readonly rows="5"></textarea>
+  <div class="inquiry-actions"><button class="inquiry-secondary" type="button" id="inquiry-append">加在原留言後<span lang="en">Append to my message</span></button><button class="inquiry-secondary" type="button" id="inquiry-keep">保留原留言<span lang="en">Keep my message</span></button></div>
+</div>
+<p class="inquiry-status" id="contact-draft-status" role="status" aria-live="polite"></p>

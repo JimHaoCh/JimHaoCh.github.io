@@ -18,6 +18,9 @@
   const language = $('.lab-helper__language');
   let lang = 'zh';
   let history = [{ type: 'home' }];
+  let renderedHistory = [];
+  let renderedLanguage = '';
+  let renderedContext = '';
   const copy = {
     zh: {
       title:'實驗室小幫手', status:'● 研究・技術・合作資訊導覽', home:'主題', reset:'重新開始',
@@ -28,7 +31,8 @@
       empty:'目前沒有找到足夠吻合的內容。請換個關鍵字，或選擇下方主題、聯絡實驗室。',
       viewTopics:'查看所有主題', contact:'聯絡實驗室', link:'查看相關資訊',
       research:'研究與資訊導覽', topics:'主題選單', studentChoose:'請選擇學生常見問題分類，或直接查詢：',
-      studentPopular:'熱門學生問題', studentBack:'返回學生問題分類'
+      studentPopular:'熱門學生問題', studentBack:'返回學生問題分類',
+      startHere:'從這裡開始', studentStart:'學生研究與申請', collaborationStart:'合作需求與下一步', allTopics:'所有主題'
     },
     en: {
       title:'Lab guide', status:'● Research · techniques · collaboration', home:'Topics', reset:'Start over',
@@ -39,7 +43,8 @@
       empty:'No close match was found. Try another keyword, browse the topics or contact the lab.',
       viewTopics:'View all topics', contact:'Contact the lab', link:'Explore related information',
       research:'LAB INFORMATION', topics:'Explore topics', studentChoose:'Choose a student topic or start with a frequent question:',
-      studentPopular:'Frequently asked', studentBack:'Back to student topics'
+      studentPopular:'Frequently asked', studentBack:'Back to student topics',
+      startHere:'Start here', studentStart:'Student research and admissions', collaborationStart:'Project enquiries and next steps', allTopics:'All topics'
     }
   };
   const t = key => copy[lang][key];
@@ -85,6 +90,14 @@
   function resultChoices(container, ids) {
     choices(container, ids.map(id => entries.get(id)).filter(Boolean).map(entry => ({label: local(entry.title), action:'answer', id:entry.id})), 'lab-helper__choices--questions');
   }
+  function homeShortcuts() {
+    const path=location.pathname.replace(/index\.html$/, '');
+    if(path==='/collaboration.html') return {label:'collaborationStart',ids:['existing-design','chip-design','system-integration']};
+    if(path==='/join.html' || /^#(?:join|student-|faq-student-|masters-)/.test(location.hash)) {
+      return {label:'studentStart',ids:['student-research-fit','admission-routes','student-meeting-prepare']};
+    }
+    return {label:'startHere',ids:['student-research-fit','admission-routes','collaboration-overview']};
+  }
   function botBubble() {
     const outer = el('div','lab-helper__message lab-helper__message--bot');
     const bubble = el('div','lab-helper__bubble');
@@ -103,6 +116,10 @@
     if (item.type === 'home') {
       bubble.append(el('span','lab-helper__eyebrow',t('research')));
       bubble.append(el('p','',t('greet')));
+      const shortcuts=homeShortcuts();
+      bubble.append(el('span','lab-helper__related-label',t(shortcuts.label)));
+      resultChoices(bubble,shortcuts.ids);
+      bubble.append(el('span','lab-helper__related-label',t('allTopics')));
       groupChoices(bubble);
     } else if (item.type === 'group') {
       const group = groups.get(item.id);
@@ -112,7 +129,7 @@
         bubble.append(el('p','',t('studentChoose')));
         choices(bubble, Array.from(studentSections.values()).map(section => ({label:section.icon+'  '+local(section),action:'student-section',id:section.id})), 'lab-helper__choices--groups');
         bubble.append(el('span','lab-helper__related-label',t('studentPopular')));
-        resultChoices(bubble, ['join-overview','student-topic','student-hours','student-funding','student-graduation-rules']);
+        resultChoices(bubble, ['admission-routes','join-overview','student-hours','student-funding','student-graduation-rules']);
       } else {
         bubble.append(el('p','',t('choose')));
         const questions = data.entries.filter(entry => entry.group === group.id).map(entry => entry.id);
@@ -158,8 +175,15 @@
     input.placeholder=t('placeholder');
     language.textContent=lang==='zh'?'EN':'中文';
     language.setAttribute('aria-label',t('language'));
-    log.replaceChildren();
-    for (const item of history) renderItem(item);
+    // Append new messages without re-announcing or replacing the existing conversation.
+    const context=homeShortcuts().label;
+    const rebuild=renderedLanguage!==lang || renderedContext!==context || !renderedHistory.every((item,index)=>item===history[index]);
+    if(rebuild)log.replaceChildren();
+    const start=rebuild?0:renderedHistory.length;
+    for (const item of history.slice(start)) renderItem(item);
+    renderedHistory=history.slice();
+    renderedLanguage=lang;
+    renderedContext=context;
     // Start at the latest response so long menus remain readable from the top.
     const latest=log.lastElementChild;
     if (latest) {
@@ -179,10 +203,19 @@
   const broadTerms = new Set(['加入','進實驗室','碩士','碩班','研究所','畢業','論文','老師','訓練','發表','準備什麼','出國','獎學金','join','masters','graduate','thesis','paper','papers','background']);
   function search(inputValue) {
     const query = norm(inputValue);
+    const admissionQuestion=/(申請|申请|報考|报考|報名|报名|入學|入学|招生|\badmissions?\b|\beligibility\b|\bapply\b|\bapplication\b)/i.test(query);
+    const studentContext=/(學生|学生|研究生|研究所|碩士|硕士|博士|港澳|香港|澳門|澳门|僑生|侨生|陸生|陆生|境外|外國|外国|國際|国际|本國|本国|台灣|台湾|\bstudents?\b|\bph\.?d\b|\bmaster[’']?s?\b|\bdoctoral\b|\binternational\b|\bdomestic\b|hong kong|maca[ou]|overseas chinese)/i.test(query);
+    const fundingQuestion=/(獎|奖|薪|補助|补助|資助|资助|scholarship|stipend|funding|financial)/i.test(query);
+    const collaborationQuestion=/(產學|产学|企業合作|企业合作|合作申請|合作申请|\bindustry\b|\bcollaboration\b|\bpartnership\b)/i.test(query);
+    if(admissionQuestion && studentContext && !fundingQuestion && !collaborationQuestion && entries.has('admission-routes')) return {ids:['admission-routes']};
+    // Summer research visits and enrolled students' outside internships are different questions.
+    if(/(暑期實習|暑假實習|暑期实习|暑假实习|summer internship)/i.test(query) && !/(企業|企业|業界|业界|industry|company|part.time|打工)/i.test(query)) {
+      return {ids:['student-undergrad','student-summer','student-internship']};
+    }
     const ambiguous = {
       '細胞':['cell-culture','microscope','organ-chip'], 'cell':['cell-culture','microscope','organ-chip'], 'cells':['cell-culture','microscope','organ-chip'],
       '晶片':['chip-design','fabrication','materials'], 'chip':['chip-design','fabrication','materials'],
-      '微流體':['microfluidics','chip-design','fabrication'], 'microfluidics':['microfluidics','chip-design','fabrication']
+      '微流體':['microfluidics','chip-design','fabrication'], '微流控':['microfluidics','chip-design','fabrication'], 'microfluidics':['microfluidics','chip-design','fabrication']
     };
     if (ambiguous[query]) return {ids:ambiguous[query]};
     const ranked=[];
@@ -241,7 +274,10 @@
   });
   log.addEventListener('click',event=>{
     const link=event.target.closest('a');
-    if (link) { close(false); return; }
+    if (link) {
+      close(link.target==='_blank' || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey);
+      return;
+    }
     const button=event.target.closest('button[data-action]');
     if (!button) return;
     const kind=button.dataset.action,id=button.dataset.id;

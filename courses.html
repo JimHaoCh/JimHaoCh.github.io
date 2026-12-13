@@ -10,8 +10,8 @@ description: 醫技線上資源：國考、專科職涯、生理檢查與 ECG、
 <head>
   {% include page-head.html %}
   <link rel="stylesheet" href="/online-tools.css?v=20261102-databases2">
-  <link rel="stylesheet" href="/resource-search.css?v=20261028-1">
-  <script defer src="/resource-search.js?v=20261102-databases2"></script>
+  <link rel="stylesheet" href="/resource-search.css?v=20261213-journeys1">
+  <script defer src="/resource-search.js?v=20261213-journeys1"></script>
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容 / Skip to content</a>
@@ -43,7 +43,7 @@ description: 醫技線上資源：國考、專科職涯、生理檢查與 ECG、
             <select id="resource-search-category" aria-controls="resource-search-results">
               <option value="all">所有領域 / All topics</option>
               {% for item in site.data.resource_categories %}
-              <option value="{{ item.id | escape }}">{{ item.name_zh | escape }}</option>
+              <option value="{{ item.id | escape }}">{{ item.name_zh | escape }} / {{ item.name_en | escape }}</option>
               {% endfor %}
             </select>
           </div>
@@ -88,11 +88,14 @@ description: 醫技線上資源：國考、專科職涯、生理檢查與 ECG、
           <button type="button" data-resource-query="Cell Painting">Cell Painting</button>
         </div>
         <div class="resource-search-result-head">
-          <p class="resource-search-status" id="resource-search-status" role="status" aria-live="polite">正在準備搜尋資料；下方仍可依分類瀏覽所有資源。</p>
-          <button type="button" class="resource-search-clear" id="resource-search-clear" hidden>清除條件</button>
+          <p class="resource-search-status" id="resource-search-status" role="status" aria-live="polite">正在準備搜尋資料；下方仍可依分類瀏覽所有資源。<span lang="en">Preparing search data. You can also browse the categories below.</span></p>
+          <div class="resource-search-result-actions">
+            <button type="button" class="resource-search-clear" id="resource-search-retry" hidden>重新載入 / Retry</button>
+            <button type="button" class="resource-search-clear" id="resource-search-clear" hidden>清除條件 / Clear</button>
+          </div>
         </div>
         <div class="resource-search-results" id="resource-search-results" aria-label="搜尋結果 / Search results"></div>
-        <button type="button" class="resource-search-more" id="resource-search-more" hidden>顯示更多結果</button>
+        <button type="button" class="resource-search-more" id="resource-search-more" hidden>顯示更多結果 / Show more results</button>
         <small class="resource-search-footer">搜尋於瀏覽器中執行，不會上傳你的查詢內容。結果依名稱、功能與中英文關鍵詞相關性排序，並非 AI 診斷或專業判定。<span lang="en">Private, browser-local search. Results are ranked by keyword relevance, not AI or clinical judgment.</span></small>
       </section>
       <section class="resource-hub-grid" aria-label="線上資源功能分類 / Resource categories">

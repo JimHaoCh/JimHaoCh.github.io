@@ -76,6 +76,12 @@
     web: "線上即用", app: "手機 App", software: "安裝軟體",
     reference: "專業資料", download: "下載資源"
   };
+  const CATEGORY_EN = {
+    exam: "Exam preparation", career: "Specialist careers", imaging: "Microscopy and imaging",
+    diagnostics: "Microbiology and diagnostics", clinical: "Clinical techniques", molecular: "Molecular testing",
+    databases: "Research databases", engineering: "Microfluidics and engineering", templates: "Research templates", apps: "Science apps"
+  };
+  const TYPE_EN = {web:"Web tools", app:"Mobile apps", software:"Software", reference:"References", download:"Downloads"};
   const norm = value => String(value || "").normalize("NFKC").toLocaleLowerCase().replace(/\s+/g, " ").trim();
   const safeURL = value => {
     const url = String(value || "").trim();
@@ -180,25 +186,30 @@
   function createCard(item) {
     const article=create("article","resource-search-card");
     const top=create("div","resource-search-card-top");
-    top.append(create("span","resource-search-category",CATEGORIES[item.category]||"線上資源"));
-    top.append(create("span","resource-search-type",TYPES[item.type]||"資源"));
+    top.append(create("span","resource-search-category",(CATEGORIES[item.category]||"線上資源")+" / "+(CATEGORY_EN[item.category]||"Resources")));
+    top.append(create("span","resource-search-type",(TYPES[item.type]||"資源")+" / "+(TYPE_EN[item.type]||"Resources")));
     article.append(top);
     article.append(create("h3","resource-search-title",item.title));
     if(item.subtitle && norm(item.subtitle)!==norm(item.title))article.append(create("p","resource-search-subtitle",item.subtitle));
     if(item.description)article.append(create("p","resource-search-description",item.description));
+    if(item.description_en && norm(item.description_en)!==norm(item.description)){
+      const english=create("p","resource-search-description resource-search-description-en",item.description_en);
+      english.lang="en";
+      article.append(english);
+    }
     if(item.provider)article.append(create("p","resource-search-provider",item.provider));
     const actions=create("div","resource-search-actions");
     if(item.type==="app"){
       if(item.android_url){const a=link("Google Play",item.android_url,"resource-search-action");if(a)actions.append(a);}
       if(item.ios_url){const a=link("App Store",item.ios_url,"resource-search-action");if(a)actions.append(a);}
-      const related=link("查看 App 分類",item.path,"resource-search-secondary");
+      const related=link("查看 App 分類 / App category",item.path,"resource-search-secondary");
       if(related)actions.append(related);
     }else{
-      const actionType={web:"開啟工具",software:"查看軟體",reference:"開啟資源",download:"取得資源"}[item.type] || "開啟";
+      const actionType={web:"開啟工具 / Open tool",software:"查看軟體 / View software",reference:"開啟資源 / Open resource",download:"取得資源 / Get resource"}[item.type] || "開啟 / Open";
       const primary=link(actionType,item.url,"resource-search-action");
       if(primary)actions.append(primary);
       if(item.path && item.path!==item.url){
-        const secondary=link("查看分類",item.path,"resource-search-secondary");
+        const secondary=link("查看分類 / Browse category",item.path,"resource-search-secondary");
         if(secondary)actions.append(secondary);
       }
     }
@@ -213,53 +224,95 @@
     const status=document.getElementById("resource-search-status");
     const more=document.getElementById("resource-search-more");
     const clear=document.getElementById("resource-search-clear");
+    const retry=document.getElementById("resource-search-retry");
     const suggestions=document.querySelectorAll("[data-resource-query]");
     if(!input||!category||!type||!results||!status||!more||!clear) return;
-    let rows=[],shown=8,ready=false;
-    function render(){
+    let rows=[],shown=8,loadState="idle";
+    function setStatus(zh,en){
+      const english=create("span","",en);
+      english.lang="en";
+      status.replaceChildren(create("span","",zh),english);
+    }
+    function render(append=false){
       const query=input.value.trim();
       const active=!!query || category.value!=="all" || type.value!=="all";
       clear.hidden=!active;
-      results.replaceChildren();
-      more.hidden=true;
-      if(!active){status.textContent="輸入需求，或點選下方常見搜尋範例。";return;}
-      if(!ready){status.textContent="正在載入檢索資料…";return;}
+      if(!append)results.replaceChildren();
+      if(!append)more.hidden=true;
+      results.setAttribute("aria-busy",String(loadState==="loading"));
+      if(retry)retry.hidden=loadState!=="error";
+      if(loadState==="error"){
+        setStatus("搜尋資料暫時無法載入。可重試，或使用下方分類瀏覽。","Search data could not be loaded. Retry or browse the categories below.");
+        return;
+      }
+      if(loadState!=="ready"){
+        setStatus("正在載入檢索資料…","Loading search data…");
+        return;
+      }
+      if(!active){
+        setStatus("輸入需求，或點選下方常見搜尋範例。","Enter a task or choose an example search.");
+        return;
+      }
       const found=rows.map(item=>({item,score:searchScore(item,query,category.value,type.value)}))
         .filter(x=>query ? x.score>0 : x.score>=0)
         .sort((a,b)=>b.score-a.score || a.item.title.localeCompare(b.item.title,"zh-Hant"));
-      status.textContent=found.length ? "找到 "+found.length+" 項資源，依相關性排序 · "+found.length+" results" :
-        "找不到完全符合的資源，請縮短關鍵字或調整分類。";
-      for(const entry of found.slice(0,shown))results.append(createCard(entry.item));
+      if(found.length){
+        setStatus("找到 "+found.length+" 項資源，顯示 "+Math.min(shown,found.length)+" 項，依相關性排序。",
+          "Showing "+Math.min(shown,found.length)+" of "+found.length+" resources, ranked by relevance.");
+      }else{
+        setStatus("找不到符合目前條件的資源，請縮短關鍵字或調整分類。","No resources match the current filters. Try a shorter query or adjust the filters.");
+      }
+      const start=append?results.childElementCount:0;
+      for(const entry of found.slice(start,shown))results.append(createCard(entry.item));
       more.hidden=found.length<=shown;
-      if(!more.hidden)more.textContent="顯示更多結果（還有 "+(found.length-shown)+" 項）";
+      if(!more.hidden)more.textContent="顯示更多 / Show more ("+(found.length-shown)+" 項 / remaining)";
     }
     const update=()=>{shown=8;render();};
     input.addEventListener("input",update);
     category.addEventListener("change",update);
     type.addEventListener("change",update);
-    more.addEventListener("click",()=>{shown+=8;render();});
+    more.addEventListener("click",event=>{
+      const nextIndex=results.childElementCount;
+      const hadFocus=document.activeElement===more;
+      shown+=8;
+      render(true);
+      // Retain existing cards and give keyboard users a route into the new results.
+      const next=results.children[nextIndex];
+      if(next && (event.detail===0 || (more.hidden && hadFocus))){
+        next.tabIndex=-1;
+        next.focus();
+      }
+    });
     clear.addEventListener("click",()=>{input.value="";category.value="all";type.value="all";update();input.focus();});
     suggestions.forEach(button=>button.addEventListener("click",()=>{
       input.value=button.dataset.resourceQuery || "";
-      category.value="all";type.value="all";update();input.focus();
+      update();
     }));
-    try{
-      const response=await fetch("/resources/search-index.json?v=20261102-databases2",{cache:"no-cache"});
-      if(!response.ok)throw new Error("HTTP "+response.status);
-      const data=await response.json();
-      if(!Array.isArray(data))throw new Error("Search index malformed");
-      const ids=new Set();
-      rows=data.filter(x=>x && x.title && safeURL(x.url) && CATEGORIES[x.category] && TYPES[x.type])
-        .filter(x=>{const id=String(x.id || x.url);if(ids.has(id))return false;ids.add(id);return true;})
-        .map(x=>({...x,_searchParts:keyParts(x)}));
-      ready=true;
+    async function loadRows(){
+      if(loadState==="loading")return;
+      loadState="loading";
       render();
-    }catch(err){
-      status.textContent="搜尋資料暫時無法載入，仍可使用下方十大分類瀏覽。請稍後重新整理。";
-      more.hidden=true;
-      clear.hidden=true;
-      results.replaceChildren();
+      try{
+        const response=await fetch("/resources/search-index.json?v=20261102-databases2",{cache:"no-cache"});
+        if(!response.ok)throw new Error("HTTP "+response.status);
+        const data=await response.json();
+        if(!Array.isArray(data))throw new Error("Search index malformed");
+        const ids=new Set();
+        rows=data.filter(x=>x && x.title && safeURL(x.url) && CATEGORIES[x.category] && TYPES[x.type])
+          .filter(x=>{const id=String(x.id || x.url);if(ids.has(id))return false;ids.add(id);return true;})
+          .map(x=>({...x,_searchParts:keyParts(x)}));
+        loadState="ready";
+      }catch(err){
+        loadState="error";
+      }
+      render();
     }
+    retry?.addEventListener("click",()=>{
+      status.tabIndex=-1;
+      status.focus({preventScroll:true});
+      loadRows();
+    });
+    await loadRows();
   };
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});
   else init();
