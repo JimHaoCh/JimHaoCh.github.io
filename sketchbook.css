@@ -10,7 +10,7 @@
 .folio figure{margin:0;min-width:0}
 .folio svg{display:block;width:100%;height:auto}
 .folio-cover svg,.folio-sheet svg{background-color:#f4f9fe;background-image:linear-gradient(#38769d10 1px,transparent 1px),linear-gradient(90deg,#38769d10 1px,transparent 1px);background-size:24px 24px;border:1px solid #d2e0ed;border-radius:3px}
-.folio-cover svg{background-color:#eff6fb;border-radius:52% 48% 46% 54%/50% 44% 56% 50%;border:0}
+.folio-cover svg{background-color:#eff6fb;border-radius:16px}
 .folio figcaption{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap;font-size:.88rem;padding:14px 0;color:#496680}
 .folio .folio-cover figcaption{justify-content:center}
 .folio-link{display:inline-flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;margin-top:.7rem;font-weight:700;text-decoration:none;border-bottom:2px solid #eda759;padding:6px 0}

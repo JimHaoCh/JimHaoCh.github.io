@@ -18,4 +18,4 @@
 <g transform="matrix(1 .3 -1 .535 289 248)" stroke-width="2">
 <circle cx="0" cy="0" r="8" fill="#b5d3ed"/><circle cx="28" cy="0" r="8" fill="#b5d3ed"/><circle cx="56" cy="0" r="8" fill="#b5d3ed"/><circle cx="84" cy="0" r="8" fill="#b5d3ed"/><circle cx="0" cy="27" r="8" fill="#b5d3ed"/><circle cx="28" cy="27" r="8" fill="#ffb45b"/><circle cx="56" cy="27" r="8" fill="#b5d3ed"/><circle cx="84" cy="27" r="8" fill="#b5d3ed"/><circle cx="0" cy="54" r="8" fill="#b5d3ed"/><circle cx="28" cy="54" r="8" fill="#b5d3ed"/><circle cx="56" cy="54" r="8" fill="#b5d3ed"/><circle cx="84" cy="54" r="8" fill="#b5d3ed"/></g>
 <path d="M269 218h62m-31-31v62" stroke="#dd803d" stroke-dasharray="4 6"/>
-<g stroke="none" fill="#214c79" font-family="system-ui,sans-serif" font-size="19" font-weight="600"><text x="42" y="37">Controls</text><text x="516" y="51" text-anchor="middle">Imaging</text><text x="122" y="359">Chip</text></g></g></svg>
+<g stroke="none" fill="#214c79" font-family="system-ui,sans-serif" font-size="19" font-weight="600"><text x="42" y="37">Controls</text><text x="533" y="43" text-anchor="middle">Imaging</text><text x="112" y="359">Chip</text></g></g></svg>
