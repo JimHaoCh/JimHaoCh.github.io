@@ -9,7 +9,7 @@ description: 用合成影像找出計數誤差，依課程與時間挑選醫技�
 <html lang="zh-Hant">
 <head>
   {% include page-head.html %}
-  <link rel="stylesheet" href="/virtual-lab.css?v=20261216-1">
+  <link rel="stylesheet" href="/virtual-lab.css?v=20261216-3">
   <script src="/virtual-lab.js?v=20261216-1" defer></script>
 </head>
 <body>
@@ -17,7 +17,10 @@ description: 用合成影像找出計數誤差，依課程與時間挑選醫技�
 {% include header.html %}
 <main class="subpage vl" id="main">
   <div class="wrap">
-    <div class="vl-trail"><a href="/courses.html">← 線上資源 / Online resources</a><a href="#lessons">選擇練習 / Browse activities ↓</a></div>
+    <div class="vl-trail">
+      <a href="/courses.html">← 線上資源 <span lang="en">Online resources</span></a>
+      <a href="#lessons">選擇練習 ↓ <span lang="en">Browse activities</span></a>
+    </div>
     <div class="vl-intro">
       <h1>醫技虛擬實驗室<span lang="en">MedTech Virtual Lab</span></h1>
       <p>先看圖、做判斷，再和同學比對證據。也可以從下方選一堂適合今天的練習。<span lang="en">Make a prediction, check the evidence and compare your reasoning. Or pick an activity below.</span></p>
@@ -25,7 +28,7 @@ description: 用合成影像找出計數誤差，依課程與時間挑選醫技�
 
     <section class="vl-feature" id="challenge" aria-labelledby="vl-title">
       <div class="vl-invite">
-        <p class="eyebrow">IMAGE REVIEW · 5 MIN</p>
+        <p class="eyebrow" lang="en">IMAGE REVIEW · 5 MIN</p>
         <h2 id="vl-title">都數到 12 顆，就都數對了嗎？<span lang="en">Both counts are 12. Are both correct?</span></h2>
         <p>同一張合成圖上，A、B 各畫了 12 個圈。每顆亮點都應有一個圈。切換圖層比較，選出 B 漏圈或多圈的每一格。<span lang="en">Each bright particle should have one ring. Compare the two overlays, then select every square where B misses a particle or adds an extra ring.</span></p>
         <div class="vl-live" hidden>
@@ -41,21 +44,14 @@ description: 用合成影像找出計數誤差，依課程與時間挑選醫技�
             <p data-vl-help="study" hidden>先找亮點外沒有圈的位置，再找只有圈的位置。每選一格，即時查看提示。<span lang="en">Find dots without rings, then rings without dots. Each choice gives immediate feedback.</span></p>
             <p data-vl-help="challenge" hidden>只看 B，一次圈選所有錯誤。核對時只顯示是否全對及嘗試次數。<span lang="en">Use B alone. Each check reports only success or retry and your attempt count.</span></p>
           </div>
-          <div class="vl-actions">
-            <button type="button" id="vl-check" class="vl-primary">核對答案 / Check</button>
-            <button type="button" id="vl-key" aria-controls="vl-answer" aria-expanded="false" hidden>顯示解答 / Reveal key</button>
-            <button type="button" id="vl-reset">重新練習 / Reset</button>
-          </div>
-          <div id="vl-feedback" role="status" aria-live="polite"></div>
-          <div id="vl-answer" hidden>
-            <strong>「!」標出 B 的錯誤 / ! marks errors in B</strong>
-            <p>漏圈 / Missed　A3、C4<br>多圈 / Extra　B2、D3</p>
-            <p>方法 A 全部圈對。B 圈對 10 顆，漏掉 2 顆，卻把 2 處背景也圈入。這兩種誤差剛好抵消。<span lang="en">A matches all 12. B marks 10 correctly, misses 2 and adds 2 background marks. The two errors cancel in the total.</span></p>
-          </div>
         </div>
         <noscript>互動圖需要 JavaScript。可先思考兩種計數誤差如何抵消，或直接選擇下方課程。<span lang="en">The interactive image requires JavaScript. Consider how two counting errors might cancel, or browse activities below.</span></noscript>
       </div>
       <div class="vl-desk vl-live" hidden>
+        <div class="vl-instrument" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/></svg>
+          <span>合成影像</span><span lang="en">SYNTHETIC IMAGE</span><span>4 × 4</span>
+        </div>
         <div class="vl-switch" role="group" aria-label="圖層 / Overlay">
           <button type="button" data-vl-layer="source" aria-pressed="false">原圖 / Image</button>
           <button type="button" data-vl-layer="a" aria-pressed="false">A · 12</button>
@@ -65,9 +61,22 @@ description: 用合成影像找出計數誤差，依課程與時間挑選醫技�
         <div class="vl-legend">
           <span><i class="vl-example-dot"></i>亮點 / Particle</span>
           <span><i class="vl-example-ring"></i>標記 / Ring</span>
-          <strong id="vl-selected">✓ 0</strong>
+          <span class="vl-reading">已選 <span lang="en">Selected</span> <strong id="vl-selected">✓ 0</strong></span>
         </div>
         <p id="vl-controls">點選格子可勾選或取消，也能用方向鍵移動及空白鍵選取。切換圖層會保留勾選。<span lang="en">Tap a square or use arrow keys and Space. Selections stay when switching layers.</span></p>
+      </div>
+      <div class="vl-verify vl-live" hidden>
+        <div class="vl-actions">
+          <button type="button" id="vl-check" class="vl-primary">核對答案 / Check</button>
+          <button type="button" id="vl-key" class="vl-primary" aria-controls="vl-answer" aria-expanded="false" hidden>顯示解答 / Reveal key</button>
+          <button type="button" id="vl-reset">重新練習 / Reset</button>
+        </div>
+        <div id="vl-feedback" role="status" aria-live="polite"></div>
+        <div id="vl-answer" hidden>
+          <strong>「!」標出 B 的錯誤 / ! marks errors in B</strong>
+          <p>漏圈 / Missed　A3、C4<br>多圈 / Extra　B2、D3</p>
+          <p>方法 A 全部圈對。B 圈對 10 顆，漏掉 2 顆，卻把 2 處背景也圈入。這兩種誤差剛好抵消。<span lang="en">A matches all 12. B marks 10 correctly, misses 2 and adds 2 background marks. The two errors cancel in the total.</span></p>
+        </div>
       </div>
       <div class="vl-extras">
         <details class="vl-live" hidden>
@@ -93,7 +102,7 @@ description: 用合成影像找出計數誤差，依課程與時間挑選醫技�
     </section>
 
     <section id="lessons" aria-labelledby="vl-catalog">
-      <p class="eyebrow">ACTIVITY LIBRARY</p>
+      <p class="eyebrow" lang="en">ACTIVITY LIBRARY</p>
       <h2 id="vl-catalog">依課程與時間選擇練習<span lang="en">Choose a topic and a time slot</span></h2>
       <p>展開一題，先想好自己的答案，再使用工具或查看討論提示。時間為教學安排建議，部分工具需自備課堂素材。<span lang="en">Open a question and predict the result before using the tool or reading the discussion note. Times are estimates. Some tools require class materials.</span></p>
       <div class="vl-filter vl-live" hidden>
@@ -124,6 +133,7 @@ description: 用合成影像找出計數誤差，依課程與時間挑選醫技�
           <summary>
             <span class="vl-time">{{ lesson.mins }} min</span>
             <span>{% if lesson.id == 'microfluidic-calculator' %}矩形微流道計算器<span lang="en">Microfluidic Calculator</span>{% else %}{{ tool.title | escape }}<span lang="en">{{ tool.name | escape }}</span>{% endif %}</span>
+            <span class="vl-course">{% case lesson.topic %}{% when 'imaging' %}鏡檢與影像<span lang="en">Microscopy &amp; imaging</span>{% when 'blood' %}血液學<span lang="en">Hematology</span>{% when 'micro' %}微生物學<span lang="en">Microbiology</span>{% when 'engineering' %}微流體<span lang="en">Microfluidics</span>{% endcase %}</span>
           </summary>
           <div class="vl-lesson-content">
             <div>

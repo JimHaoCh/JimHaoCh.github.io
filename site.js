@@ -6,7 +6,7 @@ pageHeader?.classList.add('navigation-ready');
 function setMenu(open) {
   if (!menu || !nav) return;
   menu.setAttribute('aria-expanded', String(open));
-  menu.setAttribute('aria-label', open ? '關閉全站選單' : `開啟全站選單，${nav.querySelectorAll('a').length} 個入口`);
+  menu.setAttribute('aria-label', open ? '關閉全站選單 / Close site menu' : `開啟全站選單，${nav.querySelectorAll('a').length} 個入口 / Open site menu`);
   nav.classList.toggle('open', open);
   if (!open && moreMenu) moreMenu.open = false;
 }
@@ -16,6 +16,9 @@ nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', event 
   if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) closeNavigation();
 }));
 document.addEventListener('click', event => { if (pageHeader && !pageHeader.contains(event.target)) closeNavigation(); });
+document.addEventListener('focusin', event => {
+  if (nav?.classList.contains('open') && pageHeader && !pageHeader.contains(event.target)) closeNavigation();
+});
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && (nav?.classList.contains('open') || moreMenu?.open)) {
     const mobileOpen = nav?.classList.contains('open');

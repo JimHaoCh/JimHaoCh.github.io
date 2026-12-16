@@ -9,7 +9,7 @@ schema_type: WebPage
 <html lang="zh-Hant">
 <head>
   {% include page-head.html %}
-  <link rel="stylesheet" href="/explore.css?v=20261216-1">
+  <link rel="stylesheet" href="/explore.css?v=20261216-3">
   <script defer src="/assets/js/microfluidic-physics.js?v=20261026-eng1"></script>
   <script defer src="/explore.js?v=20261216-1"></script>
 </head>
@@ -22,9 +22,9 @@ schema_type: WebPage
     <h1>一片晶片，三個研究問題<span lang="en">One chip, three questions</span></h1>
     <p>先拆開晶片，再調整流道，最後觀察讀值。從你最想解決的問題開始。<span lang="en">Explore the layers, change the channel geometry, or inspect a signal. Start anywhere.</span></p>
     <div class="ex-jump" role="navigation" aria-label="本頁導覽 / On this page">
-      <a href="#chip">01　晶片結構 <small lang="en">Chip layers</small></a>
-      <a href="#flow">02　流道幾何 <small lang="en">Flow</small></a>
-      <a href="#optics">03　訊號判讀 <small lang="en">Optics</small></a>
+      <a href="#chip"><b>01</b>晶片結構 <small lang="en">Chip layers</small></a>
+      <a href="#flow"><b>02</b>流道幾何 <small lang="en">Flow</small></a>
+      <a href="#optics"><b>03</b>訊號判讀 <small lang="en">Optics</small></a>
       <a href="#pathways">研究方向 <small lang="en">Find a project →</small></a>
     </div>
     <noscript>開啟 JavaScript 即可調整模型，或直接閱讀下方的圖解與研究方向。<span lang="en">Enable JavaScript for the interactive models, or read the illustrated guide below.</span></noscript>
@@ -34,7 +34,7 @@ schema_type: WebPage
       <div class="ex-copy">
         <p class="eyebrow">01　/　DEVICE DESIGN</p>
         <h2 id="ex-chip-title">光從哪裡穿過晶片？<span lang="en">Where does light pass through?</span></h2>
-        <p>試著沿著虛線，找出光束穿過的各層。選一層，看看它如何影響讀值。<span lang="en">Follow the dashed light path. Select a layer to see how it affects the measurement.</span></p>
+        <p>沿著橙色虛線找出光束穿過的各層。點選圖層或下方按鈕，看看它如何影響讀值。<span lang="en">Follow the dashed light path. Select a layer in the diagram or use the buttons to explore its effect.</span></p>
         <div id="ex-layers" class="ex-switch" hidden role="group" aria-label="選擇晶片層 / Select a layer">
           <button type="button" aria-pressed="true" data-layer="cover">上蓋<span lang="en">Cover</span></button>
           <button type="button" aria-pressed="false" data-layer="channel">流道<span lang="en">Channel</span></button>
@@ -46,7 +46,7 @@ schema_type: WebPage
           <p data-layer-note="base"><strong>基板的表面品質</strong>　想像表面有一道刮痕。它可能讓光偏離原本的方向，哪個位置的讀值會先受影響？<span lang="en"><b>Surface quality.</b> Imagine a scratch that scatters the transmitted light. Which part of the image would change?</span></p>
         </div>
       </div>
-      <figure class="ex-plate">
+      <figure class="ex-plate ex-diagram">
         <svg viewBox="0 0 480 354" role="img" aria-labelledby="ex-chip-svg-title ex-chip-svg-desc">
           <title id="ex-chip-svg-title">透射量測晶片分層示意圖 / Exploded view of a transmission chip</title>
           <desc id="ex-chip-svg-desc">從上到下為透明上蓋、流道與基板。橙色虛線代表垂直光路。A vertical dashed beam crosses the cover, channel and base.</desc>
@@ -85,7 +85,7 @@ schema_type: WebPage
           <path d="M217 313 224 326 231 313" fill="#b95300"/>
           <circle cx="224" cy="168" r="7" fill="#ffad55" stroke="#923f04" stroke-width="1.8"/>
         </svg>
-        <figcaption>透射光路示意圖，未按比例繪製。<span lang="en">Transmission geometry · schematic, not to scale.</span></figcaption>
+        <figcaption><i class="ex-key ex-dash" aria-hidden="true"></i>透射光路示意圖，未按比例繪製。<span lang="en">Transmission geometry · schematic, not to scale.</span></figcaption>
       </figure>
     </div>
     <div class="wrap ex-process">
@@ -113,7 +113,7 @@ schema_type: WebPage
         </div>
         <p id="ex-feedback" class="ex-note" role="status"></p>
         <div id="ex-controls" hidden>
-          <label for="ex-height">流道高度 <small lang="en">Height</small><output id="ex-h" for="ex-height">50 µm</output></label>
+          <label for="ex-height">調整流道高度 <small lang="en">Height</small><output id="ex-h" for="ex-height">50 µm</output></label>
           <input id="ex-height" type="range" min="25" max="100" value="50" step="1">
           <div class="ex-range"><span>25 µm</span><button class="ex-reset" type="button" id="ex-reset-flow">回到 50 µm / Reset</button><span>100 µm</span></div>
         </div>
@@ -126,7 +126,7 @@ schema_type: WebPage
             <div><span>平均流速 <small lang="en">Speed</small></span><strong id="ex-velocity"></strong> mm/s</div>
             <div><span>壓降 <small lang="en">Pressure drop</small></span><strong id="ex-pressure"></strong> kPa</div>
           </div>
-          <svg viewBox="0 0 420 268" role="img" aria-labelledby="ex-chart-title ex-chart-desc">
+          <svg viewBox="0 -4 420 280" role="img" aria-labelledby="ex-chart-title ex-chart-desc">
             <title id="ex-chart-title">流道高度和壓降 / Channel height and pressure drop</title>
             <desc id="ex-chart-desc">高度愈低，壓降愈高。The pressure drop increases as the channel gets shallower.</desc>
             <g class="ex-grid"><path d="M44 28H397 M44 78H397 M44 128H397 M44 178H397 M44 228H397"/></g>
@@ -142,6 +142,10 @@ schema_type: WebPage
               <rect id="ex-section" x="21" y="54" width="112" height="28" stroke="#286593" fill="#9ad8e9" stroke-width="1.5"/>
             </g>
           </svg>
+          <div class="ex-legend">
+            <div><i class="ex-key" aria-hidden="true"></i>模型壓降<span lang="en">Pressure drop</span></div>
+            <div><i class="ex-key ex-dot" aria-hidden="true"></i>目前設定<span lang="en">Selected height</span></div>
+          </div>
           <figcaption id="ex-ratio"></figcaption>
         </figure>
         <details class="ex-method">
@@ -175,7 +179,7 @@ schema_type: WebPage
             <div><span>中心讀值 <small lang="en">Center</small></span><strong id="ex-raw"></strong> a.u.</div>
             <div><span>扣除背景 <small lang="en">Center − background</small></span><strong id="ex-corrected"></strong> a.u.</div>
           </div>
-          <svg viewBox="0 0 420 255" role="img" aria-labelledby="ex-optics-title ex-optics-desc">
+          <svg viewBox="0 -6 420 254" role="img" aria-labelledby="ex-optics-title ex-optics-desc">
             <title id="ex-optics-title">模擬光學剖面 / Simulated optical profile</title>
             <desc id="ex-optics-desc">實線為讀值，虛線為已知背景，橙點是中心讀值。The solid line shows the reading, the dashed line the known background and the orange dot the center.</desc>
             <g class="ex-grid"><path d="M46 24H400 M46 69H400 M46 114H400 M46 159H400 M46 204H400"/></g>
@@ -186,7 +190,11 @@ schema_type: WebPage
             <path id="ex-baseline" stroke="#a94a00" stroke-width="2" stroke-dasharray="7 4"/>
             <circle id="ex-center" cx="223" r="5" fill="#ffad55" stroke="#873d00" stroke-width="1.5"/>
           </svg>
-          <figcaption>實線為讀值，虛線為背景，橙點標示影像中心。<span lang="en">Solid line · reading　Dashed line · background　Dot · center</span></figcaption>
+          <figcaption class="ex-legend">
+            <div><i class="ex-key" aria-hidden="true"></i>讀值<span lang="en">Reading</span></div>
+            <div><i class="ex-key ex-dash" aria-hidden="true"></i>背景<span lang="en">Background</span></div>
+            <div><i class="ex-key ex-dot" aria-hidden="true"></i>影像中心<span lang="en">Center</span></div>
+          </figcaption>
         </figure>
         <details class="ex-method">
           <summary>為什麼扣掉背景還有起伏？<span lang="en">Why does variation remain?</span></summary>

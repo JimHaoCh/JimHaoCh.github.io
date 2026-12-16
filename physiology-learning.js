@@ -40,13 +40,16 @@
         button.setAttribute("aria-pressed", String(button.dataset.physioTrack === track));
       }
       const routeLabels = {
-        all: "全部教材", foundation: "基礎辨識",
-        cases: "臨床案例", simulation: "動態模擬"
+        all: ["全部教材", "All materials"], foundation: ["基礎辨識", "Foundations"],
+        cases: ["臨床案例", "Cases"], simulation: ["動態模擬", "Simulations"]
       };
       const total = bySubject.ecg + bySubject.eeg;
-      status.textContent = "目前顯示 " + total + " 筆「" + routeLabels[track] + "」教材" +
-        "（ECG " + bySubject.ecg + "、EEG " + bySubject.eeg +
-        "）。請向下前往對應主題開啟練習網站。";
+      const [zh, en] = routeLabels[track] || routeLabels.all;
+      const count = `ECG ${bySubject.ecg} · EEG ${bySubject.eeg}`;
+      const english = document.createElement("span");
+      english.lang = "en";
+      english.textContent = `${en} · ${total} ${total === 1 ? "resource" : "resources"} (${count})`;
+      status.replaceChildren(`${zh} · 共 ${total} 筆（${count}）`, english);
     }
 
     subjectButtons.forEach(button => button.addEventListener("click", () => {
