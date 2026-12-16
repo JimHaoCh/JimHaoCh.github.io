@@ -3685,6 +3685,170 @@
         "chip-design",
         "system-integration"
       ]
+    },
+    {
+      "id": "team-sketches",
+      "group": "research",
+      "title": {
+        "zh": "在哪裡看學生研究與工程草圖？",
+        "en": "Where can I explore research sketches?"
+      },
+      "answer": {
+        "zh": "研究作品頁用團隊的晶片、控制介面和顯微影像草圖說明前期工作與規劃。展開「換你來設計」可以比較專題生與碩士生的練習。",
+        "en": "The sketchbook separates earlier work from planned integration. Open a design question to compare undergraduate and graduate assignments."
+      },
+      "keywords": [
+        "研究作品",
+        "學生作品",
+        "學生研究",
+        "学生作品",
+        "工程草圖",
+        "工程草图",
+        "研究草圖",
+        "研究草图",
+        "学生研究",
+        "學生研究作品",
+        "学生研究作品",
+        "專題成果",
+        "portfolio",
+        "sketchbook",
+        "student projects gallery",
+        "research sketches"
+      ],
+      "links": [
+        {
+          "zh": "研究草圖",
+          "en": "Sketchbook",
+          "href": "/portfolio.html"
+        },
+        {
+          "zh": "初稿與修訂",
+          "en": "Draft comparison",
+          "href": "/portfolio.html#studio"
+        }
+      ]
+    },
+    {
+      "id": "virtual-lab",
+      "group": "tech",
+      "title": {
+        "zh": "想找醫技虛擬實驗室或課堂練習？",
+        "en": "Where are the classroom activities?"
+      },
+      "answer": {
+        "zh": "可以先試合成影像的計數挑戰，再依課程、時間找練習。每個活動都有分享用的 QR Code。",
+        "en": "Start with a synthetic image challenge or choose a lesson by subject and time. Activities include QR codes."
+      },
+      "keywords": [
+        "虛擬實驗室",
+        "虚拟实验室",
+        "課堂練習",
+        "课堂练习",
+        "教學模式",
+        "影像挑戰",
+        "教師模式",
+        "virtual lab",
+        "classroom activities",
+        "teacher mode",
+        "qr code"
+      ],
+      "links": [
+        {
+          "zh": "試玩影像挑戰",
+          "en": "Image challenge",
+          "href": "/virtual-lab.html#challenge"
+        },
+        {
+          "zh": "課堂活動",
+          "en": "Class activities",
+          "href": "/virtual-lab.html#lessons"
+        }
+      ]
+    },
+    {
+      "id": "career-story",
+      "group": "research",
+      "title": {
+        "zh": "從醫技到晶片研發，可以怎麼學？",
+        "en": "How does laboratory science connect with engineering?"
+      },
+      "answer": {
+        "zh": "張老師在長庚大學校友網分享求學與產業經驗。網站也整理了各階段可試的工程與影像題目。",
+        "en": "Dr Chang’s alumni essay and career timeline connect laboratory training with engineering and industry experience."
+      },
+      "keywords": [
+        "長庚校友",
+        "长庚校友",
+        "长庚医技",
+        "跨域历程",
+        "長庚校友文章",
+        "從長庚醫技到檢驗晶片",
+        "長庚醫技",
+        "校友文章",
+        "跨域歷程",
+        "醫技轉工程",
+        "医技转工程",
+        "alumni essay",
+        "career story",
+        "career path"
+      ],
+      "links": [
+        {
+          "zh": "從醫技到晶片研發",
+          "en": "Career timeline",
+          "href": "/story.html"
+        },
+        {
+          "zh": "長庚校友原文",
+          "en": "Original alumni essay",
+          "href": "https://www.cgu.edu.tw/cguas/Subject/Detail/84844?nodeId=19991"
+        }
+      ]
+    },
+    {
+      "id": "interactive-models",
+      "group": "research",
+      "title": {
+        "zh": "可以先試試晶片和光學模擬嗎？",
+        "en": "Can I explore chip and optical models?"
+      },
+      "answer": {
+        "zh": "研究探索頁可拆解晶片示意圖、比較流道壓降，或觀察光學背景如何影響讀值。可再依興趣找研究問題。",
+        "en": "Explore chip layers, flow and optical backgrounds, then browse research questions by interest."
+      },
+      "keywords": [
+        "晶片拆解",
+        "晶片模擬",
+        "光學模擬",
+        "流道模擬",
+        "研究探索",
+        "互动研究探索",
+        "光学模拟",
+        "流道模拟",
+        "壓降模擬",
+        "芯片模拟",
+        "interactive models",
+        "optical simulation",
+        "chip layers",
+        "research explorer"
+      ],
+      "links": [
+        {
+          "zh": "晶片與流道",
+          "en": "Chip and flow",
+          "href": "/explore.html#chip"
+        },
+        {
+          "zh": "光學示例",
+          "en": "Optical model",
+          "href": "/explore.html#optics"
+        },
+        {
+          "zh": "研究方向",
+          "en": "Project paths",
+          "href": "/explore.html#pathways"
+        }
+      ]
     }
   ],
   "student_sections": [

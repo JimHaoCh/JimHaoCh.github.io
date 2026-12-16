@@ -58,3 +58,23 @@
 .lab-helper__sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 @media(max-width:600px){.lab-helper{right:14px;bottom:72px}.lab-helper__launcher{width:52px;height:52px;min-height:52px;padding:4px;justify-content:center}.lab-helper__launcher-icon{width:42px;height:42px}.lab-helper__launcher-label{display:none}.lab-helper__panel{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));width:auto;height:min(690px,calc(100dvh - 20px));min-height:0;border-radius:16px}.lab-helper__top{padding:13px 14px}.lab-helper__messages{padding:15px 13px}.lab-helper__bubble,.lab-helper__bubble p{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.lab-helper__launcher{transition:none}.lab-helper__launcher:hover{transform:none}}
+
+/* Keep the launcher clear of the lower form fields and the site menu. */
+body:has(.site-header .menu[aria-expanded=true]) .lab-helper[data-open=false],
+body:has(main input:focus,main select:focus,main textarea:focus) .lab-helper[data-open=false],
+body:has(main input:focus,main select:focus,main textarea:focus) .back-to-top{visibility:hidden}
+.lab-helper__messages{overscroll-behavior:contain}
+@media(max-width:1100px){
+  .lab-helper{right:max(14px,env(safe-area-inset-right));bottom:calc(70px + env(safe-area-inset-bottom))}
+  .lab-helper[data-open=false] .lab-helper__launcher{width:48px;height:48px;min-height:48px;padding:2px;justify-content:center}
+  .lab-helper__launcher-label{display:none}
+  .lab-helper__form input{font-size:16px}
+  main :is(a,button,summary,select,input,textarea){scroll-margin-bottom:136px}
+  .back-to-top{bottom:calc(16px + env(safe-area-inset-bottom))}
+  .lab-helper__panel{min-height:0}
+}
+@media(max-width:600px){
+  .lab-helper__panel{height:min(690px,calc(100dvh - 20px - env(safe-area-inset-bottom) - env(safe-area-inset-top)))}
+  .lab-helper__tools button{min-width:40px;min-height:40px}
+}
+@media(max-height:540px){.lab-helper__panel{min-height:0;max-height:calc(100dvh - 20px);bottom:10px;position:fixed;right:10px;height:calc(100dvh - 20px)}.lab-helper__note,.lab-helper__subtitle{display:none}.lab-helper__bottom,.lab-helper__top{padding:6px 10px}}

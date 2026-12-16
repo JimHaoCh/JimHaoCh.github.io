@@ -21,6 +21,11 @@
           "label_zh": "離心式活菌檢測｜既有研究",
           "label_en": "Centrifugal detection of viable bacteria | Previous study",
           "href": "/#bacteria"
+        },
+        {
+          "href": "/portfolio.html#chip",
+          "label_zh": "研究草圖｜晶片上的觀察位置",
+          "label_en": "Sketch · Field of view"
         }
       ],
       "discussion_zh": "可從檢體特性、混合或濃縮前後的對照，以及影像讀取的誤差來源開始討論。實際題目再依樣本、設備與參與時間確認。",
@@ -52,6 +57,11 @@
           "label_zh": "抗藥性相關基因檢測｜進行中方向",
           "label_en": "Resistance-associated gene detection | Current direction",
           "href": "/#amr-genotype"
+        },
+        {
+          "href": "/portfolio.html#imaging",
+          "label_zh": "研究草圖｜辨認同一個視野",
+          "label_en": "Sketch · Image records"
         }
       ],
       "discussion_zh": "可先討論要觀察哪些生長或反應變化、需要何種對照，以及如何區分表現型訊號與基因資訊。研究標的與實驗條件再依目前計畫確認。",
@@ -83,6 +93,11 @@
           "label_zh": "微銑切與原型製作｜技術介紹",
           "label_en": "Micromilling and prototyping | Technique overview",
           "href": "/techniques.html#tech-2"
+        },
+        {
+          "href": "/portfolio.html#automation",
+          "label_zh": "研究草圖｜自製控制介面",
+          "label_en": "Sketch · Control interface"
         }
       ],
       "discussion_zh": "可從流道幾何與加工限制、流體控制的操作流程，或影像與光譜讀取的資料品質選一個問題切入。依既有能力選擇可測試的小問題，再討論需要的工具與驗證。",

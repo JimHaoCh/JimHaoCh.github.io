@@ -176,7 +176,7 @@
   const pendingPanel = document.getElementById('incoming-inquiry');
   const pendingText = document.getElementById('incoming-inquiry-text');
   if (!message || !type || !topic || !context || !pendingPanel || !pendingText) return;
-  const contactFields = ['contact-name', 'contact-email', 'contact-org', 'contact-type', 'contact-message'].map(id => document.getElementById(id)).filter(Boolean);
+  const contactFields = ['contact-name', 'contact-email', 'contact-org', 'contact-type', 'contact-source', 'contact-message'].map(id => document.getElementById(id)).filter(Boolean);
   const defaultPlaceholder = message.placeholder;
   const saved = readState().contact;
   if (saved && typeof saved === 'object') {

@@ -1,0 +1,20 @@
+{% assign recent_lab_news = site.data.news | where_exp: "item", "item.published != false" | sort: 'date' | reverse %}
+{% if recent_lab_news.size > 0 %}
+<section class="wrap lab-brief" id="recent-updates" aria-labelledby="lab-brief-head">
+  <div class="lab-brief-head">
+    <h2 id="lab-brief-head">實驗室近況<span lang="en">Latest from the lab</span></h2>
+    <a href="/news.html">所有消息 <span lang="en">All news →</span></a>
+  </div>
+  <ul>
+    {% for item in recent_lab_news limit: 2 %}
+      {% assign fallback_key = item.title | slugify | prepend: '-' | prepend: item.date | prepend: 'news-' %}
+      {% assign article_key = item.slug | default: fallback_key %}
+      <li><a href="/news.html#{{ article_key | escape }}">
+        <time datetime="{{ item.date | escape }}">{{ item.date | date: "%Y.%m.%d" }}</time>
+        <span>{{ item.title | escape }}{% if item.title_en and item.title_en != '' %}<span lang="en">{{ item.title_en | escape }}</span>{% endif %}</span>
+        <span class="brief-arrow" aria-hidden="true">→</span>
+      </a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

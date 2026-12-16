@@ -1,0 +1,155 @@
+---
+layout: null
+permalink: /virtual-lab.html
+resource_group: home
+title: 醫技虛擬實驗室 MedTech Virtual Lab
+description: 用合成影像找出計數誤差，依課程與時間挑選醫技互動練習。內含雙語問題、教師討論提示與課堂 QR Code。Practice image interpretation and explore medical laboratory science with bilingual activities.
+---
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  {% include page-head.html %}
+  <link rel="stylesheet" href="/virtual-lab.css?v=20261216-1">
+  <script src="/virtual-lab.js?v=20261216-1" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容 / Skip to content</a>
+{% include header.html %}
+<main class="subpage vl" id="main">
+  <div class="wrap">
+    <div class="vl-trail"><a href="/courses.html">← 線上資源 / Online resources</a><a href="#lessons">選擇練習 / Browse activities ↓</a></div>
+    <div class="vl-intro">
+      <h1>醫技虛擬實驗室<span lang="en">MedTech Virtual Lab</span></h1>
+      <p>先看圖、做判斷，再和同學比對證據。也可以從下方選一堂適合今天的練習。<span lang="en">Make a prediction, check the evidence and compare your reasoning. Or pick an activity below.</span></p>
+    </div>
+
+    <section class="vl-feature" id="challenge" aria-labelledby="vl-title">
+      <div class="vl-invite">
+        <p class="eyebrow">IMAGE REVIEW · 5 MIN</p>
+        <h2 id="vl-title">都數到 12 顆，就都數對了嗎？<span lang="en">Both counts are 12. Are both correct?</span></h2>
+        <p>同一張合成圖上，A、B 各畫了 12 個圈。每顆亮點都應有一個圈。切換圖層比較，選出 B 漏圈或多圈的每一格。<span lang="en">Each bright particle should have one ring. Compare the two overlays, then select every square where B misses a particle or adds an extra ring.</span></p>
+        <div class="vl-live" hidden>
+          <div class="vl-mode" role="group" aria-label="練習模式 / Mode">
+            <button type="button" data-vl-mode="student" aria-pressed="true">學生<span lang="en">Student</span></button>
+            <button type="button" data-vl-mode="teacher" aria-pressed="false">教師<span lang="en">Teacher</span></button>
+            <button type="button" data-vl-mode="study" aria-pressed="false">自學<span lang="en">Guided</span></button>
+            <button type="button" data-vl-mode="challenge" aria-pressed="false">挑戰<span lang="en">Challenge</span></button>
+          </div>
+          <div class="vl-caption" aria-live="polite">
+            <p data-vl-help="student">先選格子再核對，結果會告訴你還有幾格需要檢查。<span lang="en">Check your selection to see how many squares still need review.</span></p>
+            <p data-vl-help="teacher" hidden>先請全班投票判斷總數是否可靠，再請同學指出位置。準備好後，展開解答一起討論。<span lang="en">Poll the class, ask for locations, then reveal the key to discuss the evidence.</span></p>
+            <p data-vl-help="study" hidden>先找亮點外沒有圈的位置，再找只有圈的位置。每選一格，即時查看提示。<span lang="en">Find dots without rings, then rings without dots. Each choice gives immediate feedback.</span></p>
+            <p data-vl-help="challenge" hidden>只看 B，一次圈選所有錯誤。核對時只顯示是否全對及嘗試次數。<span lang="en">Use B alone. Each check reports only success or retry and your attempt count.</span></p>
+          </div>
+          <div class="vl-actions">
+            <button type="button" id="vl-check" class="vl-primary">核對答案 / Check</button>
+            <button type="button" id="vl-key" aria-controls="vl-answer" aria-expanded="false" hidden>顯示解答 / Reveal key</button>
+            <button type="button" id="vl-reset">重新練習 / Reset</button>
+          </div>
+          <div id="vl-feedback" role="status" aria-live="polite"></div>
+          <div id="vl-answer" hidden>
+            <strong>「!」標出 B 的錯誤 / ! marks errors in B</strong>
+            <p>漏圈 / Missed　A3、C4<br>多圈 / Extra　B2、D3</p>
+            <p>方法 A 全部圈對。B 圈對 10 顆，漏掉 2 顆，卻把 2 處背景也圈入。這兩種誤差剛好抵消。<span lang="en">A matches all 12. B marks 10 correctly, misses 2 and adds 2 background marks. The two errors cancel in the total.</span></p>
+          </div>
+        </div>
+        <noscript>互動圖需要 JavaScript。可先思考兩種計數誤差如何抵消，或直接選擇下方課程。<span lang="en">The interactive image requires JavaScript. Consider how two counting errors might cancel, or browse activities below.</span></noscript>
+      </div>
+      <div class="vl-desk vl-live" hidden>
+        <div class="vl-switch" role="group" aria-label="圖層 / Overlay">
+          <button type="button" data-vl-layer="source" aria-pressed="false">原圖 / Image</button>
+          <button type="button" data-vl-layer="a" aria-pressed="false">A · 12</button>
+          <button type="button" data-vl-layer="b" aria-pressed="true">B · 12</button>
+        </div>
+        <div id="vl-board" role="group" aria-label="選取 B 的錯誤位置 / Mark errors in B" aria-describedby="vl-controls"></div>
+        <div class="vl-legend">
+          <span><i class="vl-example-dot"></i>亮點 / Particle</span>
+          <span><i class="vl-example-ring"></i>標記 / Ring</span>
+          <strong id="vl-selected">✓ 0</strong>
+        </div>
+        <p id="vl-controls">點選格子可勾選或取消，也能用方向鍵移動及空白鍵選取。切換圖層會保留勾選。<span lang="en">Tap a square or use arrow keys and Space. Selections stay when switching layers.</span></p>
+      </div>
+      <div class="vl-extras">
+        <details class="vl-live" hidden>
+          <summary>練習紀錄 / Practice notes</summary>
+          <label for="vl-notes">哪一格最容易看錯？為什麼？<span lang="en">Which position was hardest to judge, and why?</span></label>
+          <textarea id="vl-notes" rows="3" maxlength="1200"></textarea>
+          <p>紀錄只保留在本頁，離開前可下載。<span lang="en">Your notes stay on this page. Download a copy before leaving.</span></p>
+          <div class="vl-actions">
+            <button type="button" id="vl-save">下載文字檔 / Download .txt</button>
+            <button type="button" id="vl-clear">清除紀錄 / Clear all</button>
+          </div>
+          <span id="vl-saved" role="status"></span>
+        </details>
+        <details>
+          <summary>分享這一題 / Share QR</summary>
+          <div class="vl-qr">
+            <img src="/assets/qr/vlab-challenge.svg" width="152" height="152" alt="本題網址 QR Code / Challenge QR code" loading="lazy">
+            <div><a href="#challenge">本題連結 / Challenge link</a><a href="/assets/qr/vlab-challenge.svg" download>下載 QR / Download QR</a></div>
+          </div>
+        </details>
+        <a href="/web-imagej/">試試影像量測 / Open Web-Image Lab →</a>
+      </div>
+    </section>
+
+    <section id="lessons" aria-labelledby="vl-catalog">
+      <p class="eyebrow">ACTIVITY LIBRARY</p>
+      <h2 id="vl-catalog">依課程與時間選擇練習<span lang="en">Choose a topic and a time slot</span></h2>
+      <p>展開一題，先想好自己的答案，再使用工具或查看討論提示。時間為教學安排建議，部分工具需自備課堂素材。<span lang="en">Open a question and predict the result before using the tool or reading the discussion note. Times are estimates. Some tools require class materials.</span></p>
+      <div class="vl-filter vl-live" hidden>
+        <label>課程 / Course
+          <select id="vl-topic">
+            <option value="all">全部課程 / All courses</option>
+            <option value="imaging">鏡檢與影像 / Microscopy &amp; imaging</option>
+            <option value="blood">血液學 / Hematology</option>
+            <option value="micro">微生物學 / Microbiology</option>
+            <option value="engineering">微流體 / Microfluidics</option>
+          </select>
+        </label>
+        <label>建議時間 / Time
+          <select id="vl-time">
+            <option value="all">不限 / Any duration</option>
+            <option value="5">5 分鐘 / 5 min</option>
+            <option value="15">15 分鐘 / 15 min</option>
+            <option value="25">25 分鐘 / 25 min</option>
+          </select>
+        </label>
+        <button type="button" id="vl-all">全部顯示 / Show all</button>
+        <span id="vl-count" role="status"></span>
+      </div>
+      <div class="vl-list">
+        {% for lesson in site.data.virtual_lessons %}
+        {% assign tool = site.data.online_tools | where: 'slug', lesson.id | first %}
+        <details class="vl-lesson" id="{{ lesson.id }}" data-topic="{{ lesson.topic }}" data-mins="{{ lesson.mins }}">
+          <summary>
+            <span class="vl-time">{{ lesson.mins }} min</span>
+            <span>{% if lesson.id == 'microfluidic-calculator' %}矩形微流道計算器<span lang="en">Microfluidic Calculator</span>{% else %}{{ tool.title | escape }}<span lang="en">{{ tool.name | escape }}</span>{% endif %}</span>
+          </summary>
+          <div class="vl-lesson-content">
+            <div>
+              <p>{{ lesson.q | escape }}<span lang="en">{{ lesson.en | escape }}</span></p>
+              <details class="vl-reason">
+                <summary>討論提示 / Discussion note</summary>
+                <p>{{ lesson.note | escape }}<span lang="en">{{ lesson.note_en | escape }}</span></p>
+              </details>
+              {% if lesson.id == 'microfluidic-calculator' %}
+              <div class="vl-actions"><a href="/explore.html#flow">流道互動示範 / Flow demo →</a><a href="/resources/microfluidic-calculator.html">開啟計算器 / Calculator →</a></div>
+              {% else %}
+              <a href="{{ tool.url | escape }}">開啟工具 / Open tool →</a>
+              {% endif %}
+            </div>
+            <div class="vl-qr">
+              <img src="/assets/qr/vlab-{{ lesson.id }}.svg" width="132" height="132" alt="{{ lesson.id }} 課堂 QR Code" loading="lazy">
+              <div><a href="#{{ lesson.id }}">本題連結 / Activity link</a><a href="/assets/qr/vlab-{{ lesson.id }}.svg" download>下載 QR / Download QR</a></div>
+            </div>
+          </div>
+        </details>
+        {% endfor %}
+      </div>
+      <p class="vl-note">教學活動僅供練習與討論。上方粒子圖為合成示意，無須提供個人或檢驗資料。<span lang="en">For teaching and discussion only. The particle challenge uses a synthetic illustration and requires no personal or clinical data.</span></p>
+    </section>
+  </div>
+</main>
+{% include footer.html %}
+</body>
+</html>

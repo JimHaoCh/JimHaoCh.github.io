@@ -1,0 +1,231 @@
+---
+layout: null
+permalink: /explore.html
+title: 探索晶片與感測研究｜Research Explorer
+description: 透過互動式晶片拆解、微流道壓降模型與光學訊號練習，從醫學檢驗問題探索工程研究。Explore chip design, microfluidics and optical readout at NYCU.
+schema_type: WebPage
+---
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  {% include page-head.html %}
+  <link rel="stylesheet" href="/explore.css?v=20261216-1">
+  <script defer src="/assets/js/microfluidic-physics.js?v=20261026-eng1"></script>
+  <script defer src="/explore.js?v=20261216-1"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容 / Skip to content</a>
+{% include header.html %}
+<main id="main" class="ex">
+  <div class="wrap ex-lead">
+    <p class="eyebrow">BIOFLUMEN &amp; XENSOR LAB　/　RESEARCH EXPLORER</p>
+    <h1>一片晶片，三個研究問題<span lang="en">One chip, three questions</span></h1>
+    <p>先拆開晶片，再調整流道，最後觀察讀值。從你最想解決的問題開始。<span lang="en">Explore the layers, change the channel geometry, or inspect a signal. Start anywhere.</span></p>
+    <div class="ex-jump" role="navigation" aria-label="本頁導覽 / On this page">
+      <a href="#chip">01　晶片結構 <small lang="en">Chip layers</small></a>
+      <a href="#flow">02　流道幾何 <small lang="en">Flow</small></a>
+      <a href="#optics">03　訊號判讀 <small lang="en">Optics</small></a>
+      <a href="#pathways">研究方向 <small lang="en">Find a project →</small></a>
+    </div>
+    <noscript>開啟 JavaScript 即可調整模型，或直接閱讀下方的圖解與研究方向。<span lang="en">Enable JavaScript for the interactive models, or read the illustrated guide below.</span></noscript>
+  </div>
+  <section id="chip" class="ex-band" aria-labelledby="ex-chip-title">
+    <div class="wrap ex-cols">
+      <div class="ex-copy">
+        <p class="eyebrow">01　/　DEVICE DESIGN</p>
+        <h2 id="ex-chip-title">光從哪裡穿過晶片？<span lang="en">Where does light pass through?</span></h2>
+        <p>試著沿著虛線，找出光束穿過的各層。選一層，看看它如何影響讀值。<span lang="en">Follow the dashed light path. Select a layer to see how it affects the measurement.</span></p>
+        <div id="ex-layers" class="ex-switch" hidden role="group" aria-label="選擇晶片層 / Select a layer">
+          <button type="button" aria-pressed="true" data-layer="cover">上蓋<span lang="en">Cover</span></button>
+          <button type="button" aria-pressed="false" data-layer="channel">流道<span lang="en">Channel</span></button>
+          <button type="button" aria-pressed="false" data-layer="base">基板<span lang="en">Base</span></button>
+        </div>
+        <div class="ex-answers" aria-live="polite">
+          <p data-layer-note="cover"><strong>上蓋的透光性</strong>　比較兩片上蓋時，也要看它們本身吸收了多少光，才能解讀透射訊號的差異。<span lang="en"><b>Cover transmission.</b> Consider how much light each cover absorbs before interpreting a change in transmission.</span></p>
+          <p data-layer-note="channel"><strong>流道也是光程的一部分</strong>　當光垂直穿過液體，改變流道高度也會改變光穿過液體的距離。<span lang="en"><b>Optical path length.</b> For light passing straight through the liquid, changing channel height also changes the distance the light travels through it.</span></p>
+          <p data-layer-note="base"><strong>基板的表面品質</strong>　想像表面有一道刮痕。它可能讓光偏離原本的方向，哪個位置的讀值會先受影響？<span lang="en"><b>Surface quality.</b> Imagine a scratch that scatters the transmitted light. Which part of the image would change?</span></p>
+        </div>
+      </div>
+      <figure class="ex-plate">
+        <svg viewBox="0 0 480 354" role="img" aria-labelledby="ex-chip-svg-title ex-chip-svg-desc">
+          <title id="ex-chip-svg-title">透射量測晶片分層示意圖 / Exploded view of a transmission chip</title>
+          <desc id="ex-chip-svg-desc">從上到下為透明上蓋、流道與基板。橙色虛線代表垂直光路。A vertical dashed beam crosses the cover, channel and base.</desc>
+          <defs>
+            <pattern id="ex-dot" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#76a9cc" opacity=".35"/></pattern>
+            <linearGradient id="ex-glass" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#aedaf1"/></linearGradient>
+            <linearGradient id="ex-edge"><stop stop-color="#87bddb"/><stop offset=".56" stop-color="#4e90c1"/><stop offset="1" stop-color="#8fc9e5"/></linearGradient>
+            <g id="ex-part" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6">
+              <path d="M41 86 201 141 391 69V81L201 154 41 98Z" fill="url(#ex-edge)"/>
+              <path d="M41 86 231 14 391 69 201 141Z" fill="url(#ex-glass)" fill-opacity=".88"/>
+              <path d="M201 141V154M54 86 231 19 377 69" fill="none" stroke="white"/>
+            </g>
+          </defs>
+          <rect width="480" height="354" fill="url(#ex-dot)"/>
+          <g stroke="#6593b3" fill="none" stroke-dasharray="4 6"><path d="M41 92V246M391 92V245M201 140V306"/></g>
+          <g class="ex-glass" data-glass="base">
+            <use href="#ex-part" y="157"/>
+            <path d="M353 214H415" stroke="currentColor"/><circle cx="353" cy="214" r="4" fill="currentColor"/>
+            <text x="415" y="207" text-anchor="middle">基板</text><text x="415" y="234" text-anchor="middle" lang="en">Base</text>
+          </g>
+          <g class="ex-glass" data-glass="channel">
+            <use href="#ex-part" y="84"/>
+            <path d="M104 160 203 121Q212 118 222 121L238 127Q248 130 239 134L151 168Q143 171 152 175L171 182Q180 185 188 182L274 148Q286 144 299 148L318 155" stroke="#166491" fill="none" stroke-width="12" stroke-linecap="round"/>
+            <path d="M104 160 203 121Q212 118 222 121L238 127Q248 130 239 134L151 168Q143 171 152 175L171 182Q180 185 188 182L274 148Q286 144 299 148L318 155" stroke="#68dcde" fill="none" stroke-width="7" stroke-linecap="round"/>
+            <path d="M353 141H415" stroke="currentColor"/><circle cx="353" cy="141" r="4" fill="currentColor"/>
+            <text x="415" y="134" text-anchor="middle">流道</text><text x="415" y="161" text-anchor="middle" lang="en">Channel</text>
+          </g>
+          <g class="ex-glass ex-selected" data-glass="cover">
+            <use href="#ex-part" y="11"/>
+            <g fill="#326588" stroke="white" stroke-width="2"><ellipse cx="104" cy="87" rx="12" ry="5"/><ellipse cx="318" cy="82" rx="12" ry="5"/></g>
+            <path d="M353 68H415" stroke="currentColor"/><circle cx="353" cy="68" r="4" fill="currentColor"/>
+            <text x="415" y="61" text-anchor="middle">上蓋</text><text x="415" y="88" text-anchor="middle" lang="en">Cover</text>
+          </g>
+          <path d="M224 14V318" stroke="#ffd29f" stroke-width="12" opacity=".34"/>
+          <path d="M224 14V318" stroke="#b95300" stroke-width="3" stroke-dasharray="8 5"/>
+          <path d="M217 313 224 326 231 313" fill="#b95300"/>
+          <circle cx="224" cy="168" r="7" fill="#ffad55" stroke="#923f04" stroke-width="1.8"/>
+        </svg>
+        <figcaption>透射光路示意圖，未按比例繪製。<span lang="en">Transmission geometry · schematic, not to scale.</span></figcaption>
+      </figure>
+    </div>
+    <div class="wrap ex-process">
+      <details>
+        <summary>把草圖做成原型，哪些地方需要重新檢查？<span lang="en">From sketch to prototype · show design checks</span></summary>
+        <ol>
+          <li><strong>圖面 · Layout</strong>光路是否避開了接口和邊緣？<span lang="en">Is the beam clear of ports and edges?</span></li>
+          <li><strong>加工 · Fabrication</strong>加工後的表面是否散射光線？<span lang="en">Does the finished surface scatter light?</span></li>
+          <li><strong>組裝 · Assembly</strong>疊合後的視窗與光路是否仍對準？<span lang="en">Is the assembled window still aligned?</span></li>
+        </ol>
+        <a href="/techniques.html">看實驗室的製作技術 <span lang="en">Explore fabrication techniques →</span></a>
+      </details>
+    </div>
+  </section>
+  <section id="flow" aria-labelledby="ex-flow-title">
+    <div class="wrap ex-cols">
+      <div class="ex-copy">
+        <p class="eyebrow">02　/　MICROFLUIDICS</p>
+        <h2 id="ex-flow-title">高度減半，壓降變幾倍？<span lang="en">Halve the height. What happens to the pressure drop?</span></h2>
+        <p>比較兩條同寬等長的矩形直流道，保持體積流率不變。若高度從 50 降到 25 µm，先猜猜看。<span lang="en">Compare two rectangular channels at the same flow rate, length and width. Predict the effect of reducing height from 50 to 25 µm.</span></p>
+        <div id="ex-predict" class="ex-switch" hidden role="group" aria-label="預測壓降變化 / Predict the pressure drop ratio">
+          <button type="button" aria-pressed="false" data-choice="half">0.5×</button>
+          <button type="button" aria-pressed="false" data-choice="double">2×</button>
+          <button type="button" aria-pressed="false" data-choice="more">超過 4 倍<span lang="en">Over 4×</span></button>
+        </div>
+        <p id="ex-feedback" class="ex-note" role="status"></p>
+        <div id="ex-controls" hidden>
+          <label for="ex-height">流道高度 <small lang="en">Height</small><output id="ex-h" for="ex-height">50 µm</output></label>
+          <input id="ex-height" type="range" min="25" max="100" value="50" step="1">
+          <div class="ex-range"><span>25 µm</span><button class="ex-reset" type="button" id="ex-reset-flow">回到 50 µm / Reset</button><span>100 µm</span></div>
+        </div>
+        <p class="ex-small">寬 200 µm、長 20 mm、流量 5 µL/min、動力黏度 1 mPa·s。<span lang="en">Width 200 µm · length 20 mm · flow rate 5 µL/min · dynamic viscosity 1 mPa·s.</span></p>
+        <a href="/resources/microfluidic-calculator.html">調整更多參數與查看公式 <span lang="en">Open the full calculator and equations →</span></a>
+      </div>
+      <div>
+        <figure class="ex-plate" id="ex-flow-plate" hidden>
+          <div class="ex-value-row" aria-live="polite">
+            <div><span>平均流速 <small lang="en">Speed</small></span><strong id="ex-velocity"></strong> mm/s</div>
+            <div><span>壓降 <small lang="en">Pressure drop</small></span><strong id="ex-pressure"></strong> kPa</div>
+          </div>
+          <svg viewBox="0 0 420 268" role="img" aria-labelledby="ex-chart-title ex-chart-desc">
+            <title id="ex-chart-title">流道高度和壓降 / Channel height and pressure drop</title>
+            <desc id="ex-chart-desc">高度愈低，壓降愈高。The pressure drop increases as the channel gets shallower.</desc>
+            <g class="ex-grid"><path d="M44 28H397 M44 78H397 M44 128H397 M44 178H397 M44 228H397"/></g>
+            <g class="ex-axis" text-anchor="end"><text x="34" y="33">8</text><text x="34" y="83">6</text><text x="34" y="133">4</text><text x="34" y="183">2</text><text x="34" y="233">0</text></g>
+            <g class="ex-axis" text-anchor="middle"><text x="44" y="248">25</text><text x="161.67" y="248">50</text><text x="279.33" y="248">75</text><text x="397" y="248">100</text></g>
+            <g class="ex-axis"><text x="14" y="14">kPa</text><text x="223" y="265" text-anchor="middle">高度 · Height (µm)</text></g>
+            <path class="ex-trace" id="ex-pressure-line"/>
+            <path id="ex-guide" stroke="#ad5106" stroke-dasharray="4 3" fill="none"/>
+            <circle id="ex-point" fill="#ffad55" stroke="#873d00" stroke-width="1.5" r="6"/>
+            <g transform="translate(237 42)">
+              <rect x="0" y="0" width="154" height="94" rx="8" fill="#ecf5fa"/>
+              <text class="ex-axis" x="77" y="21" text-anchor="middle">截面 · Section</text>
+              <rect id="ex-section" x="21" y="54" width="112" height="28" stroke="#286593" fill="#9ad8e9" stroke-width="1.5"/>
+            </g>
+          </svg>
+          <figcaption id="ex-ratio"></figcaption>
+        </figure>
+        <details class="ex-method">
+          <summary>查看模型解釋與限制 <span lang="en">Model explanation and limits</span></summary>
+          <p>高度減半時，截面積減半，平均流速變為 2 倍。依矩形流道模型，流阻與高度的三次方成反比，另有截面比例修正，因此壓降約為原本的 7.32 倍。<span lang="en">Halving the height doubles mean speed. The inverse cubic height term and the aspect ratio correction together give a pressure drop ratio of about 7.32.</span></p>
+          <p>假設單相牛頓流體在剛性直流道內作充分發展的穩態層流，壁面無滑移。未計入接頭、局部損失及變形。模型僅供教學，無法據此判定裝置耐壓。<span lang="en">Steady, fully developed laminar flow of a Newtonian fluid in a rigid, straight channel with no slip. Connectors, local losses and deformation are excluded. This teaching model cannot establish a device pressure rating.</span></p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="optics" class="ex-band" aria-labelledby="ex-optic-title">
+    <div class="wrap ex-cols">
+      <div class="ex-copy">
+        <p class="eyebrow">03　/　OPTICAL READOUT</p>
+        <h2 id="ex-optic-title">讀值變高，訊號也變強了嗎？<span lang="en">Does a higher reading mean a stronger signal?</span></h2>
+        <p>先只調高背景，看看曲線與虛線的距離。再增加雜訊，觀察最高點可能出現在哪裡。<span lang="en">Raise only the background and watch the distance to the dashed line. Then add noise and watch where the highest reading appears.</span></p>
+        <div id="ex-light" hidden>
+          <label for="ex-signal">訊號振幅 <small lang="en">Signal</small><output id="ex-s" for="ex-signal">30</output></label>
+          <input id="ex-signal" type="range" min="0" max="50" value="30">
+          <label for="ex-bg">背景 <small lang="en">Background</small><output id="ex-b" for="ex-bg">20</output></label>
+          <input id="ex-bg" type="range" min="15" max="35" value="20">
+          <label for="ex-noise">雜訊強度 <small lang="en">Noise level</small><output id="ex-n" for="ex-noise">5</output></label>
+          <input id="ex-noise" type="range" min="0" max="15" value="5">
+          <button type="button" class="ex-reset" id="ex-reset-light">重設 / Reset</button>
+        </div>
+        <p class="ex-small">合成示意曲線，以任意單位（a.u.）表示。固定雜訊形狀，方便比較。<span lang="en">Synthetic profiles in arbitrary units (a.u.). The noise pattern is fixed for comparison.</span></p>
+      </div>
+      <div>
+        <figure class="ex-plate" id="ex-light-plate" hidden>
+          <div class="ex-value-row" aria-live="polite">
+            <div><span>中心讀值 <small lang="en">Center</small></span><strong id="ex-raw"></strong> a.u.</div>
+            <div><span>扣除背景 <small lang="en">Center − background</small></span><strong id="ex-corrected"></strong> a.u.</div>
+          </div>
+          <svg viewBox="0 0 420 255" role="img" aria-labelledby="ex-optics-title ex-optics-desc">
+            <title id="ex-optics-title">模擬光學剖面 / Simulated optical profile</title>
+            <desc id="ex-optics-desc">實線為讀值，虛線為已知背景，橙點是中心讀值。The solid line shows the reading, the dashed line the known background and the orange dot the center.</desc>
+            <g class="ex-grid"><path d="M46 24H400 M46 69H400 M46 114H400 M46 159H400 M46 204H400"/></g>
+            <g class="ex-axis" text-anchor="end"><text x="37" y="29">100</text><text x="37" y="74">75</text><text x="37" y="119">50</text><text x="37" y="164">25</text><text x="37" y="209">0</text></g>
+            <g class="ex-axis"><text x="14" y="13">a.u.</text><text x="223" y="236" text-anchor="middle">影像位置 · Image position</text></g>
+            <path d="M223 24V204" stroke="#bccde0" stroke-dasharray="3 3"/>
+            <path id="ex-profile" class="ex-trace"/>
+            <path id="ex-baseline" stroke="#a94a00" stroke-width="2" stroke-dasharray="7 4"/>
+            <circle id="ex-center" cx="223" r="5" fill="#ffad55" stroke="#873d00" stroke-width="1.5"/>
+          </svg>
+          <figcaption>實線為讀值，虛線為背景，橙點標示影像中心。<span lang="en">Solid line · reading　Dashed line · background　Dot · center</span></figcaption>
+        </figure>
+        <details class="ex-method">
+          <summary>為什麼扣掉背景還有起伏？<span lang="en">Why does variation remain?</span></summary>
+          <p>模型將固定背景、鐘形訊號和起伏的雜訊相加。扣除已知背景後仍保留雜訊，因此單一位置的讀值可能與設定的訊號振幅不同。<span lang="en">The model adds a constant background, a bell-shaped signal and noise. Subtracting the known background leaves noise, so even the center can differ from the set amplitude.</span></p>
+          <a href="/web-imagej/">在合成影像上比較目標與背景 <span lang="en">Compare regions in Web-Image Lab →</span></a>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="pathways" class="wrap" aria-labelledby="ex-path-title">
+    <p class="eyebrow">RESEARCH PATHWAYS</p>
+    <h2 id="ex-path-title">你想親手解決哪一段？<span lang="en">Which part would you like to work on?</span></h2>
+    <p>選擇感興趣的工作，看看專題生與研究生可以如何深入。下列為訓練示例，實際題目與名額請另洽。<span lang="en">Choose an interest to compare undergraduate and graduate work. Examples illustrate training only. Topics and availability require confirmation.</span></p>
+    <div class="ex-switch" id="ex-interests" hidden role="group" aria-label="研究興趣 / Research interests">
+      <button type="button" aria-pressed="true" data-interest="all">全部<span lang="en">All</span></button>
+      <button type="button" aria-pressed="false" data-interest="design">設計與製作<span lang="en">Make a device</span></button>
+      <button type="button" aria-pressed="false" data-interest="read">光學與影像<span lang="en">Read a signal</span></button>
+      <button type="button" aria-pressed="false" data-interest="code">程式與判讀<span lang="en">Analyze data</span></button>
+    </div>
+    <div class="ex-paths" aria-live="polite">
+      <article data-path="design"><h3>微流體晶片工程<span lang="en">Microfluidic engineering</span></h3>
+        <p><b>專題</b>　用模型比較截面圖，標註尺寸、單位與壓降。<span lang="en">Undergraduate · Annotate cross-sections and compare predicted pressure drops.</span></p>
+        <p><b>研究所</b>　提出一項模型沒有考慮的因素，畫出能區分原因的比較圖。<span lang="en">Graduate · Identify a missing factor and design a plot to distinguish explanations.</span></p>
+        <a href="/join.html#research-topic-engineering">晶片製作與整合 <span lang="en">Device integration →</span></a>
+      </article>
+      <article data-path="read"><h3>光學感測與儀器<span lang="en">Optical sensing and instrumentation</span></h3>
+        <p><b>專題</b>　對同一張合成圖選兩個區域，說明背景會如何改變讀值。<span lang="en">Undergraduate · Compare two regions of a synthetic image and explain background effects.</span></p>
+        <p><b>研究所</b>　比較背景估計方法，指出何時兩種方法會給出不同解讀。<span lang="en">Graduate · Evaluate background estimates and identify when interpretations diverge.</span></p>
+        <a href="/join.html#research-topic-sample">檢體與晶片檢測 <span lang="en">Sample to signal →</span></a>
+      </article>
+      <article data-path="code"><h3>自動化與影像分析<span lang="en">Automation and image analysis</span></h3>
+        <p><b>專題</b>　對照手動標記與程式結果，在示意圖上標出遺漏與誤判。<span lang="en">Undergraduate · Mark misses and false detections on a teaching image.</span></p>
+        <p><b>研究所</b>　討論如何評估新影像上的判讀表現，以及哪些情況需要人工複核。<span lang="en">Graduate · Propose how to assess new images and when to request human review.</span></p>
+        <a href="/join.html#research-topic-amr">看看研究中的影像問題 <span lang="en">Imaging in current research →</span></a>
+      </article>
+    </div>
+    <div class="ex-next"><a href="/portfolio.html">看研究架構草圖<span lang="en">Project sketches →</span></a><a href="/virtual-lab.html">進入醫技虛擬實驗室<span lang="en">MedTech Virtual Lab →</span></a><a href="/join.html#research-fit">討論研究方向<span lang="en">Discuss a project →</span></a></div>
+  </section>
+</main>
+{% include footer.html %}
+</body>
+</html>

@@ -1,18 +1,44 @@
 [
   {
+    "slug": "virtual-lab",
+    "date": "2026-12-16",
+    "category": "teaching",
+    "title": "醫技虛擬實驗室上線，從一張影像練習判讀",
+    "title_en": "MedTech Virtual Lab opens with an image interpretation challenge",
+    "body": "<p>兩個計數結果相同，圈起來的物件卻不一樣。打開合成範例，找出哪裡漏算、哪裡誤判，再試著說明你會如何核對結果。</p><p>想試試工程設計？在微流體模擬器裡調整流道高度，看看流速與壓降的變化是否符合你的預測。</p><p><a href=\"/virtual-lab.html\">進入醫技虛擬實驗室 →</a>　<a href=\"/explore.html#flow\">試用微流道模擬器 →</a></p>",
+    "body_en": "<p>Two counts agree, but the marked objects differ. Check a synthetic image for missed and incorrectly marked particles. Then explain how you would verify the result.</p><p>For an engineering exercise, predict how changing channel height affects velocity and pressure drop, then check your prediction in the simulator.</p><p><a href=\"/virtual-lab.html\">Enter the virtual lab →</a>　<a href=\"/explore.html#flow\">Try the flow simulator →</a></p>",
+    "published": true
+  },
+  {
+    "slug": "engineering-sketches",
+    "date": "2026-12-16",
+    "category": "engineering",
+    "title": "從一張控制介面草圖看實驗室自動化",
+    "title_en": "Exploring laboratory automation through interface sketches",
+    "body": "<p>從使用者的角度看一張介面草圖，你能分辨哪一項是預先安排的工作、哪一項是當下的設備狀態嗎？研究作品專區整理了控制介面和系統架構的概念圖，供研究討論與教學使用。</p><p><a href=\"/portfolio.html#automation\">查看自動化架構草圖 →</a></p>",
+    "body_en": "<p>Can you tell a planned action from an instrument’s current state? Explore the interface and system sketches in our research portfolio and consider how a display can make this distinction clear.</p><p><a href=\"/portfolio.html#automation\">See the automation sketches →</a></p>",
+    "published": true
+  },
+  {
     "title": "賀!!!實驗室於 8/17 正式成立於 生醫工程館 2樓 223室",
     "date": "2026-08-17",
     "body": "<p>PI 搬儀器搬得腰酸背痛，終於完成了實驗室初步建置，每天都好累，好想睡覺嗚嗚嗚</p>",
-    "body_en": "<p></p>",
+    "body_en": "<p>We finished the first round of setting up the lab on August 17. After moving all those instruments, the PI was ready for a very long nap.</p>",
     "image": "/assets/uploads/img2745.jpg",
-    "published": true
+    "published": true,
+    "slug": "lab-opening",
+    "category": "life",
+    "title_en": "The lab opens in Room 223, Biomedical Engineering Building"
   },
   {
     "title": "實驗室舉辦之生醫感測醫療器材工作坊圓滿成功",
     "date": "2026-09-09",
-    "body": "<p>PI邀了好多交大校區的大咖老師，很累，累到多長了白頭髮，但沒關係，生醫感測豪好玩，同學們都喜歡～</p>",
-    "body_en": "<p></p>",
+    "body": "<p>9 月 9 日，陽明校區生醫工程館舉辦「2026 生物智慧感測醫療器材工作坊」。當天的議題涵蓋半導體氣體感測、光學生物感測、電化學免疫分析與微流體醫檢。</p><p>PI邀了好多交大校區的大咖老師，很累，累到多長了白頭髮，但沒關係，生醫感測豪好玩，同學們都喜歡～</p><p>延伸練習｜兩種方法數出相同數量的粒子，能證明兩者都辨識正確嗎？用我們後來製作的合成影像練習，逐一檢查哪些位置被漏掉或多算。</p><p><a href=\"https://mditc.nycu.edu.tw/news_detail/165\" target=\"_blank\" rel=\"noopener\">校方活動公告 ↗</a>　<a href=\"/virtual-lab.html#challenge\">試做影像判讀題 →</a></p>",
+    "body_en": "<p>The September 9 workshop at NYCU’s Yang Ming campus brought semiconductor gas sensors, optical biosensing, electrochemical immunoassays and microfluidics into one conversation. Organizing it may have cost the PI a few grey hairs, but seeing students enjoy the science made it worthwhile.</p><p>In a follow-up activity, two methods report the same particle count. Can you find what each missed or counted twice?</p><p><a href=\"https://mditc.nycu.edu.tw/news_detail/165\" target=\"_blank\" rel=\"noopener\">Event notice in Chinese ↗</a>　<a href=\"/virtual-lab.html#challenge\">Try the image challenge →</a></p>",
     "image": "/assets/uploads/img2751.jpeg",
-    "published": true
+    "published": true,
+    "slug": "biosensing-workshop",
+    "category": "collaboration",
+    "title_en": "A look back at the biosensing and medical devices workshop"
   }
 ]

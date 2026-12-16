@@ -1,0 +1,79 @@
+[
+  {
+    "id": "web-imagej", "topic": "imaging", "mins": 5,
+    "q": "同一張影像，兩種標記都數到十二顆，就能判定結果一致嗎？",
+    "en": "If two overlays both count twelve particles, do they identify the same objects?",
+    "note": "將每個標記與目標逐一配對。漏掉一顆、又多圈一處背景，總數仍可能相同。",
+    "note_en": "Match marks to targets one by one. A missed target and an extra mark on the background can cancel in the total."
+  },
+  {
+    "id": "web-hemocytometer", "topic": "imaging", "mins": 15,
+    "q": "兩位同學在同一張合成計數盤上得到不同結果。哪些邊界上的標記值得一起核對？",
+    "en": "Two students report different counts on a synthetic grid. Which boundary marks would you check together?",
+    "note": "把分歧的位置圈出來，核對兩人採用的邊界規則是否一致，並解釋重複計數會如何影響總數。",
+    "note_en": "Mark the disagreements, compare the two boundary conventions, and explain how double counting would affect the total."
+  },
+  {
+    "id": "web-casa-lite", "topic": "imaging", "mins": 15,
+    "q": "影像中兩條軌跡交會後，畫面上追蹤的還是原來的物件嗎？",
+    "en": "After two tracks cross, does the overlay still follow the original object?",
+    "note": "比較交會前後的畫面。如果無法確認身分，標示不確定的區段，並說明它會影響哪些判讀。",
+    "note_en": "Compare the frames around the crossing. Flag ambiguous segments and identify which interpretations depend on them."
+  },
+  {
+    "id": "web-trypan-blue", "topic": "imaging", "mins": 15,
+    "q": "同一張圖有幾個無法分類的物件。只報告一個百分比，會遺漏什麼資訊？",
+    "en": "Some objects in the image are ambiguous. What would a single percentage leave out?",
+    "note": "列出已分類與待確認的數量，並註明分母。兩個相同的百分比可能來自差距很大的資料量。",
+    "note_en": "Report classified and uncertain counts alongside the denominator. The same percentage can represent very different amounts of evidence."
+  },
+  {
+    "id": "web-wbc-lite", "topic": "blood", "mins": 25,
+    "q": "同學的判讀和工具建議不一致時，你會用影像中的哪個特徵支持自己的看法？",
+    "en": "When your interpretation and a suggestion differ, which visible feature supports your view?",
+    "note": "分開寫下實際觀察、推論和仍需要確認的部分。比較參考標註時，說明哪個理由讓你維持或改變答案。",
+    "note_en": "Separate observation, inference and uncertainty. Explain why the reference label did or did not change your judgment."
+  },
+  {
+    "id": "microfluidic-calculator", "topic": "engineering", "mins": 15,
+    "q": "固定體積流率，把矩形流道的高度減半。平均流速和壓降會以相同比例改變嗎？",
+    "en": "If channel height is halved at fixed flow, will mean velocity and pressure drop change by the same factor?",
+    "note": "比較計算器兩次的比值，分別解釋截面積與水力流阻的作用。模型沒有計入接頭和流道變形，不能直接推論裝置耐壓。",
+    "note_en": "Compare the ratios and explain the roles of area and hydraulic resistance. The model excludes fittings and deformation and cannot establish a device pressure rating."
+  },
+  {
+    "id": "web-cfu-lite", "topic": "micro", "mins": 5,
+    "q": "總數相同的兩張標記圖，哪些位置能顯示它們的差異？",
+    "en": "Two overlays have equal totals. Which locations reveal where they disagree?",
+    "note": "逐區比較兩張標記圖，記下只有一張圖標出的物件。報告分歧位置能補足單一總數的資訊。",
+    "note_en": "Compare the overlays by region and note objects marked in only one. Reporting locations adds information beyond a total."
+  },
+  {
+    "id": "web-ast", "topic": "micro", "mins": 15,
+    "q": "同一張示意圖縮小後，像素距離與標示的實際長度是否都應該改變？",
+    "en": "When a diagram is resized, should both the pixel distance and the represented physical length change?",
+    "note": "縮放會改變像素距離。只要比例尺同步縮放且解讀正確，圖中代表的實際長度就不變。",
+    "note_en": "Pixel distance changes. Physical length stays the same when the scale is resized with the image and interpreted correctly."
+  },
+  {
+    "id": "web-gram-stain", "topic": "micro", "mins": 5,
+    "q": "如果畫面顏色和文字描述看起來不一致，你會如何記錄這個分歧？",
+    "en": "How would you document a mismatch between the displayed color and a written description?",
+    "note": "將親眼看到的部分與工具提供的標籤分開記錄，並指出需要再次核對的位置。",
+    "note_en": "Record what you see separately from the suggested label and indicate where a second review is needed."
+  },
+  {
+    "id": "web-biochemical", "topic": "micro", "mins": 25,
+    "q": "在虛構案例中，缺少一項資料與明確記載為陰性，對推論有何不同？",
+    "en": "In a fictional case, how does a missing value differ from a recorded negative result?",
+    "note": "未記錄的欄位無法支持任何一方的結論。討論時把缺資料和彼此矛盾的資訊分開。",
+    "note_en": "Missing information provides no evidence either way. Distinguish gaps in the record from conflicting observations."
+  },
+  {
+    "id": "web-mic-checkerboard", "topic": "micro", "mins": 25,
+    "q": "同一份虛構資料換了一套色階，圖上的差異看起來會改變嗎？",
+    "en": "If a fictional dataset is shown with a different color scale, can its apparent contrast change?",
+    "note": "先比較圖例、刻度與缺值的表示方式。色階可以放大視覺差異，原始數值仍相同。",
+    "note_en": "Compare the legend, scale and treatment of missing values. A new color map can exaggerate contrast without changing any values."
+  }
+]

@@ -1,0 +1,22 @@
+.bx-article,.bx-band,.bx-rail,.bx-lab{margin-block:1.6rem;color:#193f6e;font-family:var(--sans);line-height:1.55;overflow-wrap:anywhere}
+.bx-article{border-left:3px solid #e8953b;padding:4px 0 4px 18px}
+.bx-article .eyebrow,.bx-lab .eyebrow{font-family:var(--sans);font-size:.75rem;letter-spacing:.1em;font-weight:700}
+.bx-article a,.bx-rail a,.bx-band a,.bx-lab a{display:block;color:inherit;font-size:1.07rem;font-weight:700;padding-block:7px;text-decoration:none}
+.bx-article .bx-more{font-size:.95rem;font-weight:500}
+.bx-article [lang=en],.bx-rail [lang=en],.bx-band [lang=en],.bx-lab [lang=en]{font-family:var(--sans);display:block;font-weight:400;font-size:.91rem;letter-spacing:normal;line-height:1.5;color:#4b6786;margin-top:4px}
+.bx-band,.bx-lab{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;border-radius:12px;background:#ecf3fa;border:1px solid #d1e1f0;padding:clamp(18px,2.5vw,32px)}
+.bx-band a{padding-left:1.4rem;border-left:1px solid #adc5d9}
+.bx-rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.bx-rail a{border-top:2px solid #8eacca;padding:16px 0}
+.bx-article a:hover,.bx-band a:hover,.bx-rail a:hover,.bx-lab a:hover{text-decoration:underline;text-decoration-color:#ec9b49;text-underline-offset:4px}
+.bx-lab{background:#173e6c;color:white;margin:1rem 0 2rem}
+.bx-lab .eyebrow{color:#ffd49e;margin:0}
+.bx-lab h2{color:#fff;font:600 clamp(1.6rem,3vw,2.1rem)/1.4 var(--zh-display);margin:.5rem 0 1rem}
+.bx-lab p{margin:0;max-width:31em}
+.bx-lab [lang=en]{color:#d2e6f8}
+.bx-lab a{font-size:1rem;padding:9px 0}
+.bx-lab a+a{border-top:1px solid #ffffff38}
+.bx-lab div:last-child{min-width:34%}
+.bx-lab a:focus-visible{outline:3px solid #ffbd70;outline-offset:3px}
+@media(max-width:780px){.bx-rail{grid-template-columns:1fr;gap:0}.bx-band,.bx-lab{display:block}.bx-band a,.bx-lab div:last-child{border:0;border-top:1px solid #afc5dc;margin-top:1rem;padding:.75rem 0 0}.bx-lab div:last-child{border-color:#ffffff38}.bx-rail a{border-top-width:1px;padding:12px 0}.bx-article a,.bx-band a,.bx-rail a{font-size:1rem}}
+@media print{.lab-helper,.back-to-top{display:none!important}}

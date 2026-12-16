@@ -113,6 +113,27 @@ content:
   path: _data/news.json
   format: json
   fields:
+  - name: slug
+    label: 分享網址代號 / Permalink ID
+    type: string
+    description: 英文小寫與連字號，同一則消息請保留原代號並避免重複。
+  - name: category
+    label: 消息類別 / Category
+    type: select
+    options:
+      values:
+      - name: teaching
+        label: 教學 / Teaching
+      - name: engineering
+        label: 工程 / Engineering
+      - name: research
+        label: 研究 / Research
+      - name: collaboration
+        label: 合作 / Collaboration
+      - name: students
+        label: 學生 / Students
+      - name: life
+        label: 生活 / Life
   - &id001
     name: title
     label: 中文標題

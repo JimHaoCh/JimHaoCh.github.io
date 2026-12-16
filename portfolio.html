@@ -1,0 +1,98 @@
+---
+layout: null
+permalink: /portfolio.html
+title: 學生研究與工程作品｜微流體晶片、控制介面與影像
+description: 從團隊的晶片原型、控制介面與顯微影像草圖，看學生如何學習提出問題、設計介面與界定證據。Explore our engineering sketchbook and student research training at NYCU.
+schema_type: CollectionPage
+---
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  {% include page-head.html %}
+  <link rel="stylesheet" href="/sketchbook.css?v=20261216-1">
+  <script defer src="/sketchbook.js?v=20261216-1"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容 / Skip to content</a>
+{% include header.html %}
+<main class="folio" id="main">
+  <div class="wrap folio-lead">
+    <div>
+      <p class="eyebrow">BIOFLUMEN &amp; XENSOR LAB　 /　 ENGINEERING SKETCHBOOK</p>
+      <h1>學生研究與工程作品<span lang="en">Research sketchbook</span></h1>
+      <p class="folio-deck">一片晶片、一個控制介面、一組影像。把三張草圖放在一起，你會怎麼判斷每張影像來自哪裡？</p>
+      <p lang="en">A chip, a control screen and a set of images. How would you trace each image back to its source?</p>
+      <a href="#chip" class="folio-link">翻開第一張草圖 <span lang="en">Open the sketchbook ↓</span></a>
+    </div>
+    <figure class="folio-cover">
+      {% include sketch-overview.svg %}
+      <figcaption>團隊研究架構示意　<span lang="en">System concept · Not to scale</span></figcaption>
+    </figure>
+  </div>
+  <div class="folio-menu"><nav class="wrap" aria-label="研究案例 / Sketchbook">
+    <a href="#chip">晶片原型<span lang="en">Chip</span></a>
+    <a href="#automation">控制介面<span lang="en">Controls</span></a>
+    <a href="#imaging">影像紀錄<span lang="en">Imaging</span></a>
+    <a href="#studio">學生練習<span lang="en">Studio</span></a>
+  </nav></div>
+  <div class="wrap folio-context">
+    <p>這組草圖取材自實驗室的微流體抗藥性研究。前期工作由團隊完成，規劃中的部分以虛線表示。每幅圖下方附有專題與碩士研究的練習示例。</p>
+    <p lang="en">These sketches draw on the lab’s microfluidics research on antimicrobial resistance. Solid lines show the team’s prior work and dashed outlines mark plans. Each sketch includes example student assignments.</p>
+  </div>
+  {% for work in site.data.sketchbook %}
+  <section class="folio-row wrap" id="{{ work.id }}" aria-labelledby="{{ work.id }}-title">
+    <figure class="folio-sheet">
+      {% case work.id %}
+        {% when 'chip' %}{% include sketch-chip.svg %}
+        {% when 'automation' %}{% include sketch-controls.svg %}
+        {% when 'imaging' %}{% include sketch-imaging.svg %}
+      {% endcase %}
+      <figcaption><span>{{ work.caption }}</span><span lang="en">{{ work.caption_en }}</span></figcaption>
+    </figure>
+    <div class="folio-copy">
+      <p class="eyebrow">SKETCH　0{{ forloop.index }}　 /　 {{ work.label }}</p>
+      <h2 id="{{ work.id }}-title">{{ work.title }}<span lang="en">{{ work.title_en }}</span></h2>
+      <p class="folio-past"><b>前期工作 <span lang="en">Prior work</span></b>{{ work.done }}<span lang="en">{{ work.done_en }}</span></p>
+      <p class="folio-plan"><b>研究規劃 <span lang="en">Proposed</span></b>{{ work.plan }}<span lang="en">{{ work.plan_en }}</span></p>
+      <details class="folio-lesson">
+        <summary>換你來設計 <span lang="en">Try the design question</span></summary>
+        <h3>大學專題 <span lang="en">Undergraduate</span></h3>
+        <p>{{ work.ug }}<span lang="en">{{ work.ug_en }}</span></p>
+        <h3>碩士研究 <span lang="en">Master’s</span></h3>
+        <p>{{ work.ms }}<span lang="en">{{ work.ms_en }}</span></p>
+        <h3>討論時，老師可能會問 <span lang="en">A question for discussion</span></h3>
+        <p>{{ work.ask }}<span lang="en">{{ work.ask_en }}</span></p>
+      </details>
+      <a class="folio-link" href="{{ work.href }}">{{ work.more }} <span lang="en">{{ work.more_en }} →</span></a>
+      {% if work.id == 'automation' %}
+      <div><a class="folio-link" href="/resources/engineering.html#lab-software-heading">延伸閱讀：四通道幫浦教學程式 <span lang="en">Related teaching software for four pumps →</span></a></div>
+      {% endif %}
+    </div>
+  </section>
+  {% endfor %}
+  <section id="studio" class="folio-studio">
+    <div class="wrap">
+      <p class="eyebrow">STUDENT STUDIO　/　 TEACHING EXAMPLE</p>
+      <h2>從一張初稿，練習交代證據<span lang="en">What can your sketch actually show?</span></h2>
+      <p>教師示例。切換兩版草圖，看看哪一版能讓接手的人知道，哪些事情還需要確認。<span lang="en">An instructor’s example. Compare the drafts and find what a teammate would still need to check.</span></p>
+      <div class="folio-toggle" hidden>
+        <button type="button" aria-pressed="true" aria-controls="draft-a">初稿 <span lang="en">First draft</span></button>
+        <button type="button" aria-pressed="false" aria-controls="draft-b">修訂稿 <span lang="en">Revision</span></button>
+      </div>
+      <div aria-live="polite">
+        <article id="draft-a" class="folio-draft"><div class="folio-diagram" aria-hidden="true"><i>介面<br>Screen</i><em>→</em><i>完成<br>Done</i></div><div><h3>初稿把「下達指令」畫成「完成」</h3><p>老師追問，介面知道使用者按了什麼，但它怎麼知道設備真的完成了？<span lang="en">The first draft jumps from a click to “done”. What tells the interface that the device actually finished?</span></p></div></article>
+        <article id="draft-b" class="folio-draft"><div class="folio-diagram" aria-hidden="true"><i>指令<br>Request</i><em>⇄</em><i>回報<br>Report</i></div><div><h3>修訂稿將指令與回報分開</h3><p>設備尚未回報時，介面保留「待確認」。即使有回報，也要另行查證實際效果。<span lang="en">Keep a request pending until the device replies. A reply alone cannot establish the physical outcome.</span></p></div></article>
+      </div>
+      <a class="folio-link" href="/explore.html#pathways">找適合自己的研究練習 <span lang="en">Explore research paths →</span></a>
+    </div>
+  </section>
+  <div class="wrap folio-next">
+    <a href="/join.html#research-fit">想做專題或碩士研究<span lang="en">Find a research direction →</span></a>
+    <a href="/collaboration.html#project-start">有晶片或儀器想討論<span lang="en">Discuss an engineering project →</span></a>
+    <a href="/virtual-lab.html">先動手做一個練習<span lang="en">Try the virtual lab →</span></a>
+  </div>
+</main>
+<a class="back-to-top" href="#main" aria-label="回到頁首 / Back to top" hidden>↑</a>
+{% include footer.html %}
+</body>
+</html>

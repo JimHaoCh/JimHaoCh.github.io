@@ -1,0 +1,77 @@
+{% assign tour_images = "makera-carvera-cnc.webp,resin-3d-printer.webp,inverted-microscope.webp,programmable-syringe-pumps.webp" | split: "," %}
+<section id="tour" class="eq-tour" aria-labelledby="eq-title">
+  <p class="eyebrow">EQUIPMENT TOUR</p>
+  <h2 id="eq-title">一片晶片，四個工作站<span lang="en">Four stations behind a chip</span></h2>
+  <p class="eq-intro">從圖面到影像，看看每一站要解決什麼問題。圖中設備均為示意，並非實驗室現場照片。<span lang="en">Explore the questions behind a prototype. Equipment illustrations are schematic, not photographs of the lab.</span></p>
+  <div class="eq-choices" role="group" aria-label="選擇工作站 / Select a station" hidden></div>
+  <div class="eq-stations" aria-live="polite">
+    {% for filename in tour_images %}
+      {% assign eq_path = "assets/instruments/" | append: filename %}
+      {% assign eq_unit = entries | where: "image", eq_path | first %}
+      {% if eq_unit %}
+        {% case filename %}
+        {% when "makera-carvera-cnc.webp" %}
+          {% assign eq_label = "圖面與加工" %}
+          {% assign eq_en = "Machining" %}
+          {% assign eq_q = "圖面上的轉角，都能加工出來嗎？" %}
+          {% assign eq_q_en = "Can every corner in the drawing be machined?" %}
+          {% assign eq_role = "CNC 加工機將設計轉成實體零件。拿一張輪廓草圖，圈出刀具形狀可能限制的內角，再討論哪些尺寸最需要核對。" %}
+          {% assign eq_role_en = "A CNC mill turns a drawing into a part. Mark the inner corners that tool geometry might limit, then decide which dimensions need the closest inspection." %}
+          {% assign eq_link = "/techniques.html" %}
+          {% assign eq_action = "查看製程" %}
+          {% assign eq_action_en = "Explore fabrication" %}
+        {% when "resin-3d-printer.webp" %}
+          {% assign eq_label = "治具與定位" %}
+          {% assign eq_en = "Fixtures" %}
+          {% assign eq_q = "重新放上晶片，還找得到原來的視野嗎？" %}
+          {% assign eq_q_en = "Can you return to the same field of view?" %}
+          {% assign eq_role = "3D 列印機可製作定位治具。試著在草圖上分別標出支撐點、定位邊與觀察窗，找出可能遮住視野的位置。" %}
+          {% assign eq_role_en = "A printed holder positions the chip. Sketch its supports, reference edges and viewing window. Where could the holder obstruct the view?" %}
+          {% assign eq_link = "/explore.html#chip" %}
+          {% assign eq_action = "拆開晶片看光路" %}
+          {% assign eq_action_en = "Explore chip layers" %}
+        {% when "inverted-microscope.webp" %}
+          {% assign eq_label = "顯微影像" %}
+          {% assign eq_en = "Imaging" %}
+          {% assign eq_q = "畫面變亮，就代表訊號變強了嗎？" %}
+          {% assign eq_q_en = "Does a brighter image mean a stronger signal?" %}
+          {% assign eq_role = "倒立式顯微鏡能從晶片下方觀察。換到合成影像練習，看看背景改變時，目標和背景的亮度差是否也跟著改變。" %}
+          {% assign eq_role_en = "An inverted microscope looks through the base of the chip. Use a synthetic profile to see whether a brighter background changes the contrast." %}
+          {% assign eq_link = "/explore.html#optics" %}
+          {% assign eq_action = "試調光學訊號" %}
+          {% assign eq_action_en = "Try the optical model" %}
+        {% when "programmable-syringe-pumps.webp" %}
+          {% assign eq_label = "系統整合" %}
+          {% assign eq_en = "Integration" %}
+          {% assign eq_q = "畫面顯示完成，設備也完成了嗎？" %}
+          {% assign eq_q_en = "What does “done” mean on a control screen?" %}
+          {% assign eq_role = "多通道泵浦的操作介面需要分清使用者的指令與設備的回報。比較兩張介面草圖，想想如何讓尚未確認的狀態一目了然。" %}
+          {% assign eq_role_en = "A multichannel pump interface needs to distinguish requests from device reports. Compare two sketches and decide how to show an unconfirmed state." %}
+          {% assign eq_link = "/portfolio.html#studio" %}
+          {% assign eq_action = "比較控制介面草圖" %}
+          {% assign eq_action_en = "Compare interface sketches" %}
+        {% endcase %}
+        <article class="eq-stop" id="eq-station-{{ forloop.index }}">
+          <figure><img loading="lazy" src="/{{ eq_unit.image | escape }}" alt="{{ eq_unit.image_alt | escape }}" width="1200" height="800">
+            <figcaption>{{ eq_unit.title | escape }}<span lang="en">{{ eq_unit.title_en | escape }}</span></figcaption>
+          </figure>
+          <div>
+            <p class="eq-tag"><b>{{ eq_label }}</b><span lang="en">{{ eq_en }}</span></p>
+            <h3>{{ eq_q }}<span lang="en">{{ eq_q_en }}</span></h3>
+            <p>{{ eq_role }}<span lang="en">{{ eq_role_en }}</span></p>
+            <a href="{{ eq_link }}">{{ eq_action }}<span lang="en">{{ eq_action_en }} →</span></a>
+          </div>
+        </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+<div class="eq-index" id="equipment-list">
+  <h2>設備清單<span lang="en">Equipment directory</span></h2>
+  <div class="eq-search" role="search" hidden>
+    <label for="eq-search">依名稱或用途搜尋<span lang="en">Search by name or use</span></label>
+    <input type="search" id="eq-search" maxlength="80" placeholder="如 顯微鏡、治具、CNC" autocomplete="off">
+    <button type="button" id="eq-clear">清除 / Clear</button>
+    <p role="status" id="eq-count"></p>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 600 392" role="img" aria-labelledby="sb-ov" xmlns="http://www.w3.org/2000/svg"><title id="sb-ov">左上控制介面與右上顯微觀察連結至下方晶片，虛線代表整合構想。 / Control, microscopy and chip concepts.</title><g stroke="#224e7d" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="307" cy="252" rx="213" ry="86" stroke-dasharray="4 8" stroke="#7999b9" stroke-width="1.4"/>
+<g transform="translate(49 70) skewY(-9)">
+ <rect x="-5" y="6" width="176" height="120" rx="7" fill="#a3bfdb"/>
+ <rect width="176" height="120" rx="7" fill="#f5faff"/><path d="M1 23h174M49 23v96M64 47h95M64 71h95M64 95h95" stroke="#91aece" stroke-width="1.5"/>
+ <circle cx="13" cy="12" r="3" fill="#f6a344"/><path d="M25 12h30M13 44h22m-22 24h22m-22 24h22"/>
+ <path d="M64 45h30m4 24h23m-1 24h30" stroke="#326eaf" stroke-width="11"/><path d="M103 32v74" stroke="#dd7530" stroke-width="3"/>
+</g>
+<g transform="translate(390 35)">
+ <path d="M54 91Q142 106 119 178L92 178Q111 126 48 117Z" fill="#d9e8f6"/>
+ <path d="M22 181h123l21 14v10H5v-11z" fill="#fff"/><path d="M13 150h76v9H13Z" fill="#acc9e3"/>
+ <g transform="rotate(22 55 65)"><rect x="34" y="20" width="41" height="77" rx="6" fill="#f7fbff"/><path d="M42 20V0h24v20M35 76h39M42 98v25h24V98" fill="#cadeee"/><path d="M42 114h24" stroke="#ef973e" stroke-width="6"/></g>
+ <circle cx="104" cy="138" r="14" fill="#fdfbf7"/><circle cx="104" cy="138" r="7" fill="#9ebedd" stroke="none"/>
+</g>
+<path d="M132 193v41l98 49M429 207l-96 58" stroke="#d57933" stroke-dasharray="6 7"/>
+<path d="M144 293l145-76 166 50v20l-147 79-164-51Z" fill="#99bddd"/>
+<path d="M144 293l145-76 166 50-147 79Z" fill="#fff"/><path d="M308 346v20"/>
+<path d="M173 292l117-61 132 39-115 61Z" fill="#e2eff9" stroke="#7d9fbd"/>
+<g transform="matrix(1 .3 -1 .535 289 248)" stroke-width="2">
+<circle cx="0" cy="0" r="8" fill="#b5d3ed"/><circle cx="28" cy="0" r="8" fill="#b5d3ed"/><circle cx="56" cy="0" r="8" fill="#b5d3ed"/><circle cx="84" cy="0" r="8" fill="#b5d3ed"/><circle cx="0" cy="27" r="8" fill="#b5d3ed"/><circle cx="28" cy="27" r="8" fill="#ffb45b"/><circle cx="56" cy="27" r="8" fill="#b5d3ed"/><circle cx="84" cy="27" r="8" fill="#b5d3ed"/><circle cx="0" cy="54" r="8" fill="#b5d3ed"/><circle cx="28" cy="54" r="8" fill="#b5d3ed"/><circle cx="56" cy="54" r="8" fill="#b5d3ed"/><circle cx="84" cy="54" r="8" fill="#b5d3ed"/></g>
+<path d="M269 218h62m-31-31v62" stroke="#dd803d" stroke-dasharray="4 6"/>
+<g stroke="none" fill="#214c79" font-family="system-ui,sans-serif" font-size="19" font-weight="600"><text x="42" y="37">Controls</text><text x="516" y="51" text-anchor="middle">Imaging</text><text x="122" y="359">Chip</text></g></g></svg>

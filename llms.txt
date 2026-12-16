@@ -5,7 +5,7 @@ layout: null
 
 > An interdisciplinary research laboratory at National Yang Ming Chiao Tung University (NYCU), Taiwan, led by Dr. Chun-Hao Chang (張鈞豪博士), Assistant Professor. Research focuses on microfluidics, biosensing and in vitro diagnostics.
 
-This is a factual directory of public website content. Updated 2026-12-13. The website presents Traditional Chinese and English together.
+This is a factual directory of public website content. Updated 2026-12-16. The website presents Traditional Chinese and English together.
 
 ## Identity and contact
 - Laboratory: 百洑傳息實驗室 / Bioflumen & Xensor Lab
@@ -14,6 +14,13 @@ This is a factual directory of public website content. Updated 2026-12-13. The w
 - University: 國立陽明交通大學 / National Yang Ming Chiao Tung University
 - Email: jimhao@nycu.edu.tw
 - Location: Room 223, Biomedical Engineering Building, No. 155, Sec. 2, Li-Nong St., Beitou District, Taipei 112, Taiwan
+
+## Learning and design
+- [Research sketchbook](https://jimhaoch.github.io/portfolio.html): Team prototypes, proposed integration and example student questions. The sketches are conceptual.
+- [MedTech Virtual Lab](https://jimhaoch.github.io/virtual-lab.html): Bilingual classroom activities, synthetic images and teaching notes.
+- [Research Explorer](https://jimhaoch.github.io/explore.html): Interactive models of chip structure, fluid mechanics and optical readout.
+- [From laboratory science to engineering](https://jimhaoch.github.io/story.html): Dr Chang’s training and link to the original Chang Gung University essay.
+- [News](https://jimhaoch.github.io/news.html): Teaching, workshops and engineering projects.
 
 ## Website sections
 - [Lab philosophy](https://jimhaoch.github.io/#about): Fluid science, life science and signal technology.

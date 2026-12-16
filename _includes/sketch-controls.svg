@@ -1,0 +1,9 @@
+<svg viewBox="0 0 600 392" role="img" aria-labelledby="sb-ctrl" xmlns="http://www.w3.org/2000/svg"><title id="sb-ctrl">時間軸介面與狀態紀錄的概念分區。/ A planning screen and a separate status record.</title><g stroke="#224e7d" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="48" y="53" width="500" height="285" rx="15" fill="#bfd4e9"/><rect x="56" y="45" width="500" height="285" rx="15" fill="#fff"/>
+<path d="M56 90h500m-151 0v239M56 144h348M56 199h348M56 255h348" stroke="#a5bfd5"/>
+<circle cx="79" cy="68" r="5" fill="#ffb355" stroke="none"/>
+<path d="M82 118h26m-26 53h26m-26 58h26m-26 58h26" stroke-width="5"/>
+<g fill="#bbd8ef"><rect x="137" y="109" width="85" height="18" rx="6"/><rect x="220" y="163" width="111" height="18" rx="6"/><rect x="169" y="220" width="93" height="18" rx="6"/><rect x="274" y="277" width="107" height="18" rx="6"/></g>
+<path d="M236 102v211" stroke="#dc7727" stroke-width="3"/><path d="M228 100h16l-8 11Z" stroke="#dc7727" fill="#dc7727"/>
+<g stroke="#7699bc"><circle cx="435" cy="125" r="7"/><circle cx="435" cy="162" r="7"/><circle cx="435" cy="199" r="7"/>
+<path d="M458 125h70m-70 37h44m-44 37h58" stroke-width="4"/></g><rect x="427" y="230" width="106" height="72" rx="5" stroke="#c4792f" stroke-dasharray="6 5" fill="#fffbf3"/>
+<g stroke="none" fill="#214c79" font-size="20" font-family="system-ui,sans-serif"><text x="104" y="75">Timeline</text><text x="420" y="75">Status</text><text x="480" y="260" text-anchor="middle" font-size="17">Image</text><text x="480" y="282" text-anchor="middle" font-size="17">link</text></g></g></svg>

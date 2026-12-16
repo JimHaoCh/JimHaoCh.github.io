@@ -92,6 +92,11 @@
   }
   function homeShortcuts() {
     const path=location.pathname.replace(/index\.html$/, '');
+    if(['/portfolio.html','/explore.html','/virtual-lab.html','/courses.html','/story.html'].includes(path)) {
+      const shortcuts={'/story.html':'career-story','/portfolio.html':'team-sketches','/explore.html':'interactive-models'};
+      const first=shortcuts[path] || 'virtual-lab';
+      return {label:'startHere',ids:[first,...['team-sketches','virtual-lab','interactive-models'].filter(id=>id!==first).slice(0,2)]};
+    }
     if(path==='/collaboration.html') return {label:'collaborationStart',ids:['existing-design','chip-design','system-integration']};
     if(path==='/join.html' || /^#(?:join|student-|faq-student-|masters-)/.test(location.hash)) {
       return {label:'studentStart',ids:['student-research-fit','admission-routes','student-meeting-prepare']};
@@ -257,6 +262,13 @@
     if (restoreFocus) launcher.focus({preventScroll:true});
   }
   launcher.addEventListener('click',open);
+  // Return to the document from the non-modal guide when tabbing back to the page.
+  document.addEventListener('focusin',event=>{
+    if(root.dataset.open==='true' && !root.contains(event.target)) close(false);
+  });
+  document.addEventListener('pointerdown',event=>{
+    if(root.dataset.open==='true' && !root.contains(event.target)) close(false);
+  });
   $('.lab-helper__close').addEventListener('click',()=>close());
   language.addEventListener('click',()=>{lang=lang==='zh'?'en':'zh';render();});
   $('.lab-helper__home').addEventListener('click',()=>push({type:'home'}));
