@@ -76,6 +76,7 @@
     play.innerHTML=running?'Ⅱ 暫停<span lang="en">Pause</span>':time>=20?'↻ 再看一次<span lang="en">Play again</span>':'▶ 播放<span lang="en">Play</span>';
     reset.innerHTML=preference.matches?'回到開頭<span lang="en">Start</span>':'↺ 重播<span lang="en">Replay</span>';
     play.hidden=preference.matches;
+    reset.hidden=time>=20 && !preference.matches;
     q('#mx-text').setAttribute('aria-live',running?'off':'polite');
   }
   function tick(now){
@@ -83,7 +84,7 @@
     if(!running||!onScreen||document.hidden)return;
     if(prevTick===null)prevTick=now;
     if(now-prevTick>=1000/30) {
-      time=Math.min(20,time+Math.min(now-prevTick,120)/1000);
+      time=Math.min(20,time+(now-prevTick)/1000);
       prevTick=now;
       show();
     }
