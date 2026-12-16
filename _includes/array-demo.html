@@ -1,0 +1,34 @@
+<section class="mx-demo" aria-labelledby="mx-title" hidden>
+  <div class="mx-head">
+    <div><p class="bx-cinema-label">02　/　MICROARRAY</p><h4 id="mx-title">沒有光罩，光點怎麼換位置？<span lang="en">How does the light pattern change without a mask?</span></h4></div>
+    <div class="mx-controls">
+      <button type="button" id="mx-play">播放<span lang="en">Play</span></button>
+      <button type="button" id="mx-reset">重播<span lang="en">Replay</span></button>
+    </div>
+  </div>
+  <div class="mx-stage">
+    <svg id="mx-view" viewBox="0 0 690 470" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="mx-view-title mx-desc">
+      <title id="mx-view-title">microLED 與微陣列表面的相對位置 / microLED panel and array</title>
+      <desc id="mx-desc">下層藍色像素對應上層金色光點。照光圖樣可以改變，兩層的相對位置保持固定。 / Blue pixels correspond to gold sites above. The pattern changes while the two layers stay in place.</desc>
+      <g id="mx-optics"></g>
+    </svg>
+    <div class="mx-info">
+      <div class="mx-map-block" aria-hidden="true"><p>俯視圖 <span lang="en">Top view</span></p><div id="mx-map"></div></div>
+      <div class="mx-text" id="mx-text" aria-live="off" aria-atomic="true">
+        <div><b>01　獨立控制像素</b><p>下層的藍色光點標出目前亮起的 microLED。找找看，它們排成什麼圖案？<span lang="en">Blue marks active pixels on the microLED panel. What pattern do they form?</span></p></div>
+        <div hidden><b>02　光點與表面對位</b><p>沿著光柱往上看。晶片表面的金色圓點，分別對應下方亮起的像素。<span lang="en">Follow the light from each blue pixel to its corresponding gold site on the upper surface.</span></p></div>
+        <div hidden><b>03　變換照光圖樣</b><p>菱形換成了交叉線。只要改變亮起的像素，受光位置就會跟著改變，無須更換實體光罩。<span lang="en">The diamond changes to an X. Switching pixels changes the illuminated sites without exchanging a mask.</span></p></div>
+        <div hidden><b>04　不同位置的探針</b><p>圓形、菱形和方形代表不同種類的探針。對照俯視圖，看看每一種探針分布在哪些位置。<span lang="en">Tip shapes distinguish probe types. Match the symbols to their positions in the top view.</span></p></div>
+      </div>
+    </div>
+  </div>
+  <div class="mx-seek"><span id="mx-clock" aria-hidden="true">0:00</span><input id="mx-time" type="range" min="0" max="20" step="0.1" value="0" aria-label="動畫進度，秒 / Playback position in seconds"><span aria-hidden="true">0:20</span></div>
+  <div class="mx-steps" role="group" aria-label="選擇微陣列示意階段 / Select animation stage">
+    <button type="button" aria-pressed="true" data-mx-step="0"><i>01</i><span>選定像素<small lang="en">Pixels</small></span></button>
+    <button type="button" aria-pressed="false" data-mx-step="1"><i>02</i><span>表面對位<small lang="en">Alignment</small></span></button>
+    <button type="button" aria-pressed="false" data-mx-step="2"><i>03</i><span>切換圖樣<small lang="en">Pattern</small></span></button>
+    <button type="button" aria-pressed="false" data-mx-step="3"><i>04</i><span>探針陣列<small lang="en">Array</small></span></button>
+  </div>
+  <p class="mx-note">動畫聚焦光點與表面位置的對應。圖層間距經放大，顏色、形狀及時間僅供示意。<span lang="en">The layers are separated for clarity. Colours, shapes and timing are illustrative.</span></p>
+  <div class="mx-foot"><a href="/assets/patent-microled-synthesis.svg" target="_blank" rel="noopener">看原始概念圖 <span lang="en">Static schematic ↗</span></a><a href="#explore-flow">回微流體動畫 <span lang="en">Sample to signal ↑</span></a></div>
+</section>

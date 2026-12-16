@@ -1,0 +1,74 @@
+<svg class="bx-fluid" viewBox="0 0 1120 378" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="chip-title chip-desc">
+  <title id="chip-title">從檢體到讀值的晶片示意圖 / Sample to signal</title>
+  <desc id="chip-desc">左側兩股液體進入彎曲的流道，經過感測區。虛線代表傳至右側讀取器的訊號。 / Two inlets feed the channel. A dashed line carries the sensor signal to a separate display.</desc>
+  <defs>
+    <radialGradient id="fl-bg" cx=".42" cy=".5" r=".68"><stop stop-color="#1e527d"/><stop offset=".58" stop-color="#10325a"/><stop offset="1" stop-color="#071c37"/></radialGradient>
+    <linearGradient id="fl-slab" x1=".1" y1="0" x2=".7" y2="1"><stop stop-color="#2264a3"/><stop offset=".18" stop-color="#26527c"/><stop offset=".51" stop-color="#16395f"/><stop offset=".88" stop-color="#1c4e74"/><stop offset="1" stop-color="#173858"/></linearGradient>
+    <linearGradient id="fl-bevel"><stop stop-color="#295a91"/><stop offset=".04" stop-color="#8bbce6"/><stop offset=".12" stop-color="#234e78"/><stop offset=".53" stop-color="#1a4871"/><stop offset=".77" stop-color="#32669a"/><stop offset=".94" stop-color="#123154"/><stop offset=".99" stop-color="#5da3df"/><stop offset="1" stop-color="#183853"/></linearGradient>
+    <linearGradient id="fl-edge" x1=".2" y1=".2" x2=".87" y2="1"><stop stop-color="#cdf4ff"/><stop offset=".5" stop-color="#5285bc"/><stop offset=".78" stop-color="#c6eeff"/><stop offset="1" stop-color="#5da4d9"/></linearGradient>
+    <linearGradient id="fl-brass" x2=".65" y2="1"><stop stop-color="#a56718"/><stop offset=".26" stop-color="#ffe6a1"/><stop offset=".55" stop-color="#e8a745"/><stop offset=".84" stop-color="#ffdb86"/><stop offset="1" stop-color="#c28236"/></linearGradient>
+    <radialGradient id="fl-blue" cx=".31" cy=".22" r=".8"><stop stop-color="#b9faff"/><stop offset=".41" stop-color="#33c9ff"/><stop offset=".88" stop-color="#137bca"/><stop offset="1" stop-color="#85eaff"/></radialGradient>
+    <radialGradient id="fl-amber" cx=".32" cy=".22" r=".75"><stop stop-color="#fff1b6"/><stop offset=".53" stop-color="#ffb851"/><stop offset=".9" stop-color="#dc7718"/><stop offset="1" stop-color="#ffce79"/></radialGradient>
+    <radialGradient id="fl-glow"><stop stop-color="#88e4ff" stop-opacity=".55"/><stop offset="1" stop-color="#30c7ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="fl-sensor"><stop stop-color="#226390"/><stop offset=".68" stop-color="#104678"/><stop offset=".9" stop-color="#102748"/><stop offset="1" stop-color="#285680"/></radialGradient>
+    <pattern id="fl-speckle" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#9bc9f3" opacity=".24"/></pattern>
+    <pattern id="fl-mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="#7aafd9" stroke-width=".8" opacity=".3" fill="none"/></pattern>
+    <path id="fl-inlet" d="M125 121H204C250 121 237 189 284 189"/>
+    <path id="fl-second" d="M125 257H204C250 257 237 189 284 189"/>
+    <path id="fl-run" d="M284 189H319Q339 189 339 169V144a34 34 0 0 1 68 0v90a34 34 0 0 0 68 0v-90a34 34 0 0 1 68 0v90a34 34 0 0 0 68 0v-25Q611 189 631 189H718"/>
+    <g id="fl-bed" fill="none" stroke-linejoin="round" stroke-linecap="round"><use xlink:href="#fl-inlet"/><use xlink:href="#fl-second"/><use xlink:href="#fl-run"/></g>
+    <g id="fl-port"><circle r="48" fill="url(#fl-glow)"/><circle r="36" fill="#071e3c" stroke="#acd6ee" stroke-width="1.5"/><circle r="30" fill="none" stroke="#527b9b" stroke-width="3"/><path d="M-25-22A34 34 0 0 1 20-27" stroke="white" stroke-width="2" fill="none"/></g>
+    <g id="fl-bolt"><circle r="6" stroke="#618fbb" fill="#0e2542"/><circle r="2" fill="#84b2db"/></g>
+    <path id="fl-plot" d="M914 223H932Q941 223 947 209L957 183Q963 166 970 189T985 177L995 152Q1000 137 1006 153T1020 150Q1025 138 1036 138H1045"/>
+  </defs>
+  <rect x="-300" y="-350" width="1720" height="1090" fill="url(#fl-bg)"/>
+  <rect width="1120" height="378" fill="url(#fl-speckle)"/>
+  <ellipse cx="451" cy="189" rx="546" ry="220" fill="url(#fl-glow)" opacity=".2"/>
+  <rect x="41" y="53" width="793" height="280" rx="34" fill="#031931" opacity=".74"/>
+  <rect x="41" y="47" width="793" height="277" rx="34" fill="url(#fl-bevel)" stroke="#6196c3"/>
+  <rect x="41" y="38" width="793" height="277" rx="32" fill="url(#fl-slab)" stroke="url(#fl-edge)" stroke-width="2.7"/>
+  <rect x="50" y="47" width="775" height="259" rx="25" stroke="#9ed9fb" stroke-opacity=".4" fill="url(#fl-speckle)"/>
+  <path d="M61 45H318L141 304H80Q50 304 50 274V68Z" fill="#dff9ff" opacity=".038"/>
+  <g><use xlink:href="#fl-bolt" x="71" y="68"/><use xlink:href="#fl-bolt" x="71" y="286"/><use xlink:href="#fl-bolt" x="802" y="68"/><use xlink:href="#fl-bolt" x="802" y="286"/></g>
+  <use xlink:href="#fl-bed" stroke="#0a2849" stroke-width="40" transform="translate(0 3)"/>
+  <use xlink:href="#fl-bed" stroke="url(#fl-edge)" stroke-width="36"/>
+  <use xlink:href="#fl-bed" stroke="#0c294e" stroke-width="32"/>
+  <use xlink:href="#fl-bed" stroke="#375e81" stroke-width="25"/>
+  <g stroke-linecap="round" fill="none">
+    <use xlink:href="#fl-inlet" stroke="#0a8cce" stroke-width="20"/><use xlink:href="#fl-second" stroke="#c8792e" stroke-width="20"/>
+    <use xlink:href="#fl-run" stroke="#167fa7" stroke-width="20"/>
+    <use xlink:href="#fl-bed" stroke="#e8faff" stroke-opacity=".22" stroke-width="14"/>
+    <use xlink:href="#fl-inlet" class="fl-travel fl-in" stroke="#c5fcff" stroke-width="6" stroke-dasharray="1 47"/>
+    <use xlink:href="#fl-second" class="fl-travel fl-in" stroke="#ffdf94" stroke-width="6" stroke-dasharray="1 47"/>
+    <use xlink:href="#fl-run" class="fl-travel fl-stream" stroke="#b9faff" stroke-dasharray="1 47" stroke-width="6.5"/>
+    <use xlink:href="#fl-run" class="fl-travel fl-stream fl-gold" stroke="#ffce79" stroke-dasharray="1 47" stroke-dashoffset="24" stroke-width="6.5"/>
+  </g>
+  <g transform="translate(125 121)"><use xlink:href="#fl-port"/><circle r="25" fill="url(#fl-blue)"/><path d="M0-16C-6-7-12-1-12 5a12 12 0 0 0 24 0C12-1 6-7 0-16Z" fill="#f1ffff"/><path d="M-7 3q-1 7 6 7" fill="none" stroke="#55beed" stroke-width="2.6" stroke-linecap="round"/></g>
+  <g transform="translate(125 257)"><use xlink:href="#fl-port"/><circle r="25" fill="url(#fl-amber)"/><path d="M0-12V12M-12 0H12" stroke="#fff9dc" stroke-width="5" stroke-linecap="round"/></g>
+  <path d="M759 164H812Q822 164 825 174L832 196Q835 206 845 206H871" stroke="#9ec7ec" stroke-width="3" fill="none" stroke-dasharray="5 6" class="fl-travel fl-data"/>
+  <g transform="translate(733 189)">
+    <circle r="75" fill="url(#fl-glow)"/>
+    <circle r="61" fill="#061c35" stroke="url(#fl-edge)" stroke-width="2"/>
+    <circle r="53" fill="url(#fl-sensor)" stroke="#629ac5"/>
+    <g fill="none" stroke="url(#fl-brass)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-33 21V-26H25V18M-13-26V18M6-26V18"/><path d="M-24-15V28H35V-16M-5 28V-15M15 28V-15"/>
+    </g>
+    <circle r="30" stroke="#fff2c7" stroke-width="1.8" fill="none" class="fl-travel fl-pulse"/>
+  </g>
+  <rect x="873" y="93" width="203" height="206" rx="18" fill="#03162d" stroke="#486c99"/>
+  <rect x="873" y="87" width="203" height="205" rx="18" fill="#102949" stroke="url(#fl-edge)" stroke-width="2"/>
+  <rect x="886" y="100" width="177" height="156" rx="8" fill="#051a35" stroke="#6585ac"/>
+  <rect x="886" y="100" width="177" height="156" rx="8" fill="url(#fl-mesh)"/>
+  <path d="M903 117V238H1047" stroke="#86a3bc" stroke-width="1.4" fill="none"/>
+  <g stroke="#82ecff" fill="none" stroke-linecap="round"><use xlink:href="#fl-plot" stroke-width="7" opacity=".2"/><use xlink:href="#fl-plot" class="fl-travel fl-trace" stroke-width="3.4" stroke-dasharray="200 200"/></g>
+  <circle cx="903" cy="273" r="4" fill="#8ce7f8"/><path d="M919 273H945m64 0h34" stroke="#718ead" stroke-width="3" stroke-linecap="round"/>
+  <g class="fl-active" fill="none" stroke="#ffcb75" stroke-width="2.5">
+    <g data-station="0"><circle cx="125" cy="121" r="44"/><circle cx="125" cy="257" r="44"/></g>
+    <rect data-station="1" x="306" y="79" width="339" height="218" rx="38"/>
+    <circle data-station="2" cx="733" cy="189" r="70"/>
+    <rect data-station="3" x="863" y="77" width="223" height="231" rx="26"/>
+  </g>
+  <g class="fl-type" font-size="15" font-family="Arial,sans-serif" letter-spacing="1.9" font-weight="600" fill="#c2dcf5" text-anchor="middle">
+    <text x="125" y="357">SAMPLE</text><text x="472" y="357">MICROFLUIDICS</text><text x="733" y="357">SENSING</text><text x="975" y="357">READOUT</text>
+  </g>
+</svg>

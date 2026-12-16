@@ -17,11 +17,14 @@
   <div class="patent-overview">
     <h4>{{ site.data.patent_overview.title_zh | escape }}<span lang="en">{{ site.data.patent_overview.title_en | escape }}</span></h4>
     <div class="bilingual"><div lang="zh-Hant">{{ site.data.patent_overview.mechanism_zh | escape }}</div><div lang="en">{{ site.data.patent_overview.mechanism_en | escape }}</div></div>
-    <figure class="patent-concept">
+    <div id="maskless-array">
+      {% include array-demo.html %}
+      <figure class="patent-concept">
       <a href="/assets/patent-microled-synthesis.svg" target="_blank" rel="noopener" aria-label="開啟專利技術概念圖 / Open patent schematic"><img src="/assets/patent-microled-synthesis.svg" alt="選擇性點亮 microLED，在合成表面光解除保護基並接合核苷酸，重複循環形成不同序列的核酸探針陣列。" width="1100" height="420" loading="lazy"/></a>
       <ol><li>像素定址照光<span lang="en">Addressable illumination</span></li><li>光解保護與核苷酸接合<span lang="en">Deprotection &amp; coupling</span></li><li>設計序列的探針陣列<span lang="en">Sequence-defined probe array</span></li></ol>
       <figcaption>{{ site.data.patent_overview.note_zh | escape }}<span lang="en">{{ site.data.patent_overview.note_en | escape }}</span></figcaption>
-    </figure>
+      </figure>
+    </div>
     <h4>研究應用與製程銜接<span lang="en">Research applications &amp; manufacturing development</span></h4>
     <div class="bilingual"><div lang="zh-Hant">{{ site.data.patent_overview.application_zh | escape }}</div><div lang="en">{{ site.data.patent_overview.application_en | escape }}</div></div>
     <p class="result-count patent-source">技術原理來源 / Technical basis: <a href="https://patents.google.com/patent/US10872924B2/en" target="_blank" rel="noopener">US10872924B2</a> · <a href="https://patents.google.com/patent/TWI688133B/zh" target="_blank" rel="noopener">TWI688133B</a></p>
