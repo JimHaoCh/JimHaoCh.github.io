@@ -5,7 +5,7 @@
   --navy:#183a65;--teal:#2b61ab;--teal2:#183a65;--accent:#2b61ab;
   --text:#173453;--light:#fef9f5;--bg:#fef9f5;--edge:#dce4ec;
 }
-html{background:var(--cream);scroll-behavior:smooth}
+html:root{background:var(--cream);scroll-behavior:smooth}
 body.bf-tool{background:var(--cream);color:var(--ink);font-family:"Noto Sans TC",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}
 body.bf-tool *,body.bf-tool *::before,body.bf-tool *::after{box-sizing:border-box}
 body.bf-tool :is(.topbar,.nav,header.site-header):not(.site-header:has(.header-identity)){

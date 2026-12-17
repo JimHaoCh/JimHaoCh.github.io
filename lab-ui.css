@@ -1,6 +1,11 @@
-/* Shared navigation, quick links and footer. Scope rules to the site chrome. */
+/* Keep the page canvas and full-width light sections on the logo background.
+   Leave individual cards, artwork, status colours and dark sections intact. */
+html,main#main:is(.folio,.ex),
+#main > :is(.tint,.join-band,.collab-band,.folio-studio,.ex-band){background:var(--cream)}
+
+/* Shared navigation, quick links and footer. */
 html{scroll-padding-top:calc(var(--header-height,108px) + 16px)}
-.site-header,.site-header.is-scrolled{background:#fffefa;border-color:#d5e0eb}
+.site-header,.site-header.is-scrolled{background:var(--cream);border-color:#d5e0eb}
 .site-header.is-scrolled{box-shadow:0 4px 18px #163f7110}
 .site-header #nav>a>.nav-copy>span[lang=en]{font-weight:400;color:#4d647d;letter-spacing:.008em;line-height:1.25;margin-top:2px}
 .site-header #nav>a:hover,.site-header #nav>a[aria-current]{color:#184c81;background:#eaf2fc}
@@ -25,7 +30,7 @@ html{scroll-padding-top:calc(var(--header-height,108px) + 16px)}
   .site-header .mobile-nav-bar .menu[aria-expanded=true]>span[lang=en]{color:#deebfd}
   .site-header .mobile-nav-bar .menu[aria-expanded=true] b{background:#ffffff25}
   .site-header .mobile-nav-bar .menu>span[lang=en],.site-header .mobile-nav-bar>a>span[lang=en]{font-size:10px}
-  .site-header.navigation-ready #nav.open{background:#f4f8fc;overscroll-behavior:contain;padding:12px 13px max(16px,env(safe-area-inset-bottom));gap:7px}
+  .site-header.navigation-ready #nav.open{background:var(--cream);overscroll-behavior:contain;padding:12px 13px max(16px,env(safe-area-inset-bottom));gap:7px}
   .site-header #nav>a{padding:10px 6px;background:white;border-color:#d9e4f0;border-radius:7px}
   .site-header #nav>a>.nav-copy>span[lang=en]{font-size:12px}
   .site-header #nav>a[aria-current]{border-color:#9ab5d4}
@@ -69,12 +74,12 @@ html{scroll-padding-top:calc(var(--header-height,108px) + 16px)}
   main :is(input,select,textarea):not([type=range]){font-size:16px}
 }
 /* A stable site map that also works with scripts disabled. */
-footer.bx-colophon{display:block;background:#edf3fa;color:#17395d;border-top:1px solid #ceddeb;padding:0}
+footer.bx-colophon{display:block;background:var(--cream);color:#17395d;border-top:1px solid #ceddeb;padding:0}
 .bx-colophon>.wrap{display:grid;grid-template-columns:1.45fr repeat(3,minmax(0,1fr));gap:30px clamp(18px,3.3vw,52px);padding-block:clamp(32px,4.5vw,62px) 30px}
 .bx-colophon a{text-decoration:none;color:inherit;line-height:1.5}
 .bx-colophon a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#b76a1d}
 .bx-foot-brand a:first-child{display:flex;align-items:center;gap:12px;font-weight:650;font-size:18px;letter-spacing:.025em}
-.bx-foot-brand img{width:63px;flex-shrink:0;mix-blend-mode:multiply}
+.bx-foot-brand img{width:63px;flex-shrink:0;mix-blend-mode:normal}
 .bx-foot-brand a:first-child span[lang=en]{font:500 16px/1.4 var(--serif);letter-spacing:0}
 .bx-foot-brand p{font-size:14px;line-height:1.8;margin:20px 0 18px;color:#395570}
 .bx-colophon .bx-foot-brand p span{font-size:13px;margin-top:5px;color:#485f7c}
