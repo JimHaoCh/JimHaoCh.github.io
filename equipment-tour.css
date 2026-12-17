@@ -41,3 +41,17 @@
   .eq-search label, .eq-search p { flex-basis: 100%; }
   .eq-search input { flex-basis: 120px; }
 }
+
+/* Keep the last unpaired instrument at the same image scale on wide screens. */
+@media (min-width: 861px) {
+  .instruments-grid > .managed-card:nth-child(odd of :not([hidden])):nth-last-child(1 of :not([hidden])) {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    grid-template-rows: auto;
+    align-items: center;
+  }
+  .instruments-grid > .managed-card:nth-child(odd of :not([hidden])):nth-last-child(1 of :not([hidden])) .managed-photo-link {
+    border-bottom: none;
+    border-right: 1px solid var(--line);
+  }
+}

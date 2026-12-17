@@ -526,12 +526,12 @@
       "id": "printing",
       "group": "tech",
       "title": {
-        "zh": "有 3D 列印或雷射直寫嗎？",
-        "en": "Are 3D printing and laser direct writing available?"
+        "zh": "有哪些 3D 列印與雷射加工設備？",
+        "en": "What 3D printing and laser systems does the lab have?"
       },
       "answer": {
-        "zh": "設備頁列有光固化 3D 列印機與紫外雷射直寫系統，可依結構與材料評估模具、接頭、治具或微結構試作。",
-        "en": "The instrument page lists a resin 3D printer and UV laser direct-writing system. Molds, connectors, fixtures and microstructure prototypes are evaluated by geometry and material."
+        "zh": "光固化 3D 列印機可製作模具與接頭，FDM 3D 列印機可試作支架與夾具。CO₂ 紅外線雷射切割機可裁切壓克力板，紫外雷射系統則可打標與直寫圖案。",
+        "en": "The resin printer can make molds and connectors, while the FDM printer can produce brackets and fixtures. The CO₂ laser cutter can cut acrylic sheets, and the UV laser system supports marking and direct writing."
       },
       "keywords": [
         "3d列印",
@@ -547,7 +547,16 @@
         "3d printing",
         "resin",
         "uv laser",
-        "laser"
+        "laser",
+        "fdm",
+        "熔融沉積",
+        "centauri carbon 2",
+        "紅外線切割機",
+        "雷射切割",
+        "二氧化碳雷射",
+        "co2",
+        "laser cutting",
+        "laser cutter"
       ],
       "links": [
         {
@@ -837,8 +846,8 @@
         "en": "What instruments are available?"
       },
       "answer": {
-        "zh": "網站列出的儀器涵蓋 CNC、3D 列印、顯微鏡、針筒泵浦、氧電漿、生物列印及生物實驗設備。實際可使用的配置與時程請洽詢。",
-        "en": "Listed instruments include CNC, 3D printing, microscopes, syringe pumps, oxygen plasma, bioprinting and biological laboratory equipment. Confirm configurations and availability with the lab."
+        "zh": "實驗室有微型光譜儀（含光纖導光機構）、顯微鏡及針筒泵浦。製程設備包括 CNC 加工機、FDM 與光固化 3D 列印機、CO₂ 雷射切割機、紫外雷射打標系統、氧電漿處理系統及生物列印機，另有生物實驗設備。實際配置與使用時程請洽實驗室。",
+        "en": "The lab has a miniature spectrometer with a fiber-optic light guide, microscopes and syringe pumps. Fabrication equipment includes a CNC mill, FDM and resin 3D printers, a CO₂ laser cutter, a UV laser marker, an oxygen plasma system and a bioprinter. The lab also has general biological equipment. Please contact us about configurations and availability."
       },
       "keywords": [
         "設備",
@@ -850,7 +859,17 @@
         "equipment",
         "instrument",
         "instruments",
-        "facilities"
+        "facilities",
+        "微型光譜儀",
+        "光譜儀",
+        "光纖",
+        "光纖導光",
+        "光纖光譜",
+        "spectrometer",
+        "spectra lab mini",
+        "fiber-optic light guide",
+        "fiber optic",
+        "fibre optic"
       ],
       "links": [
         {

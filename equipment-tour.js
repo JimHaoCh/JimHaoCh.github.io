@@ -38,7 +38,7 @@
   const count = document.getElementById('eq-count');
   const normalize = text => text.normalize('NFKC').toLowerCase().trim();
   const cards = [...document.querySelectorAll('.instruments-grid .managed-card')].map(node => ({
-    node, text: normalize(node.textContent)
+    node, text: normalize(node.textContent + ' ' + (node.querySelector('img')?.alt || '')).replace(/\s+/g, '')
   }));
   if (!cards.length) return;
   function filter() {

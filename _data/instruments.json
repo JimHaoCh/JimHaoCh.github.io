@@ -76,6 +76,17 @@
     "icon": "gear"
   },
   {
+    "title": "FDM 熔融沉積成型 3D 列印機",
+    "title_en": "Fused Deposition Modeling (FDM) 3D Printer",
+    "model": "ELEGOO Centauri Carbon 2",
+    "body": "<p>將熱塑性線材加熱熔融後逐層堆疊，可製作幫浦與閥件支架、晶片固定座及管路夾具。透過試印與組裝，可確認螺絲孔位、管路走向及零件拆裝所需的空間。</p>",
+    "body_en": "<p>The printer deposits molten thermoplastic filament layer by layer to build pump and valve brackets, chip holders and tubing clips. Test prints help check mounting hole alignment, tubing routes and clearance for assembly and removal.</p>",
+    "image": "assets/instruments/fdm-3d-printer.webp",
+    "image_alt": "ELEGOO Centauri Carbon 2 FDM 3D 列印機與側掛線材捲盤示意圖",
+    "published": true,
+    "icon": "gear"
+  },
+  {
     "title": "無菌操作台",
     "title_en": "Clean Bench for Aseptic Work",
     "model": "HEPA-filtered clean workspace",
@@ -107,5 +118,27 @@
     "image_alt": "355 nm 紫外雷射打標與直寫系統示意圖",
     "published": true,
     "icon": "target"
+  },
+  {
+    "title": "CO₂ 紅外線雷射切割機",
+    "title_en": "CO₂ Infrared Laser Cutter",
+    "model": "FLUX",
+    "body": "<p>依照平面圖檔，以二氧化碳雷射切割壓克力板材，可製作晶片定位板、間隔片及儀器外殼面板。試組裝時可檢查視窗與開孔的位置，確認光路及管線有足夠的空間。</p>",
+    "body_en": "<p>The CO₂ laser follows a 2D drawing to cut acrylic sheets into chip alignment plates, spacers and instrument panels. A trial assembly helps verify the positions of viewing windows and openings for optical paths and tubing.</p>",
+    "image": "assets/instruments/co2-laser-cutter.webp",
+    "image_alt": "FLUX CO₂ 紅外線切割機與透明上蓋示意圖",
+    "published": true,
+    "icon": "target"
+  },
+  {
+    "title": "微型光譜儀（含光纖導光機構）",
+    "title_en": "Miniature Spectrometer with Fiber-Optic Light Guide",
+    "model": "Spectra Lab Mini",
+    "body": "<p>光纖將樣品端的光訊號導入微型光譜儀，量測不同波長的光強度。搭配微流體晶片時，可比較樣品與參考液的透射光譜，找出兩者訊號差異較大的波段。</p>",
+    "body_en": "<p>A fiber-optic light guide carries light from the sample to the miniature spectrometer, which records intensity as a function of wavelength. In a microfluidic setup, comparing the transmission spectra of a sample and a reference solution identifies the wavelength bands where their intensities differ most.</p>",
+    "image": "assets/instruments/fiber-spectrometer.webp",
+    "image_alt": "Spectra Lab Mini 微型光譜儀與光纖導光配件示意圖",
+    "published": true,
+    "icon": "biosensor"
   }
 ]
