@@ -12,8 +12,8 @@
       </div>
       <div class="stage-links"><a href="#research">探索研究成果 <span lang="en">Research ↓</span></a><a href="#contact">聯絡實驗室 <span lang="en">Contact ↓</span></a></div>
     </div>
-    <div class="stage-gallery" role="group" aria-label="實驗室圖輯 / Lab gallery">
-      <div class="stage-slides" id="stage-slides" aria-live="polite" aria-atomic="true">
+    <div class="stage-gallery" role="group" aria-roledescription="輪播" aria-label="實驗室圖輯 / Lab gallery">
+      <div class="stage-slides" id="stage-slides" aria-live="off" aria-atomic="true">
         <figure class="stage-slide">
           <div class="stage-art stage-chip"><img src="/assets/chip-concept.webp" width="1254" height="1254" fetchpriority="high" alt="透明晶片中藍色與琥珀色的流道，AI 概念示意。 / AI illustration of a transparent chip with blue and amber channels."></div>
           <figcaption><b aria-hidden="true">01</b><div>微流體晶片 · AI 概念示意<span lang="en">Microfluidic chip · AI illustration</span></div></figcaption>
@@ -28,6 +28,13 @@
         </figure>
       </div>
       <div class="stage-controls" hidden>
+        <button type="button" class="stage-toggle" aria-controls="stage-slides" aria-label="暫停輪播 / Pause slideshow">
+          <svg viewBox="0 0 44 44" aria-hidden="true">
+            <circle class="stage-clock" cx="22" cy="22" r="19" pathLength="100" transform="rotate(-90 22 22)"/>
+            <path class="stage-pause" d="M18.5 16v12M25.5 16v12"/>
+            <path class="stage-play" d="M18 14.5 30 22 18 29.5Z"/>
+          </svg>
+        </button>
         <button type="button" aria-label="上一幅圖 / Previous image" aria-controls="stage-slides" data-step="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
         <button type="button" aria-label="下一幅圖 / Next image" aria-controls="stage-slides" data-step="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
       </div>
