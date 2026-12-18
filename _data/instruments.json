@@ -140,5 +140,104 @@
     "image_alt": "Spectra Lab Mini 微型光譜儀與光纖導光配件示意圖",
     "published": true,
     "icon": "biosensor"
+  },
+  {
+    "title": "數位桌上型顯微鏡",
+    "title_en": "Benchtop Digital Microscope",
+    "model": "USB digital microscope",
+    "body": "<p>固定在支架上的 USB 顯微鏡可將放大影像傳到電腦。晶片組裝前，可用來檢查切割邊緣是否有毛邊，並記錄孔位和接頭的對準情形。</p>",
+    "body_en": "<p>The stand-mounted USB microscope displays a magnified view on a computer. Before chip assembly, it can reveal burrs along cut edges and document how well ports and connectors line up.</p>",
+    "image": "assets/instruments/usb-digital-microscope.webp",
+    "image_alt": "桌上型數位顯微鏡示意圖，黑色 USB 鏡頭固定於可調高度的立柱與金屬底座上",
+    "published": true,
+    "icon": "microscope"
+  },
+  {
+    "title": "自組自動化幫浦與切換閥系統",
+    "title_en": "Lab-Built Automated Pump and Switching Valve System",
+    "model": "Lab-built plunger pump and selector valve assembly",
+    "body": "<p>實驗室將柱塞幫浦與多通切換閥固定在同一座支架上，由程式控制幫浦輸送液體及閥件選擇流路。測試微流體晶片時，可依序切換不同溶液，觀察流道內的液體如何置換。</p>",
+    "body_en": "<p>Our lab mounted a plunger pump and a multiport selector valve on a common frame. Software controls delivery and selects the flow path, allowing us to observe how one solution displaces another inside a microfluidic chip.</p>",
+    "image": "assets/instruments/automated-pump-valve.webp",
+    "image_alt": "自組幫浦與切換閥示意圖，白色支架上有圓形多通閥、柱塞幫浦和透明管路",
+    "published": true,
+    "icon": "syringe-pump"
+  },
+  {
+    "title": "透明控溫板與控溫系統",
+    "title_en": "Transparent Heating Plate and Temperature Controller",
+    "model": "STC-1000 temperature controller",
+    "body": "<p>透明加熱板中央可透光，兩側的電極位於觀察區外。搭配溫度探頭與控制器，可在加熱晶片的同時，透過顯微鏡觀察流道內的變化。</p>",
+    "body_en": "<p>The electrodes sit along the edges of the transparent plate, leaving the center clear for transmitted light. A temperature probe and controller regulate heating while the channels remain visible under a microscope.</p>",
+    "image": "assets/instruments/transparent-heating-plate.webp",
+    "image_alt": "透明控溫板、兩側電極、STC-1000 溫控器與溫度探頭示意圖",
+    "published": true,
+    "icon": "biosensor"
+  },
+  {
+    "title": "材料用烘烤箱",
+    "title_en": "Forced-Air Oven for Materials",
+    "model": "DENG YNG DO45",
+    "body": "<p>熱風循環烘箱用於乾燥材料及加熱固化試片。例如，將 PDMS 澆注在微流道母模上後，可在烘箱內加熱使其固化，再脫模檢查流道結構。</p>",
+    "body_en": "<p>The oven circulates heated air to dry materials and cure test pieces. For example, PDMS cast on a microchannel mold can be heat-cured in the oven and then peeled away to inspect the replicated channels.</p>",
+    "image": "assets/instruments/materials-oven.webp",
+    "image_alt": "DENG YNG DO45 材料烘箱示意圖，右側為門把，右下方為控制面板",
+    "published": true,
+    "icon": "gear"
+  },
+  {
+    "title": "冷凍乾燥機",
+    "title_en": "Freeze Dryer (Lyophilizer)",
+    "model": "FIRSTEK BFD4.5/-50",
+    "body": "<p>冷凍乾燥機在低壓下使凍結樣品中的冰直接昇華，移除水分。可用於製備乾燥試劑，並比較不同配方在復水後的溶解情形。</p>",
+    "body_en": "<p>A freeze dryer removes water by allowing ice in a frozen sample to sublime under reduced pressure. We can use it to prepare dry reagents and compare how different formulations dissolve when reconstituted.</p>",
+    "image": "assets/instruments/freeze-dryer.webp",
+    "image_alt": "FIRSTEK 冷凍乾燥機示意圖，機頂為不鏽鋼冷凝槽，前方為藍框螢幕",
+    "published": true,
+    "icon": "flask"
+  },
+  {
+    "title": "超音波震盪機",
+    "title_en": "Ultrasonic Bath",
+    "model": "Ultrasonic cleaner",
+    "body": "<p>槽式超音波清洗機透過液體中的空蝕作用，協助去除零件表面和凹槽內的殘屑。可用於清洗加工後的治具及適合超音波清洗的器件。</p>",
+    "body_en": "<p>Cavitation in the ultrasonic bath helps dislodge debris from surfaces and recesses. The bath is useful for cleaning machined fixtures and other parts compatible with ultrasonic cleaning.</p>",
+    "image": "assets/instruments/ultrasonic-bath.webp",
+    "image_alt": "槽式超音波震盪機示意圖，含不鏽鋼槽蓋、側把手與藍色操作面板",
+    "published": true,
+    "icon": "gear"
+  },
+  {
+    "title": "旋轉震盪機",
+    "title_en": "Orbital Shaker",
+    "model": "OS701",
+    "body": "<p>平台沿水平面做圓周運動，帶動容器中的液體混合。清洗或浸泡材料試片時，可讓溶液持續流過試片表面，減少反覆手動搖晃的需要。</p>",
+    "body_en": "<p>The platform moves in a horizontal circle to mix liquids in containers. During rinsing or soaking, it keeps the solution moving over material samples without repeated manual agitation.</p>",
+    "image": "assets/instruments/orbital-shaker.webp",
+    "image_alt": "OS701 旋轉震盪機示意圖，綠色平台下方為調速旋鈕和指針式轉速表",
+    "published": true,
+    "icon": "gear"
+  },
+  {
+    "title": "微型微生物培養箱",
+    "title_en": "Compact Microbiological Incubator",
+    "model": "Benchtop incubator",
+    "body": "<p>小型恆溫培養箱提供溫度受控的空間，供微生物培養與觀察使用。研究人員可在相同的溫度條件下，比較不同時間點的培養結果。</p>",
+    "body_en": "<p>This compact incubator provides a temperature-controlled environment for microbial cultures. It allows researchers to compare observations at different time points under the same temperature conditions.</p>",
+    "image": "assets/instruments/compact-incubator.webp",
+    "image_alt": "微型微生物培養箱示意圖，箱門左側為黑色嵌入式把手，下方為溫度控制面板",
+    "published": true,
+    "icon": "cell"
+  },
+  {
+    "title": "試管離心機",
+    "title_en": "Benchtop Tube Centrifuge",
+    "model": "Heraeus Labofuge 400",
+    "body": "<p>用於分離試管中懸浮的顆粒與液體。依研究目的，可收集沉澱物或保留上清液，供後續樣品分析。</p>",
+    "body_en": "<p>The centrifuge separates suspended particles from the liquid in sample tubes. Depending on the analysis, researchers can collect the pellet or retain the supernatant.</p>",
+    "image": "assets/instruments/tube-centrifuge.webp",
+    "image_alt": "Heraeus Labofuge 400 桌上型試管離心機示意圖，閉合上蓋前方有米色把手與控制面板",
+    "published": true,
+    "icon": "flask"
   }
 ]

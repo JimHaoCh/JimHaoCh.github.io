@@ -673,8 +673,8 @@
         "en": "Are pumps, valves or fluid controls available?"
       },
       "answer": {
-        "zh": "網站列有程式控制多通道針筒泵浦；合作頁也介紹依流量、壓力、通道數及操作時序規劃幫浦、閥件與管路整合。",
-        "en": "The instrument page lists programmable multichannel syringe pumps. Collaboration may include pumps, valves and tubing scoped to flow, pressure, channels and timing."
+        "zh": "實驗室有程式控制的多通道針筒泵浦，也自行組裝了由柱塞幫浦與多通切換閥構成的系統，可依程式設定輸送液體及切換流路。合作時可依流量、壓力、通道數與操作時序規劃管路及控制介面。",
+        "en": "The lab has programmable multichannel syringe pumps and a lab-built system that pairs a plunger pump with a multiport switching valve. The software controls liquid delivery and flow path selection. Tubing and controls for collaborative projects depend on flow rate, pressure, channel count and timing."
       },
       "keywords": [
         "幫浦",
@@ -689,9 +689,25 @@
         "syringe",
         "valve",
         "perfusion",
-        "flow control"
+        "flow control",
+        "自組幫浦",
+        "自動化幫浦",
+        "柱塞幫浦",
+        "柱塞泵浦",
+        "切換閥",
+        "流路切換",
+        "多通閥",
+        "plunger pump",
+        "switching valve",
+        "selector valve",
+        "automated pump"
       ],
       "links": [
+        {
+          "zh": "自組幫浦與切換閥",
+          "en": "Lab-built pump and valve",
+          "href": "/instruments.html#automated-pump-valve"
+        },
         {
           "zh": "實驗儀器",
           "en": "Instruments",
@@ -716,8 +732,8 @@
         "en": "What microscopy and imaging equipment is listed?"
       },
       "answer": {
-        "zh": "儀器頁列有倒立式及正立式顯微鏡，分別介紹細胞與晶片觀察、玻片明場觀察等用途；影像擷取配置請依個案確認。",
-        "en": "The instrument page lists inverted and upright microscopes for applications including cells, chips and bright-field slides. Imaging configurations should be confirmed for each project."
+        "zh": "倒立式顯微鏡可觀察細胞與晶片，正立複式顯微鏡可用於玻片明場觀察。數位桌上型顯微鏡透過 USB 連接電腦，可檢查晶片切割邊緣及接頭對位。影像擷取配置依個案確認。",
+        "en": "Inverted microscopes support cell and chip observation, and upright microscopes support bright-field slide inspection. A benchtop USB digital microscope lets us check cut edges and connector alignment on a computer. Imaging configurations depend on the project."
       },
       "keywords": [
         "顯微鏡",
@@ -729,9 +745,21 @@
         "microscope",
         "microscopy",
         "imaging",
-        "image acquisition"
+        "image acquisition",
+        "USB顯微鏡",
+        "USB 顯微鏡",
+        "數位顯微鏡",
+        "數位桌上型顯微鏡",
+        "桌上型顯微鏡",
+        "USB microscope",
+        "digital microscope"
       ],
       "links": [
+        {
+          "zh": "數位桌上型顯微鏡",
+          "en": "USB digital microscope",
+          "href": "/instruments.html#usb-digital-microscope"
+        },
         {
           "zh": "實驗儀器",
           "en": "Instruments",
@@ -756,8 +784,8 @@
         "en": "Does the lab conduct microbial culture and biological experiments?"
       },
       "answer": {
-        "zh": "技術頁介紹微生物培養與檢測，以及生物實驗操作空間。菌種、樣本風險、設備與執行範圍須依實驗室規範及個案確認。",
-        "en": "The techniques page describes microbial culture, testing and biological laboratory work. Organisms, sample risks, facilities and scope must be confirmed under laboratory procedures."
+        "zh": "實驗室有微型微生物培養箱，可在控溫環境中觀察微生物培養結果。技術頁另有培養、檢測及生物實驗空間介紹。菌種、樣本風險與執行範圍須依實驗室規範逐案確認。",
+        "en": "The lab has a compact microbiological incubator for temperature-controlled culture. The techniques page covers microbial culture, testing and the laboratory workspace. Organisms, sample risks and project scope require individual review under lab procedures."
       },
       "keywords": [
         "菌種",
@@ -770,7 +798,14 @@
         "microbial culture",
         "bacterial culture",
         "microbiology",
-        "biological laboratory"
+        "biological laboratory",
+        "培養箱",
+        "微生物培養箱",
+        "恆溫培養箱",
+        "微型培養箱",
+        "incubator",
+        "microbiological incubator",
+        "microbial incubator"
       ],
       "links": [
         {
@@ -779,9 +814,9 @@
           "href": "/techniques.html"
         },
         {
-          "zh": "實驗儀器",
-          "en": "Instruments",
-          "href": "/instruments.html"
+          "zh": "微型微生物培養箱",
+          "en": "Compact incubator",
+          "href": "/instruments.html#compact-incubator"
         },
         {
           "zh": "洽談合作",
@@ -846,8 +881,8 @@
         "en": "What instruments are available?"
       },
       "answer": {
-        "zh": "實驗室有微型光譜儀（含光纖導光機構）、顯微鏡及針筒泵浦。製程設備包括 CNC 加工機、FDM 與光固化 3D 列印機、CO₂ 雷射切割機、紫外雷射打標系統、氧電漿處理系統及生物列印機，另有生物實驗設備。實際配置與使用時程請洽實驗室。",
-        "en": "The lab has a miniature spectrometer with a fiber-optic light guide, microscopes and syringe pumps. Fabrication equipment includes a CNC mill, FDM and resin 3D printers, a CO₂ laser cutter, a UV laser marker, an oxygen plasma system and a bioprinter. The lab also has general biological equipment. Please contact us about configurations and availability."
+        "zh": "實驗室有微型光譜儀（含光纖導光機構）、顯微鏡及針筒泵浦。製程設備包括 CNC 加工機、FDM 與光固化 3D 列印機、CO₂ 雷射切割機、紫外雷射打標系統、氧電漿處理系統及生物列印機，另有自組幫浦與切換閥、透明控溫板、烘箱、凍乾機、微生物培養箱、震盪機和離心機。實際配置與使用時程請洽實驗室。",
+        "en": "The lab has a miniature spectrometer with a fiber-optic light guide, microscopes and syringe pumps. Fabrication equipment includes a CNC mill, FDM and resin 3D printers, a CO₂ laser cutter, a UV laser marker, an oxygen plasma system and a bioprinter. Other equipment includes a lab-built pump and valve system, a transparent heating plate, an oven, a freeze dryer, an incubator, an ultrasonic bath, an orbital shaker and a centrifuge. Please contact us about configurations and availability."
       },
       "keywords": [
         "設備",
@@ -882,6 +917,174 @@
         "cnc",
         "pumps",
         "microscope"
+      ]
+    },
+    {
+      "id": "chip-heating",
+      "group": "tech",
+      "title": {
+        "zh": "加熱晶片時，還能透過顯微鏡觀察嗎？",
+        "en": "Can I observe a chip under a microscope while heating it?"
+      },
+      "answer": {
+        "zh": "透明控溫板的中央可透光，兩側電極留出觀察區。搭配 STC-1000 溫控器及探頭，可在加熱時觀察流道。實際能看到的範圍取決於晶片與顯微鏡的配置。",
+        "en": "The transparent heating plate leaves the central viewing area clear. A probe and STC-1000 controller regulate heating during observation. The field of view depends on the chip and microscope setup."
+      },
+      "keywords": [
+        "透明控溫板",
+        "透明加熱板",
+        "控溫板",
+        "溫控板",
+        "溫控器",
+        "控溫系統",
+        "加熱晶片",
+        "stc-1000",
+        "stc1000",
+        "heating plate",
+        "heated stage",
+        "temperature controller"
+      ],
+      "links": [
+        {
+          "zh": "透明控溫板與控溫系統",
+          "en": "Heating plate and controller",
+          "href": "/instruments.html#transparent-heating-plate"
+        }
+      ],
+      "related": [
+        "microscope",
+        "pumps"
+      ]
+    },
+    {
+      "id": "drying-equipment",
+      "group": "tech",
+      "title": {
+        "zh": "材料烘箱和冷凍乾燥機各有什麼用途？",
+        "en": "How do the oven and freeze dryer differ?"
+      },
+      "answer": {
+        "zh": "DENG YNG DO45 熱風循環烘箱可乾燥材料或加熱固化 PDMS。FIRSTEK 冷凍乾燥機則在低壓下使冰直接昇華，可用於製備乾燥試劑。",
+        "en": "The DENG YNG DO45 oven circulates heated air to dry materials or cure PDMS. The FIRSTEK freeze dryer removes ice by sublimation under reduced pressure and can be used to prepare dry reagents."
+      },
+      "keywords": [
+        "烘箱",
+        "烘烤箱",
+        "材料用烘烤箱",
+        "材料烘箱",
+        "材料烘烤箱",
+        "烤箱",
+        "熱風循環",
+        "DO45",
+        "DENG YNG",
+        "冷凍乾燥",
+        "凍乾",
+        "乾燥機",
+        "FIRSTEK",
+        "BFD4.5",
+        "oven",
+        "freeze dryer",
+        "freeze-dryer",
+        "freeze drying",
+        "lyophilizer",
+        "lyophilization",
+        "lyophiliser"
+      ],
+      "links": [
+        {
+          "zh": "材料用烘烤箱",
+          "en": "Materials oven",
+          "href": "/instruments.html#materials-oven"
+        },
+        {
+          "zh": "冷凍乾燥機",
+          "en": "Freeze dryer",
+          "href": "/instruments.html#freeze-dryer"
+        }
+      ],
+      "related": [
+        "pdms",
+        "materials"
+      ]
+    },
+    {
+      "id": "bath-and-shaker",
+      "group": "tech",
+      "title": {
+        "zh": "超音波震盪機與旋轉震盪機有什麼差別？",
+        "en": "How do the ultrasonic bath and orbital shaker differ?"
+      },
+      "answer": {
+        "zh": "槽式超音波震盪機可清除適用零件表面及凹槽內的殘屑。OS701 旋轉震盪機利用平台的圓周運動混合容器中的液體，適合持續混合或浸洗試片。",
+        "en": "The ultrasonic bath helps remove debris from compatible parts and recesses. The OS701 orbital shaker moves containers in a horizontal circle to mix liquids or rinse material samples."
+      },
+      "keywords": [
+        "震盪機",
+        "振盪機",
+        "超音波",
+        "超音波清洗機",
+        "超音波震盪機",
+        "超音波振盪機",
+        "旋轉震盪機",
+        "旋轉振盪機",
+        "搖床",
+        "迴旋式",
+        "OS701",
+        "ultrasonic",
+        "ultrasonic cleaner",
+        "ultrasonic bath",
+        "shaker",
+        "orbital shaker"
+      ],
+      "links": [
+        {
+          "zh": "超音波震盪機",
+          "en": "Ultrasonic bath",
+          "href": "/instruments.html#ultrasonic-bath"
+        },
+        {
+          "zh": "旋轉震盪機",
+          "en": "Orbital shaker",
+          "href": "/instruments.html#orbital-shaker"
+        }
+      ],
+      "related": [
+        "drying-equipment",
+        "tube-separation"
+      ]
+    },
+    {
+      "id": "tube-separation",
+      "group": "tech",
+      "title": {
+        "zh": "有哪些試管離心設備？",
+        "en": "Which centrifuge is available for sample tubes?"
+      },
+      "answer": {
+        "zh": "實驗室有 Heraeus Labofuge 400 試管離心機，可分離懸浮顆粒與液體，供後續分析沉澱物或上清液。適用試管須依實際轉子與轉接座確認。",
+        "en": "The Heraeus Labofuge 400 benchtop centrifuge separates particles from liquid for analysis of the pellet or supernatant. Tube compatibility depends on the installed rotor and adapters."
+      },
+      "keywords": [
+        "離心機",
+        "試管離心",
+        "離心",
+        "上清液",
+        "Labofuge",
+        "Heraeus",
+        "Labofuge 400",
+        "centrifuge",
+        "centrifugation"
+      ],
+      "links": [
+        {
+          "zh": "試管離心機",
+          "en": "Tube centrifuge",
+          "href": "/instruments.html#tube-centrifuge"
+        }
+      ],
+      "related": [
+        "bath-and-shaker",
+        "instruments-overview"
       ]
     },
     {
