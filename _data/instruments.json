@@ -239,5 +239,71 @@
     "image_alt": "Heraeus Labofuge 400 桌上型試管離心機示意圖，閉合上蓋前方有米色把手與控制面板",
     "published": true,
     "icon": "flask"
+  },
+  {
+    "title": "四通道數位儲存示波器",
+    "title_en": "Four-Channel Digital Storage Oscilloscope",
+    "model": "Tektronix TDS 2014C",
+    "body": "<p>示波器可同步顯示並記錄四個通道的電壓波形。測試感測電路時，可比較輸入與輸出訊號的振幅、波形和時間差。</p>",
+    "body_en": "<p>The oscilloscope displays and records voltage waveforms on four channels simultaneously. When testing sensor circuits, we can compare the amplitude, shape and timing of the input and output signals.</p>",
+    "image": "assets/instruments/digital-oscilloscope.webp",
+    "image_alt": "四通道數位儲存示波器示意圖，左側為螢幕，右側有各通道的彩色按鍵、旋鈕與訊號接頭",
+    "published": true,
+    "icon": "biosensor"
+  },
+  {
+    "title": "多通道訊號產生器",
+    "title_en": "Multichannel Function Generator",
+    "model": "GW Instek MFG-2260MFA",
+    "body": "<p>可產生正弦波、方波等測試訊號。搭配示波器，可觀察輸入頻率改變時，感測電路的輸出波形如何變化。</p>",
+    "body_en": "<p>The generator produces test signals such as sine and square waves. An oscilloscope can then show how the output of a sensor circuit changes with the input frequency.</p>",
+    "image": "assets/instruments/function-generator.webp",
+    "image_alt": "多通道訊號產生器示意圖，左側為螢幕，右側有數字鍵盤、旋鈕與不同色標的輸出接頭",
+    "published": true,
+    "icon": "biosensor"
+  },
+  {
+    "title": "桌上型微量離心機",
+    "title_en": "Benchtop Microcentrifuge",
+    "model": "Hettich MIKRO 20",
+    "body": "<p>適用於微量離心管中的小體積樣品。除了分離懸浮顆粒與液體，也可將附著在管壁或管蓋上的液滴集中到管底。</p>",
+    "body_en": "<p>This compact centrifuge handles small samples in microcentrifuge tubes. It can separate suspended particles from liquid or collect droplets from the tube walls and cap at the bottom of the tube.</p>",
+    "image": "assets/instruments/microcentrifuge.webp",
+    "image_alt": "桌上型微量離心機示意圖，白色圓弧上蓋中央有觀察窗，前方為藍色操作面板",
+    "published": true,
+    "icon": "flask"
+  },
+  {
+    "title": "核酸電泳槽",
+    "title_en": "Nucleic Acid Gel Electrophoresis System",
+    "model": "ADVANCE Mupid-2plus",
+    "body": "<p>水平式凝膠電泳槽可在電場中分離不同長度的核酸片段。搭配凝膠影像，可比較樣品條帶與分子量標記的位置，估計片段長度。</p>",
+    "body_en": "<p>This horizontal gel electrophoresis system separates nucleic acid fragments in an electric field. On a gel image, the positions of sample bands relative to a size ladder indicate approximate fragment lengths.</p>",
+    "image": "assets/instruments/gel-electrophoresis.webp",
+    "image_alt": "水平式核酸電泳槽示意圖，透明槽蓋有平行凸紋，右側為藍色控制面板",
+    "published": true,
+    "icon": "flask"
+  },
+  {
+    "title": "恆溫放大反應槽（迷你乾浴器）",
+    "title_en": "Mini Dry Bath for Isothermal Amplification",
+    "model": "JOANLAB MINI Dry Bath",
+    "body": "<p>乾浴器透過金屬加熱塊為反應管提供穩定的溫度，可用於恆溫核酸放大反應。上方的透明護蓋可讓使用者查看管孔配置。</p>",
+    "body_en": "<p>The metal block holds reaction tubes at a steady temperature for isothermal nucleic acid amplification. The transparent cover keeps the tube positions visible.</p>",
+    "image": "assets/instruments/mini-dry-bath.webp",
+    "image_alt": "迷你乾浴器示意圖，透明上蓋下方為多孔金屬加熱塊，機身前方有螢幕與圓形按鍵",
+    "published": true,
+    "icon": "flask"
+  },
+  {
+    "title": "滅菌接種爐",
+    "title_en": "Inoculating Loop Sterilizer",
+    "model": "Electric loop sterilizer",
+    "body": "<p>電熱式滅菌接種爐以熱能為金屬接種環及接種針滅菌，無需明火。圓筒形加熱腔外有打孔金屬護罩。</p>",
+    "body_en": "<p>This electric sterilizer uses heat to sterilize metal inoculating loops and needles without an open flame. A perforated metal guard surrounds the cylindrical heating chamber.</p>",
+    "image": "assets/instruments/loop-sterilizer.webp",
+    "image_alt": "滅菌接種爐示意圖，白色底座上有圓筒形金屬護罩，爐口前方設有金屬支架",
+    "published": true,
+    "icon": "gear"
   }
 ]

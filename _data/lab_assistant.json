@@ -881,8 +881,8 @@
         "en": "What instruments are available?"
       },
       "answer": {
-        "zh": "實驗室有微型光譜儀（含光纖導光機構）、顯微鏡及針筒泵浦。製程設備包括 CNC 加工機、FDM 與光固化 3D 列印機、CO₂ 雷射切割機、紫外雷射打標系統、氧電漿處理系統及生物列印機，另有自組幫浦與切換閥、透明控溫板、烘箱、凍乾機、微生物培養箱、震盪機和離心機。實際配置與使用時程請洽實驗室。",
-        "en": "The lab has a miniature spectrometer with a fiber-optic light guide, microscopes and syringe pumps. Fabrication equipment includes a CNC mill, FDM and resin 3D printers, a CO₂ laser cutter, a UV laser marker, an oxygen plasma system and a bioprinter. Other equipment includes a lab-built pump and valve system, a transparent heating plate, an oven, a freeze dryer, an incubator, an ultrasonic bath, an orbital shaker and a centrifuge. Please contact us about configurations and availability."
+        "zh": "實驗室有微型光譜儀（含光纖導光機構）、顯微鏡及針筒泵浦。製程設備包括 CNC 加工機、FDM 與光固化 3D 列印機、CO₂ 雷射切割機、紫外雷射打標系統、氧電漿處理系統及生物列印機，另有自組幫浦與切換閥、透明控溫板、烘箱、凍乾機、微生物培養箱、震盪機、試管離心機與微量離心機。另有示波器、訊號產生器、核酸電泳槽、恆溫放大反應槽及滅菌接種爐。實際配置與使用時程請洽實驗室。",
+        "en": "The lab has a miniature spectrometer with a fiber-optic light guide, microscopes and syringe pumps. Fabrication equipment includes a CNC mill, FDM and resin 3D printers, a CO₂ laser cutter, a UV laser marker, an oxygen plasma system and a bioprinter. Other equipment includes a lab-built pump and valve system, a transparent heating plate, an oven, a freeze dryer, an incubator, an ultrasonic bath, an orbital shaker, a tube centrifuge and a microcentrifuge. The lab also has an oscilloscope, a function generator, a gel electrophoresis system, a dry bath for isothermal amplification and a loop sterilizer. Please contact us about configurations and availability."
       },
       "keywords": [
         "設備",
@@ -1057,12 +1057,12 @@
       "id": "tube-separation",
       "group": "tech",
       "title": {
-        "zh": "有哪些試管離心設備？",
-        "en": "Which centrifuge is available for sample tubes?"
+        "zh": "實驗室有哪些離心機？",
+        "en": "Which centrifuges are available?"
       },
       "answer": {
-        "zh": "實驗室有 Heraeus Labofuge 400 試管離心機，可分離懸浮顆粒與液體，供後續分析沉澱物或上清液。適用試管須依實際轉子與轉接座確認。",
-        "en": "The Heraeus Labofuge 400 benchtop centrifuge separates particles from liquid for analysis of the pellet or supernatant. Tube compatibility depends on the installed rotor and adapters."
+        "zh": "實驗室有 Heraeus Labofuge 400 試管離心機，以及供小體積樣品使用的 Hettich MIKRO 20 桌上型微量離心機。兩者都可分離沉澱物與上清液，適用管型須依實際轉子與轉接座確認。",
+        "en": "The lab has a Heraeus Labofuge 400 tube centrifuge and a Hettich MIKRO 20 benchtop microcentrifuge for smaller samples. Both can separate a pellet from the supernatant. Tube compatibility depends on the installed rotor and adapters."
       },
       "keywords": [
         "離心機",
@@ -1073,17 +1073,187 @@
         "Heraeus",
         "Labofuge 400",
         "centrifuge",
-        "centrifugation"
+        "centrifugation",
+        "微量離心機",
+        "桌上型離心機",
+        "桌上型微量離心機",
+        "桌面型離心機",
+        "小型離心機",
+        "Hettich",
+        "MIKRO 20",
+        "MIKRO20",
+        "microcentrifuge"
       ],
       "links": [
         {
           "zh": "試管離心機",
           "en": "Tube centrifuge",
           "href": "/instruments.html#tube-centrifuge"
+        },
+        {
+          "zh": "桌上型微量離心機",
+          "en": "Microcentrifuge",
+          "href": "/instruments.html#microcentrifuge"
         }
       ],
       "related": [
         "bath-and-shaker",
+        "instruments-overview"
+      ]
+    },
+    {
+      "id": "signal-testing",
+      "group": "tech",
+      "title": {
+        "zh": "如何測試感測電路的訊號？",
+        "en": "What equipment can test sensor circuits?"
+      },
+      "answer": {
+        "zh": "GW Instek MFG-2260MFA 多通道訊號產生器可提供測試波形，Tektronix TDS 2014C 四通道數位儲存示波器可記錄電壓變化，方便比較電路輸入與輸出訊號的振幅及時間差。",
+        "en": "The GW Instek MFG-2260MFA function generator supplies test waveforms. The Tektronix TDS 2014C four-channel digital storage oscilloscope records voltage changes so we can compare the amplitude and timing of the input and output signals."
+      },
+      "keywords": [
+        "示波器",
+        "視波器",
+        "數位儲存示波器",
+        "訊號產生器",
+        "信號產生器",
+        "函數產生器",
+        "波形產生器",
+        "電子量測",
+        "電訊號量測",
+        "Tektronix",
+        "TDS 2014C",
+        "TDS2014C",
+        "GW Instek",
+        "MFG-2260MFA",
+        "MFG2260MFA",
+        "oscilloscope",
+        "function generator",
+        "signal generator",
+        "waveform generator"
+      ],
+      "links": [
+        {
+          "zh": "四通道數位儲存示波器",
+          "en": "Oscilloscope",
+          "href": "/instruments.html#digital-oscilloscope"
+        },
+        {
+          "zh": "多通道訊號產生器",
+          "en": "Function generator",
+          "href": "/instruments.html#function-generator"
+        }
+      ],
+      "related": [
+        "instruments-overview"
+      ]
+    },
+    {
+      "id": "gel-analysis",
+      "group": "tech",
+      "title": {
+        "zh": "實驗室有核酸電泳槽嗎？",
+        "en": "Does the lab have a gel electrophoresis system?"
+      },
+      "answer": {
+        "zh": "有，ADVANCE Mupid-2plus 水平式核酸電泳槽可分離不同長度的核酸片段。凝膠影像上的條帶位置可用來估計片段長度。",
+        "en": "Yes. The ADVANCE Mupid-2plus horizontal gel electrophoresis system separates nucleic acid fragments. Band positions in a gel image help estimate fragment lengths."
+      },
+      "keywords": [
+        "核酸電泳槽",
+        "電泳槽",
+        "電泳",
+        "凝膠電泳",
+        "Mupid",
+        "Mupid-2plus",
+        "electrophoresis",
+        "gel electrophoresis",
+        "nucleic acid gel electrophoresis",
+        "gel tank",
+        "gel box"
+      ],
+      "links": [
+        {
+          "zh": "核酸電泳槽",
+          "en": "Gel electrophoresis system",
+          "href": "/instruments.html#gel-electrophoresis"
+        }
+      ],
+      "related": [
+        "isothermal-dry-bath",
+        "instruments-overview"
+      ]
+    },
+    {
+      "id": "isothermal-dry-bath",
+      "group": "tech",
+      "title": {
+        "zh": "哪台設備可供恆溫核酸放大使用？",
+        "en": "What equipment is available for isothermal amplification?"
+      },
+      "answer": {
+        "zh": "實驗室的恆溫放大反應槽是 JOANLAB MINI Dry Bath 迷你乾浴器，透過金屬加熱塊維持反應管的溫度。",
+        "en": "The lab uses a JOANLAB MINI Dry Bath for isothermal amplification. A heated metal block keeps the reaction tubes at a steady temperature."
+      },
+      "keywords": [
+        "恆溫放大反應槽",
+        "恆溫放大",
+        "恆溫核酸放大",
+        "等溫擴增",
+        "恆溫擴增",
+        "乾浴器",
+        "金屬浴",
+        "JOANLAB",
+        "dry bath",
+        "dry block heater",
+        "isothermal amplification",
+        "isothermal nucleic acid amplification"
+      ],
+      "links": [
+        {
+          "zh": "恆溫放大反應槽（迷你乾浴器）",
+          "en": "Mini dry bath",
+          "href": "/instruments.html#mini-dry-bath"
+        }
+      ],
+      "related": [
+        "gel-analysis",
+        "instruments-overview"
+      ]
+    },
+    {
+      "id": "loop-sterilization",
+      "group": "tech",
+      "title": {
+        "zh": "實驗室有滅菌接種爐嗎？",
+        "en": "Does the lab have a loop sterilizer?"
+      },
+      "answer": {
+        "zh": "有，電熱式滅菌接種爐可為金屬接種環與接種針滅菌，不需使用明火。",
+        "en": "Yes. The electric loop sterilizer uses heat to sterilize metal inoculating loops and needles without an open flame."
+      },
+      "keywords": [
+        "滅菌接種爐",
+        "接種爐",
+        "接種環",
+        "接種針",
+        "滅菌爐",
+        "接種環滅菌器",
+        "loop sterilizer",
+        "loop steriliser",
+        "inoculating loop",
+        "inoculating needle"
+      ],
+      "links": [
+        {
+          "zh": "滅菌接種爐",
+          "en": "Loop sterilizer",
+          "href": "/instruments.html#loop-sterilizer"
+        }
+      ],
+      "related": [
+        "microbial",
         "instruments-overview"
       ]
     },

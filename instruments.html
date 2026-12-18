@@ -9,13 +9,13 @@ permalink: /instruments.html
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>實驗儀器｜張鈞豪博士｜Bioflumen &amp; Xensor Lab</title>
-  <meta name="description" content="張鈞豪博士百洑傳息實驗室的微流體製程與量測設備，包括微型光譜儀、FDM 與光固化 3D 列印機、CO₂ 雷射切割機、自組幫浦與切換閥、透明控溫板、顯微鏡及樣品前處理設備。">
+  <meta name="description" content="張鈞豪博士百洑傳息實驗室的微流體製程與量測設備，包括微型光譜儀、FDM 與光固化 3D 列印機、CO₂ 雷射切割機、自組幫浦與切換閥、透明控溫板、顯微鏡、示波器、訊號產生器及樣品前處理設備。">
   <meta name="robots" content="{% assign count = entries | size %}{% if count > 0 %}index,follow{% else %}noindex,follow{% endif %}">
   <meta name="theme-color" content="#2b61ab">
   <link rel="canonical" href="https://jimhaoch.github.io/instruments.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="實驗儀器｜張鈞豪博士｜Bioflumen &amp; Xensor Lab">
-  <meta property="og:description" content="依名稱或用途查找實驗設備，涵蓋晶片加工、自動化流體控制、控溫、光纖光譜量測、顯微觀察與樣品前處理。">
+  <meta property="og:description" content="依名稱或用途查找實驗設備，涵蓋晶片加工、自動化流體控制、控溫、光纖光譜量測、顯微觀察、電子量測與樣品前處理。">
   <meta property="og:url" content="https://jimhaoch.github.io/instruments.html">
   <meta property="og:image" content="https://jimhaoch.github.io/assets/instruments/makera-carvera-cnc.webp">
   <link rel="icon" href="assets/lab-logo.png">
@@ -23,30 +23,38 @@ permalink: /instruments.html
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@400;500;600;700&amp;family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261025-1"><link rel="stylesheet" href="enhancements.css?v=20261026-10">
-  <link rel="stylesheet" href="/equipment-tour.css?v=20261217-1">
+  <link rel="stylesheet" href="/equipment-tour.css?v=20261218-2">
   <script src="site.js?v=20261216-3" defer></script>
-  <script src="/equipment-tour.js?v=20261218-1" defer></script>
+  <script src="/equipment-tour.js?v=20261218-2" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"實驗儀器 / Instruments","url":"https://jimhaoch.github.io/instruments.html","inLanguage":["zh-Hant","en"],"isPartOf":{"@id":"https://jimhaoch.github.io/#website"},"about":{"@id":"https://jimhaoch.github.io/#lab"}}</script>
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容 / Skip to content</a>
   <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
   {% include header.html %}
-  <main id="main" class="subpage">
+  <main id="main" class="subpage eq-page">
     <div class="wrap">
       <a class="breadcrumb" href="./">首頁 / Home</a>
       <div class="section-title">
         <p class="eyebrow">BIOFLUMEN &amp; XENSOR LAB · DR. CHUN-HAO CHANG</p>
-        <h1>實驗儀器<span lang="en">Instruments</span></h1>
-      </div>
-      <div class="instrument-intro bilingual">
-        <p>實驗室以 CNC 加工、3D 列印與雷射切割製作微流體元件和治具。測試晶片時，可用自組幫浦與切換閥控制流路，搭配透明控溫板、顯微鏡或光纖光譜儀觀察與量測。下方清單也收錄生物列印、材料處理、樣品前處理及微生物培養設備。各設備依研究目的與操作規範安排使用。</p>
-        <p lang="en">We use CNC milling, 3D printing and laser cutting to make microfluidic components and fixtures. For chip testing, we can select flow paths with a lab-built pump and valve system, control temperature with a transparent heating plate and monitor signals by microscopy or fiber-optic spectroscopy. The directory also covers bioprinting, materials processing, sample preparation and microbial culture. Equipment use depends on the research purpose and laboratory procedures.</p>
+        <div class="eq-heading">
+          <h1>實驗儀器<span lang="en">Instruments</span></h1>
+          <div class="eq-links">
+            <a href="#equipment-cards">設備清單 <span lang="en">Directory</span> ↓</a>
+            <a href="#tour">四站導覽 <span lang="en">Lab tour</span> ↓</a>
+          </div>
+        </div>
       </div>
       {% assign entries = site.data.instruments | where_exp: "item", "item.published != false" %}
-      {% include equipment-tour.html %}
+      {% include equipment-gallery.html %}
       {% assign entry_kind = "instruments" %}
       {% include entries.html %}
+      {% include equipment-tour.html %}
+      <div class="instrument-intro bilingual">
+        <p>實驗室以 CNC 加工、3D 列印與雷射切割製作微流體元件和治具。測試晶片時，可用自組幫浦與切換閥控制流路，搭配透明控溫板、顯微鏡或光纖光譜儀觀察與量測。設備清單也收錄生物列印、材料處理、電子量測、樣品前處理及微生物培養設備。各設備依研究目的與操作規範安排使用。</p>
+        <p lang="en">We use CNC milling, 3D printing and laser cutting to make microfluidic components and fixtures. For chip testing, we can select flow paths with a lab-built pump and valve system, control temperature with a transparent heating plate and monitor signals by microscopy or fiber-optic spectroscopy. The directory also covers bioprinting, materials processing, electronic measurements, sample preparation and microbial culture. Equipment use depends on the research purpose and laboratory procedures.</p>
+      </div>
+      <a class="eq-return" href="#equipment-list">回到設備分類 / Back to instruments ↑</a>
     </div>
   </main>
   <a class="back-to-top" href="#main" aria-label="回到頁首 / Back to top" hidden>↑</a>

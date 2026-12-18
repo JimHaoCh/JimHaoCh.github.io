@@ -1,0 +1,31 @@
+<div class="eq-index" id="equipment-list">
+  <div id="eq-categories" role="group" aria-label="依用途篩選 / Filter by use" hidden></div>
+  <section id="eq-reel" aria-label="儀器輪播 / Instrument carousel" hidden>
+    <div class="eq-reel-head">
+      <div class="eq-position"><b id="eq-current"></b> / <span id="eq-total"></span></div>
+      <div class="eq-time" aria-hidden="true"><i></i></div>
+      <div class="eq-controls">
+        <button type="button" id="eq-prev" aria-label="上一台 / Previous" aria-controls="eq-reel-track">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg>
+        </button>
+        <button type="button" id="eq-play" aria-controls="eq-reel-track">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="eq-pause-icon" d="M8 5v14M16 5v14"/><path class="eq-play-icon" d="M6 4v16l13-8Z"/></svg>
+          <span></span>
+        </button>
+        <button type="button" id="eq-next" aria-label="下一台 / Next" aria-controls="eq-reel-track">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="eq-reel-track" aria-live="off"></div>
+  </section>
+  <div class="eq-directory" id="equipment-cards">
+    <h2>設備清單<span lang="en">Equipment directory</span></h2>
+    <div class="eq-search" role="search" hidden>
+      <label for="eq-search">依名稱或用途搜尋<span lang="en">Search by name or use</span></label>
+      <input type="search" id="eq-search" maxlength="80" placeholder="顯微鏡、CNC、MIKRO 20…" autocomplete="off">
+      <button type="button" id="eq-clear">清除 / Clear</button>
+      <p role="status" id="eq-count"></p>
+    </div>
+  </div>
+</div>
