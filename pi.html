@@ -2,7 +2,7 @@
 layout: null
 permalink: /pi.html
 title: 張鈞豪 Chun-Hao Chang, Ph.D.｜陽明交大醫技系・微流體與醫學檢驗
-description: 陽明交通大學醫技系張鈞豪助理教授的研究、著作、學經歷與授課。Chun-Hao Chang leads the Bioflumen & Xensor Lab at NYCU, studying microfluidics and diagnostic instrumentation for medical laboratories.
+description: 陽明交通大學醫技系張鈞豪助理教授，醫事檢驗師、百洑傳息實驗室主持人。研究檢體處理、微流體診斷與微生物抗藥性。Chun-Hao Chang, NYCU. Research in microfluidics, specimen preparation and clinical microbiology.
 schema_type: ProfilePage
 faculty: https://dmt.nycu.edu.tw/%E5%BC%B5%E9%88%9E%E8%B1%AA%E8%80%81%E5%B8%AB/
 hub: https://scholar.nycu.edu.tw/zh/persons/chun-hao-chang/
@@ -11,7 +11,7 @@ hub: https://scholar.nycu.edu.tw/zh/persons/chun-hao-chang/
 <html lang="zh-Hant">
 <head>
   {% include page-head.html %}
-  <link rel="stylesheet" href="/pi.css?v=20261224-1">
+  <link rel="stylesheet" href="/pi.css?v=20261224-2">
 </head>
 <body>
 <a class="skip" href="#main">跳至主要內容 / Skip to content</a>
@@ -37,8 +37,8 @@ hub: https://scholar.nycu.edu.tw/zh/persons/chun-hao-chang/
           <span lang="en">Department of Biotechnology and Laboratory Science in Medicine<br>National Yang Ming Chiao Tung University</span>
         </p>
         <p class="profile-motto">從醫學檢驗出發，以工程實現診斷。<span lang="en">Understanding Specimens. Engineering Diagnostics.</span></p>
-        <p class="profile-bio">我具備醫事檢驗師資格，曾任生物晶片研發工程師。現在我帶領百洑傳息實驗室，研究如何以微流體與生物感測技術改善檢體處理和結果判讀。</p>
-        <p lang="en">I am a licensed medical laboratory scientist and former biochip engineer. I lead the Bioflumen &amp; Xensor Lab at NYCU, where we study microfluidics and biosensing for laboratory diagnostics.</p>
+        <p class="profile-bio">我具備醫事檢驗師資格，曾任生物晶片研發工程師。現在我帶領百洑傳息實驗室，研究檢體處理與量測方式如何影響檢驗結果的判讀，聚焦於微流體診斷與臨床微生物。</p>
+        <p lang="en">I am a licensed medical laboratory scientist and former biochip engineer. I lead the Bioflumen &amp; Xensor Lab at NYCU, where we study how specimen handling and measurement affect results in microfluidic diagnostics and clinical microbiology.</p>
         <div class="profile-links">
           <a href="mailto:jimhao@nycu.edu.tw" lang="en">jimhao@nycu.edu.tw</a>
           <a href="{{ page.faculty }}" target="_blank" rel="noopener">系上簡介 <span lang="en">NYCU</span></a>
@@ -47,41 +47,57 @@ hub: https://scholar.nycu.edu.tw/zh/persons/chun-hao-chang/
       </div>
     </section>
     <nav class="bx-research-shortcuts profile-nav" aria-label="個人頁面導覽 / Profile sections">
-      <a href="#research">目前研究<span lang="en">Current research</span></a>
+      <a href="#research">研究問題<span lang="en">Research question</span></a>
+      <a href="#program">研究進展<span lang="en">Lab progress</span></a>
       <a href="#studies">代表著作與分工<span lang="en">Selected contributions</span></a>
+      <a href="#funding">計畫與榮譽<span lang="en">Funding &amp; honours</span></a>
       <a href="#background">學經歷<span lang="en">Background</span></a>
       <a href="#teaching">授課與指導<span lang="en">Teaching &amp; mentoring</span></a>
     </nav>
-    <section class="profile-section profile-lab" id="research" aria-labelledby="research-title">
+    <section class="profile-section profile-split" id="research" aria-labelledby="research-title">
       <div>
-        <p class="eyebrow">01　/　CURRENT RESEARCH</p>
-        <h2 id="research-title">從檢體到讀值，差異從哪裡來？<span lang="en">What accounts for a difference in readings?</span></h2>
-        <p>在林口長庚醫院實習時，我常留意檢體進出儀器的路徑。如今設計檢驗裝置時，我關心的是如何分辨檢體本身的差異與操作、量測造成的變異。</p>
-        <p lang="en">During my internship at Linkou Chang Gung Memorial Hospital, I followed the path specimens took through each instrument. That observation still shapes how I design devices. When two readings differ, how much comes from the specimen and how much from the way we handled or measured it?</p>
-        <h3>微流體與微生物抗藥性研究<span lang="en">Microfluidics and antimicrobial resistance</span></h3>
-        <p>實驗室目前研究微生物的抗生素感受性，關注晶片上的影像訊號如何反映微生物的反應。團隊已製作微井晶片原型，並自行開發多幫浦控制軟體。晶片的臨床檢驗效能仍待驗證。</p>
-        <p lang="en">We study how images recorded on a chip reflect microbial responses to antibiotics. Our team has built a microwell chip prototype and developed multi-pump control software. The chip’s clinical performance remains to be established.</p>
+        <p class="eyebrow">01　/　RESEARCH QUESTION</p>
+        <h2 id="research-title">同一份檢體，換了處理方式，還會得到相同的判讀嗎？<span lang="en">Would a change in specimen handling change the interpretation?</span></h2>
+      </div>
+      <div>
+        <p>在林口長庚醫院實習時，我常留意檢體進出儀器的路徑。後來研究呼氣採集與痰液前處理時，我也常想，兩次讀值的差異有多少來自檢體本身，又有多少來自採集、處理或量測的方式？</p>
+        <p lang="en">During my internship at Linkou Chang Gung Memorial Hospital, I followed the path specimens took through each instrument. My later work on breath collection and sputum preparation brought me back to the same question. When two readings differ, how much of that difference comes from the specimen and how much from collection, processing or measurement?</p>
+        <p>這也是我現在研究微生物抗藥性的出發點。我們運用微流體與生物感測技術，探討晶片上的影像訊號能在多大程度上反映微生物對抗生素的反應。</p>
+        <p lang="en">This question now guides my research on antimicrobial resistance. We use microfluidics and biosensing to study how closely images from a chip reflect microbial responses to antibiotics.</p>
+      </div>
+    </section>
+    <section class="profile-section profile-lab" id="program" aria-labelledby="program-title">
+      <div>
+        <p class="eyebrow">02　/　INDEPENDENT RESEARCH PROGRAM</p>
+        <h2 id="program-title">百洑傳息實驗室的研究進展<span lang="en">Research at the Bioflumen &amp; Xensor Lab</span></h2>
+        <h3>微井晶片原型<span lang="en">Microwell chip prototype</span></h3>
+        <p>團隊已製作微井晶片原型，並在顯微鏡下觀察微井。接下來要確認不同影像能否穩定對應到晶片上的同一位置。晶片的臨床檢驗效能仍待驗證。</p>
+        <p lang="en">We built a microwell chip prototype and examined its wells under a microscope. Our next question is whether we can reliably match images to the same location on the chip. Clinical performance remains to be established.</p>
         <div class="profile-links">
           <a href="/#current-amr">研究方向 <span lang="en">Research →</span></a>
-          <a href="/portfolio.html#chip">原型與草圖 <span lang="en">Prototypes →</span></a>
-          <a href="/resources/engineering.html#lab-software-heading">控制軟體 <span lang="en">Software →</span></a>
+          <a href="/portfolio.html#chip">晶片概念草圖 <span lang="en">Chip sketch →</span></a>
+        </div>
+        <h3>自主開發的控制軟體<span lang="en">Software developed in the lab</span></h3>
+        {% assign controller = site.data.lab_software | where: 'slug', 'ne501-multi-pump-controller' | first %}
+        <p>我們自行開發多幫浦控制軟體，讓研究人員安排操作順序並保留通訊紀錄。團隊已公開 {{ controller.name }} {{ controller.version }} 的原始碼與中英文說明。</p>
+        <p lang="en">Our software lets researchers schedule pump operations and keep a communication log. We have released the source code and bilingual documentation for {{ controller.name }} {{ controller.version }}.</p>
+        <div class="profile-links">
+          <a href="/resources/engineering.html#lab-software-heading">軟體與版本說明 <span lang="en">Software and release notes →</span></a>
         </div>
       </div>
       <div class="profile-aside">
         <figure>
           <img src="/assets/uploads/img2745.jpg" width="5712" height="4284" loading="lazy" decoding="async" alt="生醫工程館 223 室的百洑傳息實驗室入口 / Entrance to the Bioflumen &amp; Xensor Lab">
-          <figcaption><a href="/news.html#lab-opening">2026 年 8 月成立於陽明校區生醫工程館 223 室 <span lang="en">Lab opening · Room 223, Yang Ming campus · Aug 2026 →</span></a></figcaption>
+          <figcaption>2026 年 8 月成立於陽明校區生醫工程館 223 室<span lang="en">Established in August 2026 · Room 223, Biomedical Engineering Building, Yang Ming campus</span></figcaption>
         </figure>
-        <div class="profile-project">
-          <h3>國科會研究計畫 <span lang="en">NSTC research project</span></h3>
-          <a href="https://ir.lib.nycu.edu.tw/handle/11536/245608" target="_blank" rel="noopener">單層微流體平台與 MRSA 抗生素組合感受性研究<span lang="en">Single-layer microfluidics for studying MRSA responses to antibiotic combinations</span>
-            <small lang="en">NSTC115-2320-BA49-045</small>
-          </a>
+        <div class="profile-links">
+          <a href="/#people">認識研究團隊 <span lang="en">Meet the team →</span></a>
+          <a href="/instruments.html">實驗儀器 <span lang="en">Instruments →</span></a>
         </div>
       </div>
     </section>
     <section class="profile-section" id="studies" aria-labelledby="studies-title">
-      <p class="eyebrow">02　/　SELECTED CONTRIBUTIONS</p>
+      <p class="eyebrow">03　/　SELECTED CONTRIBUTIONS</p>
       <h2 id="studies-title">代表著作與研究分工<span lang="en">Selected publications and my role</span></h2>
       <p>以下三項研究均為我在百洑傳息實驗室成立前與合作者共同完成的工作。</p>
       <p lang="en">I worked with colleagues on these studies before establishing the Bioflumen &amp; Xensor Lab.</p>
@@ -100,7 +116,11 @@ hub: https://scholar.nycu.edu.tw/zh/persons/chun-hao-chang/
             <h3>{{ study.title }}<span lang="en">{{ study.title_en }}</span></h3>
             <p>{{ study.summary }}</p><p lang="en">{{ study.summary_en }}</p>
             <div class="profile-credit">
+              {% if study.key == 'bacteria' %}
+              <h4>作者身分 <span lang="en">Authorship</span></h4>
+              {% else %}
               <h4>本人貢獻 <span lang="en">My contribution</span></h4>
+              {% endif %}
               <p>{{ study.role }}</p><p lang="en">{{ study.role_en }}</p>
             </div>
             <div class="profile-source">
@@ -118,28 +138,65 @@ hub: https://scholar.nycu.edu.tw/zh/persons/chun-hao-chang/
         <a href="/#patents">微陣列專利 <span lang="en">Microarray patents →</span></a>
       </div>
     </section>
+    <section class="profile-section profile-split" id="funding" aria-labelledby="funding-title">
+      <div>
+        <p class="eyebrow">04　/　FUNDING &amp; HONOURS</p>
+        <h2 id="funding-title">研究計畫與學術榮譽<span lang="en">Funding and honours</span></h2>
+      </div>
+      <div>
+        <div class="profile-project">
+          <h3>國科會研究計畫 <span lang="en">NSTC research project</span></h3>
+          <p>計畫主持人　張鈞豪<span lang="en">Principal investigator · Chun-Hao Chang</span></p>
+          <p class="profile-term"><time datetime="2026-08">2026.08</time> – <time datetime="2027-07">2027.07</time><span lang="en">NSTC115-2320-BA49-045</span></p>
+          <a href="https://ir.lib.nycu.edu.tw/handle/11536/245608" target="_blank" rel="noopener">建立一次性單層微流體平台於檢測 MRSA 對不同抗生素組合之感受性與交互作用關係
+            <span lang="en">Development of a Disposable Single-Layer Microfluidic Platform for Assessing the Susceptibility and Interaction of MRSA to Different Antibiotic Combinations</span>
+            <small>陽明交大機構典藏 <span lang="en">NYCU Repository</span></small>
+          </a>
+        </div>
+        <h3>學術榮譽<span lang="en">Honours and awards</span></h3>
+        <ol class="profile-cv profile-honours">
+          {% assign honours = 'pi_10,pi_11,pi_12,pi_13,pi_14' | split: ',' %}
+          {% assign years = '2025.10,2025.03,2024.06,2023.12,2022–2024' | split: ',' %}
+          {% for key in honours %}
+          <li><span>{{ years[forloop.index0] }}</span><div>
+            {{ site.data.home.blocks[key].zh }}<span lang="en">{{ site.data.home.blocks[key].en }}</span>
+            {% case key %}
+            {% when 'pi_10' %}<a href="https://ord.nycu.edu.tw/ord/ch/app/news/view?id=1570&amp;module=headnews&amp;serno=0761e937-4a90-43e7-8205-922a915b6f86" target="_blank" rel="noopener">校方公告 <span lang="en">NYCU announcement ↗</span></a>
+            {% when 'pi_11' %}<a href="https://2025cnm.conf.tw/site/mypage.aspx?lang=en&amp;pid=34&amp;sid=1609" target="_blank" rel="noopener">年會得獎名單 <span lang="en">Award winners ↗</span></a>
+            {% endcase %}
+          </div></li>
+          {% endfor %}
+        </ol>
+      </div>
+    </section>
     <section class="profile-section profile-split" id="background" aria-labelledby="background-title">
       <div>
-        <p class="eyebrow">03　/　BACKGROUND</p>
-        <h2 id="background-title">學經歷<span lang="en">Education and experience</span></h2>
+        <p class="eyebrow">05　/　BACKGROUND</p>
+        <h2 id="background-title">學經歷與專業資格<span lang="en">Education and experience</span></h2>
         <div class="profile-links">
           <a href="{{ page.hub }}" target="_blank" rel="noopener">校級學術檔案 <span lang="en">NYCU Academic Hub</span></a>
-          <a href="/#pi">完整經歷與獎項 <span lang="en">CV &amp; honours →</span></a>
+          <a href="{{ page.faculty }}" target="_blank" rel="noopener">系上教師簡介 <span lang="en">Faculty profile</span></a>
           <a href="/story.html">從醫技到晶片 <span lang="en">My story →</span></a>
+          <a href="https://www.cgu.edu.tw/cguas/Subject/Detail/84844?nodeId=19991" target="_blank" rel="noopener noreferrer">長庚大學校友專文 <span lang="en">Alumni essay</span></a>
         </div>
       </div>
-      <ol class="profile-cv">
-        <li><time datetime="2026-02">2026.02–</time><div>陽明交通大學醫學生物技術暨檢驗學系 助理教授<span lang="en">Assistant Professor, Department of Biotechnology and Laboratory Science in Medicine, NYCU</span></div></li>
-        <li><span>2024.10–2026.01</span><div>陽明交通大學智慧醫電工程研究所 博士後研究員<span lang="en">Postdoctoral Researcher, Institute of Intelligent Biomedical Engineering, NYCU</span></div></li>
-        <li><time datetime="2024">2024</time><div>陽明交通大學電機工程學系（生醫組）博士<span lang="en">Ph.D. in Electrical Engineering, NYCU</span></div></li>
-        <li><span>2017.11–2021.02</span><div>生捷科技 生物晶片研發工程師<span lang="en">Biochip R&amp;D Engineer, Centrillion Technology</span></div></li>
-        <li><time datetime="2017">2017</time><div>交通大學生醫工程研究所 碩士<span lang="en">M.S. in Biomedical Engineering, National Chiao Tung University</span></div></li>
-        <li><time datetime="2015">2015</time><div>長庚大學醫學生物技術暨檢驗學系 學士，取得醫事檢驗師資格<span lang="en">B.S. in Medical Biotechnology and Laboratory Science, Chang Gung University. Licensed medical laboratory scientist in Taiwan.</span></div></li>
-      </ol>
+      <div>
+        <ol class="profile-cv">
+          {% assign positions = 'pi_6,pi_7,pi_3,pi_8,pi_4,pi_9,pi_5' | split: ',' %}
+          {% assign dates = '2026.02–,2024.10–2026.01,2021.02–2024.09,2017.11–2021.02,2015.08–2017.08,2015.10,2011.09–2015.07' | split: ',' %}
+          {% for key in positions %}
+          <li><span>{{ dates[forloop.index0] }}</span><div>{{ site.data.home.blocks[key].zh }}<span lang="en">{{ site.data.home.blocks[key].en }}</span></div></li>
+          {% endfor %}
+        </ol>
+        <details class="cv-details">
+          <summary>學術師承 <span lang="en">Academic lineage</span></summary>
+          <p>{{ site.data.home.blocks.pi_16.zh }}</p><p lang="en">{{ site.data.home.blocks.pi_16.en }}</p>
+        </details>
+      </div>
     </section>
     <section class="profile-section profile-split" id="teaching" aria-labelledby="teaching-title">
       <div>
-        <p class="eyebrow">04　/　TEACHING &amp; MENTORING</p>
+        <p class="eyebrow">06　/　TEACHING &amp; MENTORING</p>
         <h2 id="teaching-title">授課與指導<span lang="en">Teaching and mentoring</span></h2>
       </div>
       <div>

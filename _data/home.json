@@ -23,16 +23,16 @@
       "en": "We integrate biomedical microfluidics and semiconductor / micro–nano fabrication into medical laboratory workflows to develop in vitro diagnostic (IVD) and portable testing systems. Sampling, pretreatment, reactions, readout and quality control provide the starting point for system design."
     },
     "home_2": {
-      "zh": "從臨床需求與檢驗痛點出發，我們將檢體前處理、分離濃縮、反應與偵測等步驟以微流體重新設計，並結合微奈米製程。研究主題涵蓋核酸與免疫檢測整合、樣本處理模組化、生物感測與訊號讀取，以及兼顧臨床轉譯的系統驗證。",
-      "en": "Starting from clinical needs and laboratory bottlenecks, we redesign specimen pretreatment, separation and enrichment, reaction and detection using microfluidics and micro/nanofabrication. Topics include integrated nucleic-acid and immunoassay testing, modular sample handling, biosensing, signal readout and system-level validation with translational considerations."
+      "zh": "同一份檢體，換了處理方式，還會得到相同的判讀嗎？我們研究採檢、前處理與量測方式如何影響檢驗結果，並運用微流體與生物感測技術，探討臨床微生物檢驗中的判讀問題。",
+      "en": "Would a different way of handling the same specimen change the interpretation? We study how collection, processing and measurement affect results, with a focus on microfluidics and biosensing in clinical microbiology."
     },
     "home_3": {
-      "zh": "完整研發鏈涵蓋「檢驗需求 → 系統設計 → 製作與整合 → 效能驗證」，並把流程可行性、操作可靠度、干擾與可用性評估納入研究設計。",
-      "en": "Our development pipeline spans diagnostic needs, system design, fabrication and integration, and performance validation. Workflow feasibility, operational reliability, interference and usability are considered in the research design."
+      "zh": "設計檢驗系統時，我們會先釐清哪些操作可能改變讀值，再把流程可行性、操作可靠度、干擾與可用性納入效能評估。",
+      "en": "When designing a diagnostic system, we identify which steps might alter the reading. We consider workflow feasibility, operational reliability, interference and usability when evaluating performance."
     },
     "research_1": {
-      "zh": "以下四項研究由主持人於實驗室成立前參與完成。圖文呈現各研究的設計、流程與驗證方式，作為本實驗室研究方向與技術背景的介紹。",
-      "en": "The following four studies were completed with the PI’s participation before this lab was established. Their designs, workflows and validation methods introduce the technical background informing our research directions."
+      "zh": "這四項研究是張鈞豪與合作者在百洑傳息實驗室成立前完成的工作。展開各篇可查看研究圖表、驗證範圍與原始論文。",
+      "en": "Chun-Hao Chang and his collaborators completed these studies before the lab was established. Expand a study to see the figures, scope of validation and original paper."
     },
     "research_2": {
       "zh": "呼氣冷凝液（EBC）提供呼吸道檢體與代謝物分析的途徑。這項研究將吸熱反應微流體與分枝狀仿生親水薄膜整合於口罩中：微流體控制水與硝酸銨接觸，產生降溫；薄膜引導冷凝液流向採集區，再以液相層析質譜（LC–MS）分析咖啡因與尼古丁。",
@@ -67,12 +67,12 @@
       "en": "The work connects reuse of semiconductor byproducts, laser processing and microfluidic reactors. Material fabrication and model-pollutant experiments provide evidence for the photocatalytic system."
     },
     "pi_1": {
-      "zh": "我的研究主軸聚焦於將可落地的工程技術導入醫學檢驗與體外診斷（IVD）應用。我的專長涵蓋生醫微流體（microfluidics）、生物感測器（biosensors）與微陣列（microarray）等複合技術，並強調從「臨床需求／檢驗流程」出發，完成從元件設計、製程製作、系統整合到效能驗證的完整研發鏈。",
-      "en": "My research focuses on translating deployable engineering technologies into medical laboratory workflows and in vitro diagnostics (IVD). My expertise spans integrated platforms combining biomedical microfluidics, biosensors and microarrays, with an end-to-end development pipeline—from identifying clinical needs and redesigning assay workflows to device design, fabrication, system integration and performance validation."
+      "zh": "我具備醫事檢驗師資格，曾任生物晶片研發工程師。從痰液前處理到呼氣採集，我一直關注檢體在進入儀器之前，經歷了哪些可能影響判讀的變化。",
+      "en": "I am a licensed medical laboratory scientist and former biochip engineer. My work on sputum preparation and breath collection asks how a specimen changes before it reaches the instrument."
     },
     "pi_2": {
-      "zh": "我的訓練包含醫學檢驗、工程研究與生物晶片產業研發，具備醫事檢驗師資格。研究中重視檢體處理、流程設計、結果判讀與可用性評估，也將工程量產與醫材法規的核心概念納入系統規劃，目標是發展具有自動化、臨床轉譯與產品化潛力的診斷平台。",
-      "en": "My training combines medical laboratory science, engineering research and biochip R&amp;D in industry, supported by a Medical Laboratory Scientist license. I bring a laboratory integration perspective covering sample handling, workflow design, result interpretation and usability assessment. Engineering-scale production and medical-device regulatory fundamentals also inform the design of platforms intended for automation, clinical translation and product development."
+      "zh": "現在，我在陽明交大帶領百洑傳息實驗室，研究如何運用微流體與生物感測技術，判讀微生物對抗生素的反應。",
+      "en": "At NYCU, I lead the Bioflumen &amp; Xensor Lab. We use microfluidics and biosensing to study how microorganisms respond to antibiotics."
     },
     "pi_3": {
       "zh": "國立陽明交通大學 電機學院｜電機工程學系（生醫組）博士",
@@ -99,16 +99,16 @@
       "en": "Biochip R&amp;D Engineer, Centrillion Technology"
     },
     "pi_9": {
-      "zh": "林口長庚醫院實習；取得醫事檢驗師國考證照",
-      "en": "Clinical internship at Linkou Chang Gung Memorial Hospital; Medical Laboratory Scientist national licensure"
+      "zh": "林口長庚醫院實習，取得醫事檢驗師資格",
+      "en": "Clinical internship at Linkou Chang Gung Memorial Hospital and medical laboratory scientist licensure in Taiwan"
     },
     "pi_10": {
-      "zh": "方賢齊 BioICT 博士論文研究獎｜國立陽明交通大學",
-      "en": "Xian-Qi Fang BioICT Ph.D. Research Thesis Award, National Yang Ming Chiao Tung University"
+      "zh": "第 6 屆方賢齊先生 BioICT 論文獎・博士論文頭等獎",
+      "en": "6th Xian-Qi Fang BioICT Research Thesis Award · PhD Dissertation Award, NYCU"
     },
     "pi_11": {
-      "zh": "台灣化學會年會｜台灣神隆分析化學論文獎首獎",
-      "en": "ScinoPharm Analytical Chemistry Thesis Award — Outstanding, Chemistry National Meeting, Taiwan Chemical Society"
+      "zh": "2025 化學年會｜台灣神隆分析化學研究論文獎・傑出獎",
+      "en": "ScinoPharm Analytical Chemistry Thesis Award · Outstanding Award, 2025 Chemistry National Meeting"
     },
     "pi_12": {
       "zh": "國立陽明交通大學 電機學院優秀畢業生獎；研究表現前 10%",

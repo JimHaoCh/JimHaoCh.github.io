@@ -37,11 +37,11 @@
 }
 .profile-links a:hover { border-color:var(--blue); color:#112f51 }
 .profile-source a:hover,.profile-aside a:hover { text-decoration:underline; text-decoration-color:#c67b28; text-underline-offset:4px }
-.profile .profile-nav { margin:clamp(32px,3vw,46px) 0 0 }
+.profile .profile-nav { grid-template-columns:repeat(3,minmax(0,1fr)); margin:clamp(32px,3vw,46px) 0 0 }
 .profile .profile-nav a { padding-right:32px }
 .profile .profile-nav a:focus-visible { outline-offset:0 }
 .profile-section { border-top:1px solid #bccedf; padding-block:clamp(42px,4.5vw,70px) }
-.profile .profile-lab { border:0 }
+#research.profile-section { border:0 }
 .profile-section h2 { font:650 clamp(26px,2.35vw,34px)/1.44 var(--zh-display); margin-bottom:21px }
 .profile-section h2>span[lang=en] { font-size:clamp(20px,1.72vw,25px) }
 .profile-section h3 { font:650 21px/1.5 var(--zh-display); margin:24px 0 11px }
@@ -51,10 +51,26 @@
 .profile-aside figure figcaption span[lang=en],.profile-project a span { display:block; margin:4px 0 0; font-size:14px; font-weight:400; color:#4b617d }
 .profile-aside figcaption { margin-top:8px; line-height:1.45 }
 .profile-aside figcaption a { font-size:14px; font-weight:500 }
-.profile-project { margin-top:24px; padding-left:18px; border-left:3px solid #e59541 }
+.profile-project { margin-top:0; padding-left:18px; border-left:3px solid #e59541 }
 .profile-project h3,#teaching h3 { font-family:var(--sans); margin-top:0 }
 .profile-project h3 { font-size:16px; margin-bottom:3px }
-.profile-project a { display:block; font-size:16px }
+.profile-project a { display:block; font:550 16px/1.68 var(--sans); color:#1b4d85; text-decoration:none }
+.profile-project a:hover,.profile-honours a:hover { text-decoration:underline; text-underline-offset:4px }
+.profile-project small span[lang=en],.profile-honours a span[lang=en] { display:inline; font:inherit; color:inherit }
+.profile-project p { font-size:16px; margin-top:12px }
+.profile-project p[lang=en],.profile-project p span[lang=en],.profile-project p.profile-term { color:#4b617d; font-size:15px }
+.profile-project p.profile-term { margin:3px 0 14px; font-variant-numeric:tabular-nums }
+.profile-project .profile-term span[lang=en] { display:inline-block; margin-left:18px; white-space:nowrap }
+@media(max-width:620px){
+  .profile-project .profile-term span[lang=en] { display:block; margin-left:0 }
+}
+.profile-honours a { display:inline-block; padding:6px 0 2px; font-size:14px; text-decoration:none; color:#184f89 }
+#research p[lang=en]+p { margin-top:18px }
+#program .profile-links { margin-top:10px }
+#program .profile-aside { align-self:center }
+#program .profile-aside figcaption { color:#3d5979; font-size:15px }
+#program .profile-aside .profile-links { gap:12px 18px }
+#program .profile-aside .profile-links a { font-size:14px }
 .profile-project small { display:block; margin-top:6px; font-size:14px; font-weight:500 }
 .profile-studies { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(22px,2.55vw,40px); margin-top:31px }
 .profile-studies article { min-width:0; display:flex; flex-direction:column; font-size:16px; line-height:1.75 }
@@ -106,13 +122,14 @@
   .profile-courses li { grid-template-columns:1fr; gap:0 }
 }
 @media(max-width:860px){
+  .profile .profile-nav { grid-template-columns:repeat(2,minmax(0,1fr)) }
   .profile-photo { grid-row:1; max-width:220px }
   .profile-intro { grid-template-columns:1fr minmax(160px,28%); gap:26px; align-items:center }
   .profile-identity { align-self:center }
   .profile-summary { grid-column:1/-1 }
   .profile-lab,.profile-split { grid-template-columns:1fr; gap:20px }
-  .profile-aside { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:center }
-  .profile-project { margin-top:0 }
+  #program .profile-aside { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:center }
+  #program .profile-aside .profile-links { flex-direction:column }
   .profile-split>div:first-child .profile-links { flex-direction:row; margin-top:10px }
   .profile-split h2 { margin-bottom:0 }
   .profile-studies { grid-template-columns:1fr; gap:32px }
@@ -157,8 +174,8 @@
   .profile-section h2 { margin-bottom:14px; font-size:25px; text-wrap:pretty }
   .profile-section h2>span[lang=en] { font-size:19px }
   .profile-lab h3 { font-size:19px }
-  .profile-aside { grid-template-columns:1fr }
-  .profile-aside .profile-project h3 { font-size:16px }
+  #program .profile-aside { grid-template-columns:1fr; gap:4px }
+  #program .profile-aside .profile-links { flex-direction:row }
   .profile-studies { margin-top:20px; gap:26px }
   .profile-studies figure { float:none; width:100%; margin:0 0 16px }
   .profile-figure { height:clamp(225px,73vw,305px) }

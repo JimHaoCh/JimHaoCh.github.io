@@ -21,7 +21,8 @@
     "zh": "主持人",
     "en": "PI",
     "href": "/pi.html",
-    "icon": "microscope"
+    "icon": "microscope",
+    "home_section": "pi"
   },
   {
     "zh": "成員",
@@ -69,7 +70,8 @@
     "zh": "加入實驗室",
     "en": "Join",
     "href": "/join.html",
-    "icon": "target"
+    "icon": "target",
+    "home_section": "join"
   },
   {
     "zh": "線上資源",

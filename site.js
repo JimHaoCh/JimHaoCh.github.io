@@ -144,10 +144,15 @@ dialog.addEventListener('click', event => { if (event.target === dialog) { const
 dialog.addEventListener('close', () => { document.body.classList.remove('dialog-open'); largeImage.removeAttribute('src'); setZoom(false); imageTrigger?.focus({preventScroll:true}); });
 }
 const navLinks = [...(nav?.querySelectorAll('a') || [])];
+// On the home page, a section and its standalone page share the same menu item.
+const onHomePage = pagePath(location.pathname) === '/';
 const sectionLinks = navLinks.map(link => {
   const url = new URL(link.href, location.href);
-  return {link, section: pagePath(url.pathname) === pagePath(location.pathname) && url.hash ? document.getElementById(url.hash.slice(1)) : null};
+  const samePage = pagePath(url.pathname) === pagePath(location.pathname);
+  const id = onHomePage && link.dataset.homeSection ? link.dataset.homeSection : (samePage && url.hash.slice(1));
+  return {link, section: id && document.getElementById(id)};
 }).filter(item => item.section);
+const mobileLinks = onHomePage ? [...document.querySelectorAll('.mobile-nav-bar a')] : [];
 const progress = document.querySelector('#reading-progress');
 const backToTop = document.querySelector('.back-to-top');
 let scrollQueued = false;
@@ -164,12 +169,27 @@ function updateScrollUI() {
     if (top <= (pageHeader?.offsetHeight || 0) + 130 && top > closestTop) { closestTop = top; active = link; }
   });
   sectionLinks.forEach(({link}) => { if (link === active) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current'); });
+  mobileLinks.forEach(link => {
+    if (link.href === active?.href) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
   if (moreMenu) moreMenu.classList.toggle('has-active-page', !!moreMenu.querySelector('[aria-current]'));
 }
 function scheduleScrollUpdate() { if (!scrollQueued) { scrollQueued = true; requestAnimationFrame(updateScrollUI); } }
 window.addEventListener('scroll', scheduleScrollUpdate, {passive:true});
 window.addEventListener('resize', scheduleScrollUpdate);
 window.addEventListener('load', scheduleScrollUpdate);
+window.addEventListener('pageshow', scheduleScrollUpdate);
+document.querySelectorAll('.study-preview').forEach(study => {
+  study.addEventListener('toggle', scheduleScrollUpdate);
+  // A fresh load on Back must reopen the study even if it was expanded by hand.
+  study.querySelector('.study-role')?.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (study.open && location.hash !== '#' + study.id) {
+      history.replaceState(history.state, '', '#' + study.id);
+    }
+  });
+});
 updateScrollUI();
 
 const contactMessage = document.querySelector('#contact-message');
@@ -204,7 +224,7 @@ if ('IntersectionObserver' in window && !motionPreference.matches) {
     animateItems(visible.map(entry => entry.target));
     visible.forEach(entry => entranceObserver.unobserve(entry.target));
   }, {threshold: 0.12});
-  document.querySelectorAll('.section-title,.story-head,.research-index>a,.page-cards>a,.managed-card,.tech-card,.student').forEach(item => entranceObserver.observe(item));
+  document.querySelectorAll('.section-title,.story-head,.study-preview>summary,.page-cards>a,.managed-card,.tech-card,.student').forEach(item => entranceObserver.observe(item));
 }
 motionPreference.addEventListener('change', event => {
   setMotionPaused(event.matches);

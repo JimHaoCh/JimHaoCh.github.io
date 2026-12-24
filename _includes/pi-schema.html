@@ -21,7 +21,8 @@
     "worksFor": {"@type": "CollegeOrUniversity", "name": "National Yang Ming Chiao Tung University"},
     "affiliation": {"@type": "ResearchOrganization", "@id": "{{ site.url }}/#lab", "name": "Bioflumen & Xensor Lab"},
     "sameAs": [{{ page.faculty | jsonify }}, {{ page.hub | jsonify }}],
-    "knowsAbout": ["Medical laboratory science", "Microfluidics", "Diagnostic instrumentation", "Clinical microbiology", "Biosensing"]
+    "award": [{{ site.data.home.blocks.pi_10.zh | jsonify }}, {{ site.data.home.blocks.pi_11.zh | jsonify }}],
+    "knowsAbout": ["Medical laboratory science", "Microfluidic diagnostics", "Specimen preparation", "Clinical microbiology", "Biosensing", "Antimicrobial resistance"]
   }
 }
 </script>

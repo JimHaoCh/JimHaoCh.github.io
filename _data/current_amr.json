@@ -1,8 +1,8 @@
 {
   "title_zh": "微流體整合微生物抗藥性檢測",
   "title_en": "Microfluidic approaches to antimicrobial resistance detection",
-  "intro_zh": "我們正探索將微生物多重抗藥性檢測整合於微流體平台，從表現型與基因型兩個方向出發，結合訊號讀取及資料分析，建立可延伸的檢測研究架構。",
-  "intro_en": "We are exploring the integration of multidrug resistance detection into microfluidic platforms. Phenotypic and genotypic approaches are developed alongside signal readout and data analysis as complementary research directions.",
+  "intro_zh": "晶片上的影像訊號，能否反映微生物對抗生素的反應？我們從臨床微生物檢驗的判讀需求出發，研究微流體平台上的抗生素感受性，並探索抗藥性相關基因能提供哪些互補資訊。",
+  "intro_en": "How well do images from a chip reflect microbial responses to antibiotics? We study antimicrobial susceptibility on microfluidic platforms and explore what resistance genes can add to the interpretation of results in clinical microbiology.",
   "phenotype_zh": "在不同抗菌藥物條件下觀察微生物的生長或反應變化，探索以微流體分析微生物抗藥性表現及多種藥物的反應。",
   "phenotype_en": "Observe changes in microbial growth or response under different antimicrobial conditions, exploring microfluidic analysis of resistance phenotypes and responses to multiple agents.",
   "genotype_zh": "以抗藥性相關基因為研究標的，探索核酸檢測與微流體平台的整合，分析基因訊號，並評估定性或定量檢測的可能性。",

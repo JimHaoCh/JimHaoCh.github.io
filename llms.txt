@@ -26,8 +26,12 @@ This is a factual directory of public website content. Updated 2026-12-24. The w
 - [Lab philosophy](https://jimhaoch.github.io/#about): Fluid science, life science and signal technology.
 - [Research](https://jimhaoch.github.io/#research): Current microfluidic antimicrobial resistance research alongside previous studies in breath condensate collection, acoustic microfluidics, live-bacteria detection and Au/SiC photocatalysis.
 - [Current research: antimicrobial resistance](https://jimhaoch.github.io/#current-amr): Microfluidic phenotypic and genotypic approaches; spectral or computer-vision readout; planned automated two-dimensional imaging; AI model training and validation considered as student research and data progress.
-- [張鈞豪 Chun-Hao Chang, Ph.D. | Principal investigator](https://jimhaoch.github.io/pi.html): Medical laboratory science, microfluidics and diagnostic instrumentation. Current laboratory work, contributions to prior studies, career and mentoring.
-- [Education and honors](https://jimhaoch.github.io/#pi): Detailed CV and official faculty profile.
+- [張鈞豪 Chun-Hao Chang, Ph.D. | Principal investigator](https://jimhaoch.github.io/pi.html): Medical laboratory science, specimen preparation, microfluidic diagnostics and clinical microbiology.
+- [Lab research and progress](https://jimhaoch.github.io/pi.html#program): Microwell chip prototype and lab-developed control software. Clinical performance remains to be established.
+- [Selected contributions](https://jimhaoch.github.io/pi.html#studies): Author roles and DOIs for three studies completed before the laboratory opened.
+- [Research funding and honours](https://jimhaoch.github.io/pi.html#funding): NSTC project and academic award records.
+- [Education and experience](https://jimhaoch.github.io/pi.html#background): Detailed CV and university profile.
+- [Teaching](https://jimhaoch.github.io/pi.html#teaching): Clinical microbiology, laboratory teaching and biochip fabrication.
 - [Lab members](https://jimhaoch.github.io/#people): Current member names and roles are listed on the People page.
 - [Publications](https://jimhaoch.github.io/#publications): Selected publications with DOI links.
 - [Training and joining](https://jimhaoch.github.io/#join): Student training and inquiry information.

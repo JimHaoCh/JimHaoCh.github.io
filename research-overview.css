@@ -1,0 +1,88 @@
+/* The four studies stay in the reading order, with full figures available on demand. */
+.study-list { margin-top:30px; border-bottom:1px solid var(--line) }
+.study-preview { border-top:1px solid var(--line); color:#16385d }
+.study-preview summary {
+  display:grid; grid-template-columns:clamp(155px,17vw,238px) 1fr 40px;
+  grid-template-rows:auto auto; gap:9px clamp(20px,2.6vw,38px);
+  padding:25px 6px; cursor:pointer; list-style:none; align-items:center
+}
+.study-preview summary::-webkit-details-marker { display:none }
+.study-preview summary:hover,.study-preview[open] summary { background:#eff5fb }
+.study-preview summary img { grid-row:1/3; width:100%; height:auto; border-radius:9px; border:1px solid #d0ddeb }
+.study-heading { align-self:end; min-width:0 }
+.study-heading .eyebrow { display:block; font:600 12px/1.55 var(--sans); color:#305f94; letter-spacing:.085em; margin:0 0 5px }
+.study-heading strong { display:block; font:650 clamp(20px,1.7vw,25px)/1.48 var(--zh-display); text-wrap:pretty }
+.study-heading [lang=en] { display:block; margin-top:3px; font:500 18px/1.35 var(--serif); color:#25558d }
+.study-brief { grid-column:2; align-self:start; font:400 16px/1.7 var(--sans) }
+.study-brief [lang=en] { display:block; font-size:15px; line-height:1.55; color:#48617c; margin-top:3px }
+.study-toggle { grid-area:1 / 3 / span 2; place-self:center; width:34px; height:34px; border:1px solid #a3bbd2; border-radius:50%; text-align:center; color:#16487e; font:400 24px/32px var(--sans) }
+.study-toggle::before { content:"+" }
+.study-preview[open] .study-toggle::before { content:"−" }
+.study-preview .research-story { border:0; margin:0; padding:18px 0 38px }
+.study-preview .research-story>.journal { margin:0 0 16px; color:#25558d; font-size:16px; font-weight:550 }
+.study-preview .study-role { margin-left:18px }
+.study-next,.pi-routes { display:flex; flex-wrap:wrap; gap:12px 30px; align-items:center }
+.study-next { margin-top:20px; justify-content:space-between }
+.study-next a,.pi-routes a { text-decoration:none; color:#184f89; border-bottom:2px solid #dc9c52; padding:9px 0; font:600 16px/1.5 var(--sans) }
+.study-next a:hover,.pi-routes a:hover { color:#112f51; border-color:var(--blue) }
+.study-next [lang=en],.pi-routes [lang=en] { display:inline; margin-left:.35em; font-size:.91em; font-weight:450; color:inherit }
+#research { padding-bottom:clamp(32px,4vw,60px) }
+#pi { padding-block:clamp(38px,5vw,70px); border-block:1px solid #d2dfeb }
+#pi .pi-grid { grid-template-columns:minmax(212px,24%) minmax(0,1fr); gap:clamp(24px,5vw,68px); align-items:center }
+#pi .pi-photo>img { height:clamp(254px,22vw,310px); object-position:50% 22% }
+#pi .pi-photo>div { padding:20px }
+#pi .pi-photo a { margin-top:9px; font-size:14px }
+#pi .pi-intro h3 { font:650 clamp(23px,2vw,30px)/1.45 var(--zh-display); color:#143e6e; text-wrap:balance }
+#pi .pi-intro h3 span { display:block; font:450 21px/1.35 var(--serif); color:#285b96; margin-top:4px }
+.pi-paragraph { margin-top:18px; font:400 17px/1.8 var(--sans); color:#17385e }
+.pi-paragraph p[lang=en] { margin-top:5px; font:400 15.5px/1.65 var(--sans); color:#485f77 }
+.pi-routes { margin-top:20px }
+.pi-routes a:first-child { padding:12px 21px; background:#20558e; border-radius:8px; border:0; color:white }
+.pi-routes a:first-child:hover { background:#153e6a }
+#paper-roles.result-count { font-size:15px; line-height:1.6; color:#425d79; margin:14px 0 6px }
+#paper-roles span { display:block; font-size:14px; margin-top:3px }
+@media(max-width:860px){
+  .mobile-nav-bar a[aria-current=location] { box-shadow:inset 0 -3px #d9913c }
+  .site-header:has(#nav [data-home-section=pi][aria-current=location]) .menu { box-shadow:inset 0 -3px #d9913c }
+  .site-header:has(#nav [data-home-section=pi][aria-current=location]) .menu span[lang=en]::before { content:"PI · " }
+  .study-preview summary { gap:13px 16px; grid-template-columns:134px 1fr 32px; padding:21px 4px }
+  .study-preview summary img,.study-toggle { grid-row:1 }
+  .study-brief { grid-column:1/-1 }
+  .study-preview .study-role { display:block; margin:12px 0 0; width:fit-content }
+  #pi .pi-grid { grid-template-columns:1fr; gap:18px }
+  #pi .pi-intro { display:flex; flex-direction:column }
+  #pi .pi-routes { order:-1; margin:0 0 24px }
+  #pi .section-title { margin-bottom:22px }
+  #lab-helper[data-open="false"] { bottom:calc(10px + env(safe-area-inset-bottom)); right:max(10px,env(safe-area-inset-right)) }
+  #main~.back-to-top { width:44px; height:44px; right:calc(58px + max(10px,env(safe-area-inset-right))); bottom:calc(12px + env(safe-area-inset-bottom)) }
+  #main~.bx-colophon { padding-bottom:calc(46px + env(safe-area-inset-bottom)) }
+  #pi .pi-photo { display:grid; grid-template-columns:minmax(96px,29%) minmax(0,1fr); align-items:center }
+  #pi .pi-photo>img { width:100%; height:100%; min-height:156px; max-height:230px; object-position:50% 23% }
+  #pi .pi-photo>div { padding:15px clamp(12px,3.8vw,30px) }
+  #pi .pi-photo .eyebrow { font-size:11px; letter-spacing:.04em }
+  #pi .pi-photo h3 { font-size:26px }
+}
+@media(max-width:600px){
+  .study-preview summary { grid-template-columns:1fr 28px; gap:10px 12px }
+  .study-preview summary img { display:none }
+  .study-toggle { grid-column:2; width:28px; height:28px; font-size:21px; line-height:26px }
+  .study-heading .eyebrow { font-size:11px; letter-spacing:.045em }
+  .study-heading [lang=en] { font-size:17px }
+  .study-brief { font-size:15px }
+  .study-brief [lang=en] { font-size:14px }
+  .study-next,.pi-routes { gap:8px 16px }
+  .study-next a,.pi-routes a { font-size:15px }
+  #pi .pi-intro h3 span { font-size:19px }
+  #pi .pi-photo p:not(.eyebrow) { font-size:15px }
+  #pi .pi-photo p span { display:block; font-size:13px }
+  .pi-paragraph { font-size:16px }
+  .pi-paragraph p[lang=en] { font-size:15px }
+  .pi-routes { display:grid; grid-template-columns:1fr 1fr; text-align:center }
+  .pi-routes a:first-child { padding-inline:5px }
+  .pi-routes a span[lang=en] { display:block; margin:2px 0 0 }
+}
+@media(max-width:370px){
+  #pi .pi-photo .eyebrow { font-size:10px }
+  #pi .pi-photo a { font-size:12px }
+  .study-next a span[lang=en] { display:block; margin:2px 0 0 }
+}
