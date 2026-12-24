@@ -48,3 +48,27 @@
 .previous-research-heading h3{margin:0 0 18px;font-size:24px;line-height:1.5}
 .previous-research-heading h3 span[lang=en]{display:block;margin-top:4px;color:#4b6e97;font:400 20px/1.4 var(--serif,serif)}
 @media(max-width:700px){.current-amr{margin-top:24px;border-radius:13px}.current-amr__intro,.current-amr__body{padding:25px 20px}.current-amr__figure figcaption{padding:10px 20px}.current-amr__intro h3{font-size:24px}.current-amr__intro h3 span[lang=en]{font-size:19px}.current-amr__intro-copy,.current-amr__readout-copy,.current-amr__automation .bilingual{font-size:16px}.current-amr__section-heading h4,.current-amr__automation h4{font-size:21px}.current-amr__section-heading>span{display:none}.current-amr__tracks{grid-template-columns:1fr;gap:12px}.current-amr__track{padding:20px}.current-amr__steps{grid-template-columns:1fr;gap:8px}.current-amr__steps li{padding:11px 13px}.current-amr__steps strong{font-size:15px}.current-amr__automation{grid-template-columns:1fr;gap:12px;padding:20px}.current-amr__note{gap:12px}.previous-research-heading{margin-top:46px}}
+
+/* Current work and primary sources stay visible above the optional illustration. */
+.current-amr .current-amr__intro-copy.bilingual > p + p { margin-top:0 }
+.amr-records { display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:16px }
+.amr-records a { padding:7px 0; font:600 16px/1.5 var(--sans); color:#184f89; text-decoration:none; border-bottom:2px solid #db9950 }
+.amr-records a:hover { color:#112f51; border-color:var(--blue) }
+.amr-records a span[lang=en],.amr-more summary span[lang=en] { margin-left:.32em; display:inline; font-size:.915em; color:inherit; font-weight:400 }
+.amr-more { border-block:1px solid #d9e4ed }
+.amr-more summary { position:relative; cursor:pointer; padding:18px 90px 18px 38px; background:#f4f8fc; color:#1b4977; font:600 16px/1.55 var(--sans); list-style:none }
+.amr-more summary::-webkit-details-marker { display:none }
+.amr-more summary::after { content:"+"; color:#235789; position:absolute; top:50%; transform:translateY(-50%); right:38px; font:400 25px/1 var(--sans) }
+.amr-more[open] summary::after { content:"−" }
+.amr-more summary:hover { background:#eaf2fb }
+.amr-more summary:focus-visible { outline:2px solid #285b93; outline-offset:-3px }
+.current-amr>.current-amr__actions { margin:0; padding:20px 38px }
+@media(max-width:700px){
+  .current-amr>.current-amr__actions { padding:18px 20px; gap:12px 20px }
+  .amr-more summary { padding:15px 46px 15px 20px }
+  .amr-more summary::after { right:20px }
+  .amr-more summary span[lang=en] { display:block; margin:3px 0 0; font-size:14px }
+  .amr-records { display:grid; grid-template-columns:1fr 1fr; gap:18px }
+  .amr-records a { font-size:15px; width:fit-content }
+  .amr-records a span[lang=en] { display:block; margin:2px 0 0 }
+}

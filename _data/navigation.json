@@ -6,12 +6,6 @@
     "icon": "calendar"
   },
   {
-    "zh": "實驗室理念",
-    "en": "About",
-    "href": "/#about",
-    "icon": "idea"
-  },
-  {
     "zh": "研究成果",
     "en": "Research",
     "href": "/#research",
@@ -31,22 +25,35 @@
     "icon": "team"
   },
   {
+    "zh": "加入實驗室",
+    "en": "Join",
+    "href": "/join.html",
+    "icon": "target",
+    "home_section": "join"
+  },
+  {
     "zh": "著作論文",
     "en": "Publications",
     "href": "/#publications",
     "icon": "document"
   },
   {
-    "zh": "技術簡介",
-    "en": "Techniques",
-    "href": "/techniques.html",
-    "icon": "flask"
+    "zh": "實驗室簡介",
+    "en": "About",
+    "href": "/#about",
+    "icon": "idea"
   },
   {
     "zh": "產學合作",
     "en": "Industry collaboration",
     "href": "/collaboration.html",
     "icon": ""
+  },
+  {
+    "zh": "技術簡介",
+    "en": "Techniques",
+    "href": "/techniques.html",
+    "icon": "flask"
   },
   {
     "zh": "實驗儀器",
@@ -65,13 +72,6 @@
     "en": "Calendar",
     "href": "/calendar.html",
     "icon": "calendar"
-  },
-  {
-    "zh": "加入實驗室",
-    "en": "Join",
-    "href": "/join.html",
-    "icon": "target",
-    "home_section": "join"
   },
   {
     "zh": "線上資源",

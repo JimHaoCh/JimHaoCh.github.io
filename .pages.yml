@@ -457,6 +457,31 @@ content:
     required: true
   - *id008
   list: true
+- name: research_photos
+  label: PI 頁研究照片
+  type: file
+  path: _data/research_photos.json
+  format: json
+  list: true
+  fields:
+  - name: image
+    label: 晶片、顯微影像或控制介面
+    type: image
+    required: true
+    options:
+      media: images
+  - name: caption_zh
+    label: 圖說（中文）
+    type: text
+    required: true
+  - name: caption_en
+    label: 圖說（英文）
+    type: text
+    required: true
+  - name: published
+    label: 顯示於研究進展
+    type: boolean
+    default: false
 - name: current_amr
   label: 目前研究 · 抗藥性微流體
   type: file
@@ -576,7 +601,7 @@ content:
           switcher: false
           media: images
     - name: about_4
-      label: 實驗室理念 · 段落 4
+      label: 實驗室簡介 · 選填補充段落
       type: object
       fields:
       - name: zh
@@ -1062,7 +1087,7 @@ content:
           switcher: false
           media: images
     - name: pi_16
-      label: 主持人介紹 · 段落 16
+      label: 博士論文指導教授
       type: object
       fields:
       - name: zh

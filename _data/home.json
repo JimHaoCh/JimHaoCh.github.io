@@ -3,36 +3,36 @@
   "hero_en": "Decoding life’s messages through micro-scale flows.",
   "blocks": {
     "about_1": {
-      "zh": "「百洑傳息（Bioflumen &amp; Xensor）」是一個以微流體與生物感測為核心的跨領域研究團隊。我們的核心理念融合了流體科學、生命科學與訊號科技，致力於從微尺度的流動中解讀生命訊息。",
-      "en": "“Bioflumen &amp; Xensor” is an interdisciplinary research team centered on microfluidics and biosensing. Our core philosophy integrates fluid science, life science and signal technology, dedicating our efforts to decoding life’s messages from micro-scale flows."
+      "zh": "百洑傳息實驗室成立於 2026 年，隸屬國立陽明交通大學醫學生物技術暨檢驗學系。我們以微流體與生物感測為主要研究技術，研究臨床微生物檢驗、檢體前處理及診斷儀器。",
+      "en": "The Bioflumen &amp; Xensor Lab was established in 2026 in the Department of Biotechnology and Laboratory Science in Medicine at National Yang Ming Chiao Tung University. We study clinical microbiology, specimen preparation and diagnostic instruments using microfluidics and biosensing."
     },
     "about_2": {
-      "zh": "「百洑」源於流體中的多重洑流與渦流，代表我們在微晶片中創造並精準控制多樣化的流動結構，促進生化反應與分子交互作用。英文 Bioflumen 由 Bio（生命）與 Flumen（拉丁文的河川）組成，亦與百洑諧音，寓意微流體宛如生命之河，在晶片中承載並轉化細胞與分子的生化資訊。",
-      "en": "“百洑” (Bai-fu) originates from undercurrents and vortices: diverse flow structures controlled within microchips to facilitate biochemical reactions and molecular interactions. Bioflumen combines “Bio” (life) and “Flumen” (Latin for river), symbolizing microfluidics as a river of life that carries and transforms the biochemical information of cells and molecules."
+      "zh": "「百洑」取自水流中的洑流與渦流。英文名 Bioflumen 結合代表生命的 Bio 和拉丁文中意指河流的 flumen。",
+      "en": "The Chinese name evokes eddies and currents. Bioflumen combines bio, meaning life, with flumen, the Latin word for river."
     },
     "about_3": {
-      "zh": "「傳息」代表我們將微觀的生物反應，轉化為可解析的宏觀數據。透過微流體與感測技術的整合，偵測、放大並傳遞生化訊號。英文 Xensor 將 Sensor 的首字母替換為 X，象徵跨領域（Cross-disciplinary）的協作與對未知（X）的探索，捕捉多重可能的生物訊號。",
-      "en": "“傳息” (Chuan-xi) expresses our mission to translate microscopic biological reactions into interpretable data. Integrating microfluidics with sensing enables biochemical signals to be detected, amplified and transmitted. Xensor replaces the “S” in Sensor with an “X”, representing cross-disciplinary collaboration and exploration of the unknown."
+      "zh": "「傳息」指感測器把生物反應轉換為可量測的訊號。Xensor 取自 sensor，以 X 表達醫學檢驗與工程的交會。",
+      "en": "Xensor is a play on sensor. The X represents the intersection of laboratory medicine and engineering."
     },
     "about_4": {
-      "zh": "在微流體的「流」之中孕育反應，在感測技術的「傳」之中解析訊息，讓生命訊號得以被看見與理解，並轉化為實質的科學與應用價值。",
-      "en": "We nurture reactions within microfluidic flows and decode messages through sensing. Our aim is to make life signals visible and comprehensible, translating them into scientific and applied value."
+      "zh": "",
+      "en": ""
     },
     "home_1": {
-      "zh": "我們將生醫微流體與半導體／微奈米製程導入醫學檢驗流程，發展體外診斷（IVD）與可攜式檢測系統。採檢、前處理、加樣反應、讀值與品管等醫檢知識，構成設計檢驗系統的起點。",
-      "en": "We integrate biomedical microfluidics and semiconductor / micro–nano fabrication into medical laboratory workflows to develop in vitro diagnostic (IVD) and portable testing systems. Sampling, pretreatment, reactions, readout and quality control provide the starting point for system design."
+      "zh": "我們將醫學檢驗中的採檢、檢體處理與量測問題，帶入微流體晶片和檢驗儀器的設計。",
+      "en": "Our designs for microfluidic chips and instruments draw on questions about specimen collection, handling and measurement in the medical laboratory."
     },
     "home_2": {
-      "zh": "同一份檢體，換了處理方式，還會得到相同的判讀嗎？我們研究採檢、前處理與量測方式如何影響檢驗結果，並運用微流體與生物感測技術，探討臨床微生物檢驗中的判讀問題。",
-      "en": "Would a different way of handling the same specimen change the interpretation? We study how collection, processing and measurement affect results, with a focus on microfluidics and biosensing in clinical microbiology."
+      "zh": "以呼氣採集為例，採集裝置必須收集足夠的冷凝液，供後續分析使用。處理黏稠痰液時，我們關注的是處理後能否在抹片上觀察到細胞。",
+      "en": "A breath collector needs to yield enough condensate for analysis. In our work with viscous sputum, we looked at how well cells could be seen on a smear after processing."
     },
     "home_3": {
-      "zh": "設計檢驗系統時，我們會先釐清哪些操作可能改變讀值，再把流程可行性、操作可靠度、干擾與可用性納入效能評估。",
-      "en": "When designing a diagnostic system, we identify which steps might alter the reading. We consider workflow feasibility, operational reliability, interference and usability when evaluating performance."
+      "zh": "研究方法涵蓋微奈米製程、微流體元件設計、生物感測與儀器整合。",
+      "en": "Our methods include microfabrication, microfluidic device design, biosensing and instrument integration."
     },
     "research_1": {
-      "zh": "這四項研究是張鈞豪與合作者在百洑傳息實驗室成立前完成的工作。展開各篇可查看研究圖表、驗證範圍與原始論文。",
-      "en": "Chun-Hao Chang and his collaborators completed these studies before the lab was established. Expand a study to see the figures, scope of validation and original paper."
+      "zh": "以下四項研究由張鈞豪與合作者在實驗室成立前完成。展開可查看圖表及原始論文。",
+      "en": "Chun-Hao Chang and colleagues completed these studies before the lab opened. Expand each entry for figures and the original paper."
     },
     "research_2": {
       "zh": "呼氣冷凝液（EBC）提供呼吸道檢體與代謝物分析的途徑。這項研究將吸熱反應微流體與分枝狀仿生親水薄膜整合於口罩中：微流體控制水與硝酸銨接觸，產生降溫；薄膜引導冷凝液流向採集區，再以液相層析質譜（LC–MS）分析咖啡因與尼古丁。",
@@ -67,12 +67,12 @@
       "en": "The work connects reuse of semiconductor byproducts, laser processing and microfluidic reactors. Material fabrication and model-pollutant experiments provide evidence for the photocatalytic system."
     },
     "pi_1": {
-      "zh": "我具備醫事檢驗師資格，曾任生物晶片研發工程師。從痰液前處理到呼氣採集，我一直關注檢體在進入儀器之前，經歷了哪些可能影響判讀的變化。",
-      "en": "I am a licensed medical laboratory scientist and former biochip engineer. My work on sputum preparation and breath collection asks how a specimen changes before it reaches the instrument."
+      "zh": "張鈞豪具醫事檢驗師資格，曾任生物晶片研發工程師。取得陽明交大電機工程博士學位後，於 2026 年加入醫技系。",
+      "en": "Chun-Hao Chang is a licensed medical laboratory scientist and former biochip engineer. He earned his Ph.D. in electrical engineering at NYCU and joined the department in 2026."
     },
     "pi_2": {
-      "zh": "現在，我在陽明交大帶領百洑傳息實驗室，研究如何運用微流體與生物感測技術，判讀微生物對抗生素的反應。",
-      "en": "At NYCU, I lead the Bioflumen &amp; Xensor Lab. We use microfluidics and biosensing to study how microorganisms respond to antibiotics."
+      "zh": "他的研究涵蓋呼氣採集、痰液前處理與微流體細菌檢測。目前帶領團隊研究微生物對抗生素的反應。",
+      "en": "His work spans breath collection, sputum preparation and microfluidic detection of bacteria. His group now studies microbial responses to antibiotics."
     },
     "pi_3": {
       "zh": "國立陽明交通大學 電機學院｜電機工程學系（生醫組）博士",
@@ -111,20 +111,20 @@
       "en": "ScinoPharm Analytical Chemistry Thesis Award · Outstanding Award, 2025 Chemistry National Meeting"
     },
     "pi_12": {
-      "zh": "國立陽明交通大學 電機學院優秀畢業生獎；研究表現前 10%",
-      "en": "Outstanding Graduate Award, College of Electrical Engineering, NYCU; top 10% for research achievements"
+      "zh": "國立陽明交通大學 電機學院優秀畢業生獎",
+      "en": "Outstanding Graduate Award, College of Electrical and Computer Engineering, NYCU"
     },
     "pi_13": {
-      "zh": "鴻海科技獎｜數位健康組；聲學微流體痰液液化技術",
-      "en": "Hon-Hai Technology Award — Digital Healthcare Group, Foxconn Education Foundation; acoustic microfluidic sputum liquefier for cancer-cell detection"
+      "zh": "鴻海科技獎，數位健康組（聲學微流體痰液液化技術）",
+      "en": "Hon Hai Technology Award, Digital Healthcare, for an acoustic microfluidic sputum liquefier"
     },
     "pi_14": {
-      "zh": "鴻海–陽明交大聯合研究中心獎學金；連續獲獎",
-      "en": "Hon-Hai–NYCU Joint Research Center Scholarship; consecutive awards"
+      "zh": "鴻海–陽明交大聯合研究中心獎學金",
+      "en": "Hon Hai–NYCU Joint Research Center Scholarship"
     },
     "pi_16": {
-      "zh": "指導教授：國立陽明交通大學 智慧醫電工程研究所 李博仁教授。<br/>學術師公：國立陽明交通大學 應用化學系 李耀坤教授。",
-      "en": "Doctoral advisor: Prof. Bor-Ran Li, Institute of Intelligent Biomedical Engineering, NYCU.<br/>Academic grand-advisor: Prof. Yaw-Kuen Li, Department of Applied Chemistry, NYCU."
+      "zh": "博士論文指導教授為陽明交通大學智慧醫電工程研究所李博仁教授。",
+      "en": "My doctoral advisor was Prof. Bor-Ran Li of the Institute of Intelligent Biomedical Engineering at NYCU."
     },
     "people_1": {
       "zh": "從醫學檢驗出發，一起探索微流體、生物感測與診斷技術。",
@@ -155,8 +155,8 @@
       "en": "Biomedical Engineering students are welcome to collaborate. Projects can be planned with you and your primary supervisor through a co-advisor model, drawing on strengths in sensors, electronics and signal processing, mechanical design, materials and fabrication, or system integration."
     },
     "publications_1": {
-      "zh": "著作清單依系上教師介紹整理；期刊引用資訊以原論文為準。",
-      "en": "The publication list is compiled from the official faculty profile; bibliographic details follow the original papers."
+      "zh": "著作清單依系上教師介紹整理，完整書目請見各篇論文。",
+      "en": "This list draws on the faculty profile. Each DOI links to the original publication."
     },
     "questions_1": {
       "zh": "百洑傳息實驗室以微流體、生物感測與體外診斷為核心。目前研究包括整合微流體與表現型、基因型微生物抗藥性檢測，網站亦介紹主持人於實驗室成立前參與的呼氣採集、聲學微流體、活菌檢測及 Au/SiC 光催化研究。",

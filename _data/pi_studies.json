@@ -20,10 +20,10 @@
     "height": 932,
     "alt": "穿戴式呼氣冷凝液採集裝置、集液薄膜與分析示意",
     "alt_en": "Wearable breath collector, collection film and analysis",
-    "title": "從呼氣收集可分析的液滴",
+    "title": "呼氣冷凝液採集",
     "title_en": "Collecting exhaled breath condensate",
-    "summary": "如何把呼出的水氣收集到足以分析的量？團隊將微流體冷凝裝置與親水薄膜整合在口罩中，並以液相層析質譜分析採得的咖啡因與尼古丁。",
-    "summary_en": "Can a mask collect enough condensate for analysis? We combined microfluidic cooling with a hydrophilic film and used LC–MS to analyse caffeine and nicotine in the collected samples.",
+    "summary": "團隊將微流體冷凝裝置與親水薄膜整合在口罩中，並以液相層析質譜分析採得的咖啡因與尼古丁。",
+    "summary_en": "We combined microfluidic cooling with a hydrophilic film and used LC–MS to analyse caffeine and nicotine in the collected samples.",
     "role": "我與 Ying-Hsuan Yu、Hsiu-Pen Lin 為共同第一作者。我參與研究構想、初稿撰寫及修訂。",
     "role_en": "I shared first authorship with Ying-Hsuan Yu and Hsiu-Pen Lin. I contributed to conceptualisation, drafting and revision."
   },

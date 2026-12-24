@@ -1,0 +1,28 @@
+{% comment %}
+  Optional PI research photos are managed in Pages CMS. Do not output an empty
+  section, incomplete bilingual captions, or an image missing from this build.
+{% endcomment %}
+{% assign photo_count = 0 %}
+{% capture photos %}
+  {% for photo in site.data.research_photos %}
+    {% assign caption_zh = photo.caption_zh | strip %}
+    {% assign caption_en = photo.caption_en | strip %}
+    {% if photo.published == true and photo.image and caption_zh != '' and caption_en != '' %}
+      {% assign uploaded_photo = site.static_files | where: 'path', photo.image | first %}
+      {% if uploaded_photo %}
+        {% assign photo_count = photo_count | plus: 1 %}
+        <figure>
+          <button class="profile-figure" type="button" data-image="{{ photo.image | escape }}"
+            data-caption="{{ caption_zh | escape }} / {{ caption_en | escape }}"
+            aria-label="放大圖片 / Enlarge image · {{ caption_zh | escape }} · {{ caption_en | escape }}">
+            <img loading="lazy" decoding="async" src="{{ photo.image | escape }}" alt="{{ caption_zh | escape }} / {{ caption_en | escape }}">
+          </button>
+          <figcaption>{{ caption_zh | escape }}<span lang="en">{{ caption_en | escape }}</span></figcaption>
+        </figure>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+{% if photo_count > 0 %}
+<div class="program-photos">{{ photos }}</div>
+{% endif %}

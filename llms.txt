@@ -23,7 +23,7 @@ This is a factual directory of public website content. Updated 2026-12-24. The w
 - [News](https://jimhaoch.github.io/news.html): Teaching, workshops and engineering projects.
 
 ## Website sections
-- [Lab philosophy](https://jimhaoch.github.io/#about): Fluid science, life science and signal technology.
+- [About the lab](https://jimhaoch.github.io/#about): Background, research methods and interactive introductions to microfluidics and biosensing.
 - [Research](https://jimhaoch.github.io/#research): Current microfluidic antimicrobial resistance research alongside previous studies in breath condensate collection, acoustic microfluidics, live-bacteria detection and Au/SiC photocatalysis.
 - [Current research: antimicrobial resistance](https://jimhaoch.github.io/#current-amr): Microfluidic phenotypic and genotypic approaches; spectral or computer-vision readout; planned automated two-dimensional imaging; AI model training and validation considered as student research and data progress.
 - [張鈞豪 Chun-Hao Chang, Ph.D. | Principal investigator](https://jimhaoch.github.io/pi.html): Medical laboratory science, specimen preparation, microfluidic diagnostics and clinical microbiology.

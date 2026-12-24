@@ -180,8 +180,10 @@ window.addEventListener('scroll', scheduleScrollUpdate, {passive:true});
 window.addEventListener('resize', scheduleScrollUpdate);
 window.addEventListener('load', scheduleScrollUpdate);
 window.addEventListener('pageshow', scheduleScrollUpdate);
+document.querySelectorAll('.study-preview, .amr-more, .lab-names, .cv-details').forEach(panel => {
+  panel.addEventListener('toggle', scheduleScrollUpdate);
+});
 document.querySelectorAll('.study-preview').forEach(study => {
-  study.addEventListener('toggle', scheduleScrollUpdate);
   // A fresh load on Back must reopen the study even if it was expanded by hand.
   study.querySelector('.study-role')?.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;

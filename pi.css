@@ -21,22 +21,20 @@
 .profile-affiliation span:not([lang]) { display:inline-block }
 .profile-affiliation span+span:not([lang]) { margin-left:.55em }
 .profile-affiliation span[lang=en] { color:#486079; font-size:14px; font-weight:400; line-height:1.56; margin-top:4px }
-.profile-motto { border-top:1px solid #c9d6e2; padding:18px 0 0; margin:20px 0 13px; color:var(--deep); font:650 clamp(20px,1.72vw,25px)/1.5 var(--zh-display); letter-spacing:.015em; text-wrap:balance }
-.profile-motto span[lang=en] { font:italic 450 clamp(17px,1.46vw,21px)/1.4 var(--serif); letter-spacing:0; color:#285b96; margin-top:4px }
-.profile-bio { font-size:16.5px; line-height:1.75 }
+.profile-bio { padding-top:16px; border-top:1px solid #c9d6e2; margin-top:18px; font-size:16.5px; line-height:1.75 }
 .profile-photo { position:relative; isolation:isolate; grid-area:1 / 2 / span 2; width:100%; max-width:466px; align-self:center; justify-self:center }
 .profile-photo svg { position:absolute; width:100%; height:100%; inset:0; z-index:-2; overflow:visible }
 .profile-photo::before { content:""; position:absolute; inset:3% 11% -2.7% 18%; border-radius:15px; background:#dae8f5; z-index:-1 }
 .profile-photo img { width:71%; aspect-ratio:356/495; margin:auto; border-radius:14px; box-shadow:0 14px 25px -23px #14345775 }
 .profile-links { display:flex; gap:10px 22px; flex-wrap:wrap; align-items:baseline; margin-top:20px }
-.profile-links a,.profile-source a,.profile-aside a { text-decoration:none; color:#184f89; font:600 15px/1.55 var(--sans); padding:4px 0 }
+.profile-links a,.profile-source a { text-decoration:none; color:#184f89; font:600 15px/1.55 var(--sans); padding:4px 0 }
 .profile-links a { border-bottom:2px solid #dea05c }
 .profile :is(.profile-links a[target],.profile-source a[target] span,.profile-project small)::after {
   content:""; display:inline-block; vertical-align:baseline; width:.77em; height:.77em; margin-left:.4em;
   background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath stroke='%23184f89' stroke-width='1.6' fill='none' d='M1.5 12.5 12 2M2 2h10v10'/%3E%3C/svg%3E")
 }
 .profile-links a:hover { border-color:var(--blue); color:#112f51 }
-.profile-source a:hover,.profile-aside a:hover { text-decoration:underline; text-decoration-color:#c67b28; text-underline-offset:4px }
+.profile-source a:hover { text-decoration:underline; text-decoration-color:#c67b28; text-underline-offset:4px }
 .profile .profile-nav { grid-template-columns:repeat(3,minmax(0,1fr)); margin:clamp(32px,3vw,46px) 0 0 }
 .profile .profile-nav a { padding-right:32px }
 .profile .profile-nav a:focus-visible { outline-offset:0 }
@@ -46,11 +44,8 @@
 .profile-section h2>span[lang=en] { font-size:clamp(20px,1.72vw,25px) }
 .profile-section h3 { font:650 21px/1.5 var(--zh-display); margin:24px 0 11px }
 .profile-section h3>span[lang=en] { font-size:19px }
-.profile-lab,.profile-split { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); align-items:start; gap:clamp(32px,5vw,76px) }
-.profile-aside figure img { width:100%; border-radius:12px }
-.profile-aside figure figcaption span[lang=en],.profile-project a span { display:block; margin:4px 0 0; font-size:14px; font-weight:400; color:#4b617d }
-.profile-aside figcaption { margin-top:8px; line-height:1.45 }
-.profile-aside figcaption a { font-size:14px; font-weight:500 }
+.profile-split { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); align-items:start; gap:clamp(32px,5vw,76px) }
+.profile-project a span { display:block; margin:4px 0 0; font-size:14px; font-weight:400; color:#4b617d }
 .profile-project { margin-top:0; padding-left:18px; border-left:3px solid #e59541 }
 .profile-project h3,#teaching h3 { font-family:var(--sans); margin-top:0 }
 .profile-project h3 { font-size:16px; margin-bottom:3px }
@@ -67,11 +62,39 @@
 .profile-honours a { display:inline-block; padding:6px 0 2px; font-size:14px; text-decoration:none; color:#184f89 }
 #research p[lang=en]+p { margin-top:18px }
 #program .profile-links { margin-top:10px }
-#program .profile-aside { align-self:center }
-#program .profile-aside figcaption { color:#3d5979; font-size:15px }
-#program .profile-aside .profile-links { gap:12px 18px }
-#program .profile-aside .profile-links a { font-size:14px }
 .profile-project small { display:block; margin-top:6px; font-size:14px; font-weight:500 }
+.program-work { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(28px,4vw,62px); margin:26px 0 }
+.program-work>div { display:flex; flex-direction:column; border-top:2px solid #a3bbd3 }
+.program-work h3 { margin:19px 0 10px }
+#program .program-work .profile-links { margin-top:auto; padding-top:13px }
+#program .program-links { border-top:1px solid #d0dce8; padding-top:17px }
+.program-photos { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:24px; margin:24px 0 }
+.program-photos .profile-figure { height:clamp(240px,28vw,365px) }
+.program-photos figcaption { font-size:15px; line-height:1.55; margin-top:8px }
+.program-photos figcaption span[lang=en] { display:block; margin:4px 0 0; color:#485f77; font-size:14px }
+.profile-advisor { border-top:1px solid #d0dce8; margin-top:17px; padding-top:17px; font-size:16px }
+.profile .other-honours summary { font-size:16px }
+.profile .other-honours summary span[lang=en] { display:inline }
+.profile-contact .profile-location { max-width:21%; border-radius:9px; height:auto }
+.profile-contact p { font:400 15px/1.55 var(--sans); color:white }
+.profile-contact p span[lang=en] { display:block; font-size:14px; margin-top:3px; color:#dcebf9 }
+@media(max-width:900px){
+  .profile-contact .profile-location { max-width:170px }
+  .profile .profile-contact { gap:20px }
+}
+@media(max-width:780px){
+  .program-work { grid-template-columns:1fr; gap:22px }
+  .profile .profile-contact { display:grid; grid-template-columns:1fr 30%; gap:16px 12px }
+  .profile-contact .profile-location { grid-column:2; grid-row:1; width:100%; max-width:180px; justify-self:end }
+  .profile .profile-contact>div:last-child { grid-column:1/-1; margin:0; padding-top:9px }
+  .profile-contact h2 { font-size:22px }
+}
+@media(max-width:540px){
+  .profile .profile-contact { display:block }
+  .profile-contact .profile-location { float:right; width:27%; margin:0 0 8px 10px }
+  .profile .profile-contact>div:last-child { clear:both; margin-top:10px }
+  .profile .profile-contact p { clear:both; padding-top:7px }
+}
 .profile-studies { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(22px,2.55vw,40px); margin-top:31px }
 .profile-studies article { min-width:0; display:flex; flex-direction:column; font-size:16px; line-height:1.75 }
 .profile-figure { position:relative; display:block; width:100%; height:clamp(212px,18.7vw,268px); padding:10px; border:1px solid #c7d7e7; border-radius:10px; background:white; cursor:zoom-in }
@@ -109,7 +132,6 @@
   .profile-identity h1 { font-size:clamp(42px,4vw,56px) }
   .profile-identity h1>span[lang=en] { font-size:32px }
   .profile-position { margin-top:8px }
-  .profile-motto { margin:13px 0 7px; padding-top:12px }
   .profile-intro .profile-links { margin-top:13px }
   .profile .profile-nav { margin-top:23px }
 }
@@ -117,7 +139,6 @@
   .profile-intro { grid-template-columns:minmax(0,1.36fr) minmax(0,1fr) }
   .profile-photo img { width:82% }
   .profile-photo::before { inset:3% 6% -2% 12% }
-  .profile-lab { grid-template-columns:1.3fr 1fr; gap:32px }
   .profile-split { grid-template-columns:1fr 2.25fr; gap:28px }
   .profile-courses li { grid-template-columns:1fr; gap:0 }
 }
@@ -127,9 +148,7 @@
   .profile-intro { grid-template-columns:1fr minmax(160px,28%); gap:26px; align-items:center }
   .profile-identity { align-self:center }
   .profile-summary { grid-column:1/-1 }
-  .profile-lab,.profile-split { grid-template-columns:1fr; gap:20px }
-  #program .profile-aside { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:center }
-  #program .profile-aside .profile-links { flex-direction:column }
+  .profile-split { grid-template-columns:1fr; gap:20px }
   .profile-split>div:first-child .profile-links { flex-direction:row; margin-top:10px }
   .profile-split h2 { margin-bottom:0 }
   .profile-studies { grid-template-columns:1fr; gap:32px }
@@ -159,14 +178,11 @@
   .profile-photo svg { display:none }
   .profile-affiliation { font-size:15px; text-wrap:pretty }
   .profile-affiliation span[lang=en] { font-size:13px; text-wrap:pretty }
-  .profile-motto { margin-top:15px; padding-top:14px; font-size:clamp(17px,4.75vw,22px) }
-  .profile-motto span[lang=en] { font-size:16px }
   .profile-bio { font-size:16px }
   .profile p[lang=en] { font-size:15px }
   .profile-links { gap:10px 14px; margin-top:15px }
   .profile-links a { font-size:14px }
   .profile .profile-nav a { padding-right:10px }
-  .profile-motto,.profile-motto span[lang=en] { text-wrap:pretty }
   .profile-intro .profile-links { row-gap:5px }
   .profile-intro .profile-links a { font-size:13.5px }
   .profile .profile-nav { margin-top:25px }
@@ -174,8 +190,6 @@
   .profile-section h2 { margin-bottom:14px; font-size:25px; text-wrap:pretty }
   .profile-section h2>span[lang=en] { font-size:19px }
   .profile-lab h3 { font-size:19px }
-  #program .profile-aside { grid-template-columns:1fr; gap:4px }
-  #program .profile-aside .profile-links { flex-direction:row }
   .profile-studies { margin-top:20px; gap:26px }
   .profile-studies figure { float:none; width:100%; margin:0 0 16px }
   .profile-figure { height:clamp(225px,73vw,305px) }
@@ -189,7 +203,6 @@
   .profile-position span[lang=en] { display:block }
   .profile-identity h1>span[lang=en] { font-size:18px }
   .profile .profile-nav a { font-size:14px; padding:10px 7px }
-  .profile-motto,.profile-motto span[lang=en] { text-wrap:balance }
   .profile-affiliation span[lang=en] { font-size:13px }
 }
 /* On narrow screens keep both floating tools on the same baseline. */
@@ -204,7 +217,7 @@
   .profile-photo { grid-row:1/span 2 }
   .profile-summary { grid-column:1 }
   .profile-studies { display:block }
-  .profile-studies article,.profile-cv li,.profile-courses li,.profile-aside { break-inside:avoid }
+  .profile-studies article,.profile-cv li,.profile-courses li,.program-photos figure { break-inside:avoid }
   .profile-studies figure { float:left; width:28%; margin:0 18px 8px 0 }
   .profile-credit { clear:both }
   .profile-section { padding-block:20px }
