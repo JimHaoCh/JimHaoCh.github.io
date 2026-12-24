@@ -1,0 +1,27 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "{{ site.url }}{{ page.url }}#profile",
+  "url": "{{ site.url }}{{ page.url }}",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "inLanguage": ["zh-Hant", "en"],
+  "isPartOf": {"@id": "{{ site.url }}/#website"},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "{{ site.url }}/#researcher",
+    "url": "{{ site.url }}{{ page.url }}",
+    "name": "Chun-Hao Chang",
+    "alternateName": "張鈞豪",
+    "honorificSuffix": "Ph.D.",
+    "image": "{{ site.url }}/chun-hao-chang.jpg",
+    "jobTitle": "Assistant Professor",
+    "email": "jimhao@nycu.edu.tw",
+    "worksFor": {"@type": "CollegeOrUniversity", "name": "National Yang Ming Chiao Tung University"},
+    "affiliation": {"@type": "ResearchOrganization", "@id": "{{ site.url }}/#lab", "name": "Bioflumen & Xensor Lab"},
+    "sameAs": [{{ page.faculty | jsonify }}, {{ page.hub | jsonify }}],
+    "knowsAbout": ["Medical laboratory science", "Microfluidics", "Diagnostic instrumentation", "Clinical microbiology", "Biosensing"]
+  }
+}
+</script>

@@ -5,7 +5,7 @@ layout: null
 
 > An interdisciplinary research laboratory at National Yang Ming Chiao Tung University (NYCU), Taiwan, led by Dr. Chun-Hao Chang (張鈞豪博士), Assistant Professor. Research focuses on microfluidics, biosensing and in vitro diagnostics.
 
-This is a factual directory of public website content. Updated 2026-12-16. The website presents Traditional Chinese and English together.
+This is a factual directory of public website content. Updated 2026-12-24. The website presents Traditional Chinese and English together.
 
 ## Identity and contact
 - Laboratory: 百洑傳息實驗室 / Bioflumen & Xensor Lab
@@ -26,7 +26,8 @@ This is a factual directory of public website content. Updated 2026-12-16. The w
 - [Lab philosophy](https://jimhaoch.github.io/#about): Fluid science, life science and signal technology.
 - [Research](https://jimhaoch.github.io/#research): Current microfluidic antimicrobial resistance research alongside previous studies in breath condensate collection, acoustic microfluidics, live-bacteria detection and Au/SiC photocatalysis.
 - [Current research: antimicrobial resistance](https://jimhaoch.github.io/#current-amr): Microfluidic phenotypic and genotypic approaches; spectral or computer-vision readout; planned automated two-dimensional imaging; AI model training and validation considered as student research and data progress.
-- [Principal investigator](https://jimhaoch.github.io/#pi): Education, experience, expertise and official faculty profile.
+- [張鈞豪 Chun-Hao Chang, Ph.D. | Principal investigator](https://jimhaoch.github.io/pi.html): Medical laboratory science, microfluidics and diagnostic instrumentation. Current laboratory work, contributions to prior studies, career and mentoring.
+- [Education and honors](https://jimhaoch.github.io/#pi): Detailed CV and official faculty profile.
 - [Lab members](https://jimhaoch.github.io/#people): Current member names and roles are listed on the People page.
 - [Publications](https://jimhaoch.github.io/#publications): Selected publications with DOI links.
 - [Training and joining](https://jimhaoch.github.io/#join): Student training and inquiry information.

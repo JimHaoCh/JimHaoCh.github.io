@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ page.title | escape }}｜張鈞豪博士｜Bioflumen &amp; Xensor Lab</title>
+<title>{{ page.title | escape }}{% unless page.schema_type == "ProfilePage" %}｜張鈞豪博士{% endunless %}｜Bioflumen &amp; Xensor Lab</title>
 <meta name="description" content="{{ page.description | escape }}">
 <meta name="theme-color" content="#2b61ab">
 <meta name="robots" content="{{ page.robots | default: 'index,follow' }}">
@@ -18,4 +18,8 @@
 <link rel="stylesheet" href="/enhancements.css?v=20261026-10">
 <script src="/site.js?v=20261216-3" defer></script>
 {% include inquiry-assets.html %}
+{% if page.schema_type == "ProfilePage" %}
+  {% include pi-schema.html %}
+{% else %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":{{ page.schema_type | default: 'CollectionPage' | jsonify }},"name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":"https://jimhaoch.github.io{{ page.url }}","inLanguage":["zh-Hant","en"],"isPartOf":{"@id":"https://jimhaoch.github.io/#website"},"about":{"@id":"https://jimhaoch.github.io/#lab"}}</script>
+{% endif %}

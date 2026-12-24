@@ -1,0 +1,194 @@
+/* Bilingual profile. Reuse the site typography, colours, navigation and viewer. */
+.profile {
+  --zh-display:"Noto Serif TC","Noto Serif CJK TC",serif;
+  --sans:"Noto Sans TC","Noto Sans CJK TC",sans-serif;
+  color:#17385e; font:400 17px/1.82 var(--sans); overflow-wrap:anywhere }
+.profile .wrap { max-width:1220px }
+.profile .eyebrow { display:flex; align-items:center; gap:12px; margin:0 0 14px; font:650 13px/1.55 var(--sans); letter-spacing:.105em; text-transform:uppercase; color:#28598f }
+.profile .eyebrow::before { content:""; width:30px; border-top:2px solid #e19641 }
+.profile .eyebrow span:first-child { font-weight:400; color:#849ab4 }
+.profile p[lang=en],.profile-cv div span,.profile-courses span { margin-top:6px; font:400 15.5px/1.66 var(--sans); color:#485f77; letter-spacing:0 }
+.profile :is(h1,h2,h3,h4) { color:#123761; text-wrap:balance }
+.profile :is(h1,h2,h3)>span[lang=en] { color:#285b96; font-family:var(--serif); font-weight:450; line-height:1.28; margin-top:6px; letter-spacing:0 }
+.profile-intro { display:grid; grid-template-columns:minmax(0,1.48fr) minmax(0,1fr); align-items:center; gap:0 clamp(26px,4.2vw,70px); padding-top:clamp(32px,3.65vw,56px) }
+.profile-identity { align-self:end }
+.profile-identity h1 { font:700 clamp(44px,4.7vw,68px)/1.21 var(--zh-display); letter-spacing:.07em }
+.profile-identity h1>span[lang=en] { font-size:clamp(28px,2.85vw,41px); letter-spacing:-.02em; margin-top:4px }
+.profile-position { margin:15px 0 3px; color:var(--deep); font-weight:650; font-size:19px }
+.profile-position span[lang=en],.profile figcaption span[lang=en],.profile-links span[lang=en],.profile-source span[lang=en],.profile-credit h4 span,.profile-project h3 span,#teaching h3 span { display:inline; font:400 .9em/1.4 var(--sans); margin-left:.25em; color:inherit }
+.profile-summary { align-self:start }
+.profile-affiliation { line-height:1.65; font-size:17px; font-weight:500 }
+.profile-affiliation span:not([lang]) { display:inline-block }
+.profile-affiliation span+span:not([lang]) { margin-left:.55em }
+.profile-affiliation span[lang=en] { color:#486079; font-size:14px; font-weight:400; line-height:1.56; margin-top:4px }
+.profile-motto { border-top:1px solid #c9d6e2; padding:18px 0 0; margin:20px 0 13px; color:var(--deep); font:650 clamp(20px,1.72vw,25px)/1.5 var(--zh-display); letter-spacing:.015em; text-wrap:balance }
+.profile-motto span[lang=en] { font:italic 450 clamp(17px,1.46vw,21px)/1.4 var(--serif); letter-spacing:0; color:#285b96; margin-top:4px }
+.profile-bio { font-size:16.5px; line-height:1.75 }
+.profile-photo { position:relative; isolation:isolate; grid-area:1 / 2 / span 2; width:100%; max-width:466px; align-self:center; justify-self:center }
+.profile-photo svg { position:absolute; width:100%; height:100%; inset:0; z-index:-2; overflow:visible }
+.profile-photo::before { content:""; position:absolute; inset:3% 11% -2.7% 18%; border-radius:15px; background:#dae8f5; z-index:-1 }
+.profile-photo img { width:71%; aspect-ratio:356/495; margin:auto; border-radius:14px; box-shadow:0 14px 25px -23px #14345775 }
+.profile-links { display:flex; gap:10px 22px; flex-wrap:wrap; align-items:baseline; margin-top:20px }
+.profile-links a,.profile-source a,.profile-aside a { text-decoration:none; color:#184f89; font:600 15px/1.55 var(--sans); padding:4px 0 }
+.profile-links a { border-bottom:2px solid #dea05c }
+.profile :is(.profile-links a[target],.profile-source a[target] span,.profile-project small)::after {
+  content:""; display:inline-block; vertical-align:baseline; width:.77em; height:.77em; margin-left:.4em;
+  background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath stroke='%23184f89' stroke-width='1.6' fill='none' d='M1.5 12.5 12 2M2 2h10v10'/%3E%3C/svg%3E")
+}
+.profile-links a:hover { border-color:var(--blue); color:#112f51 }
+.profile-source a:hover,.profile-aside a:hover { text-decoration:underline; text-decoration-color:#c67b28; text-underline-offset:4px }
+.profile .profile-nav { margin:clamp(32px,3vw,46px) 0 0 }
+.profile .profile-nav a { padding-right:32px }
+.profile .profile-nav a:focus-visible { outline-offset:0 }
+.profile-section { border-top:1px solid #bccedf; padding-block:clamp(42px,4.5vw,70px) }
+.profile .profile-lab { border:0 }
+.profile-section h2 { font:650 clamp(26px,2.35vw,34px)/1.44 var(--zh-display); margin-bottom:21px }
+.profile-section h2>span[lang=en] { font-size:clamp(20px,1.72vw,25px) }
+.profile-section h3 { font:650 21px/1.5 var(--zh-display); margin:24px 0 11px }
+.profile-section h3>span[lang=en] { font-size:19px }
+.profile-lab,.profile-split { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); align-items:start; gap:clamp(32px,5vw,76px) }
+.profile-aside figure img { width:100%; border-radius:12px }
+.profile-aside figure figcaption span[lang=en],.profile-project a span { display:block; margin:4px 0 0; font-size:14px; font-weight:400; color:#4b617d }
+.profile-aside figcaption { margin-top:8px; line-height:1.45 }
+.profile-aside figcaption a { font-size:14px; font-weight:500 }
+.profile-project { margin-top:24px; padding-left:18px; border-left:3px solid #e59541 }
+.profile-project h3,#teaching h3 { font-family:var(--sans); margin-top:0 }
+.profile-project h3 { font-size:16px; margin-bottom:3px }
+.profile-project a { display:block; font-size:16px }
+.profile-project small { display:block; margin-top:6px; font-size:14px; font-weight:500 }
+.profile-studies { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(22px,2.55vw,40px); margin-top:31px }
+.profile-studies article { min-width:0; display:flex; flex-direction:column; font-size:16px; line-height:1.75 }
+.profile-figure { position:relative; display:block; width:100%; height:clamp(212px,18.7vw,268px); padding:10px; border:1px solid #c7d7e7; border-radius:10px; background:white; cursor:zoom-in }
+.profile-figure:hover { border-color:#457eb1 }
+.profile-figure img { width:100%; height:100%; object-fit:contain }
+.profile-figure svg { width:32px; height:32px; padding:5px; background:white; color:#154576; border:1px solid #c7d7e7; border-radius:50%; position:absolute; right:8px; bottom:8px }
+.profile-studies figcaption { color:#48627d; font-size:13px; margin-top:7px; line-height:1.55 }
+.profile-studies figcaption span[lang=en] { font-size:13px }
+.profile-studies h3 { margin-top:17px }
+.profile-studies h3 span[lang=en] { font-size:18px }
+.profile-credit { border-left:3px solid #e69a46; padding-left:14px; margin:18px 0 22px }
+.profile-credit h4 { font-size:15px; margin:0 0 5px }
+.profile-credit p,.profile-studies .profile-credit p[lang=en] { font-size:15px; line-height:1.68 }
+.profile-source { border-top:1px solid #c7d6e4; padding-top:11px; margin-top:auto }
+.profile-source a { display:block; font-size:14px; width:fit-content }
+.profile-source a:first-child { margin-bottom:5px; font-weight:550 }
+.profile-source a span:not([lang]) { display:block; font-size:14px; font-weight:400; color:#365e8b }
+.profile-split { grid-template-columns:minmax(0,1fr) minmax(0,2fr) }
+.profile-split>div:first-child .profile-links { align-items:flex-start; flex-direction:column; gap:12px }
+.profile-cv,.profile-courses { padding:0; list-style:none; margin:0 }
+.profile-cv li { display:grid; grid-template-columns:138px 1fr; gap:14px; padding-block:15px; border-bottom:1px solid #d0dce8; font-size:16.5px; font-weight:500 }
+.profile-cv li:first-child { padding-top:0 }
+.profile-cv li:last-child { padding-bottom:0; border:0 }
+.profile-cv li>span,.profile-cv time { color:#205588; font-size:15px; font-variant-numeric:tabular-nums; padding-top:2px }
+.profile-cv div span,.profile-courses span { margin-top:2px; line-height:1.55 }
+.profile-courses { margin-bottom:28px; border-top:2px solid #93b1cd }
+.profile-courses li { display:grid; grid-template-columns:minmax(190px,1fr) minmax(0,1.45fr); align-items:baseline; gap:18px; border-bottom:1px solid #cfddeb; padding:12px 0; font-weight:550 }
+.profile .profile-contact { margin:0 0 60px; padding:24px clamp(22px,3.2vw,46px) }
+.profile-contact h2 { margin:0 0 6px; font-size:25px; color:white }
+.profile-contact h2>span[lang=en] { color:#d4e8ff; font-size:19px }
+.profile-contact a span[lang=en] { display:inline; margin-left:.35em }
+@media(min-width:861px) and (max-height:830px){
+  .profile-intro { padding-top:26px }
+  .profile .eyebrow { margin-bottom:8px }
+  .profile-identity h1 { font-size:clamp(42px,4vw,56px) }
+  .profile-identity h1>span[lang=en] { font-size:32px }
+  .profile-position { margin-top:8px }
+  .profile-motto { margin:13px 0 7px; padding-top:12px }
+  .profile-intro .profile-links { margin-top:13px }
+  .profile .profile-nav { margin-top:23px }
+}
+@media(max-width:1050px){
+  .profile-intro { grid-template-columns:minmax(0,1.36fr) minmax(0,1fr) }
+  .profile-photo img { width:82% }
+  .profile-photo::before { inset:3% 6% -2% 12% }
+  .profile-lab { grid-template-columns:1.3fr 1fr; gap:32px }
+  .profile-split { grid-template-columns:1fr 2.25fr; gap:28px }
+  .profile-courses li { grid-template-columns:1fr; gap:0 }
+}
+@media(max-width:860px){
+  .profile-photo { grid-row:1; max-width:220px }
+  .profile-intro { grid-template-columns:1fr minmax(160px,28%); gap:26px; align-items:center }
+  .profile-identity { align-self:center }
+  .profile-summary { grid-column:1/-1 }
+  .profile-lab,.profile-split { grid-template-columns:1fr; gap:20px }
+  .profile-aside { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:center }
+  .profile-project { margin-top:0 }
+  .profile-split>div:first-child .profile-links { flex-direction:row; margin-top:10px }
+  .profile-split h2 { margin-bottom:0 }
+  .profile-studies { grid-template-columns:1fr; gap:32px }
+  .profile-studies article { display:block; border-top:1px solid #c9d8e6; padding-top:24px }
+  .profile-studies figure { float:left; width:40%; margin:0 22px 12px 0 }
+  .profile-studies h3 { margin-top:0 }
+  .profile-credit { clear:both }
+  .profile-source { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 18px }
+  .profile-source a:first-child { margin:0 }
+  .profile-courses li { grid-template-columns:minmax(185px,1fr) minmax(0,1.45fr); gap:15px }
+}
+@media(max-width:620px){
+  .profile { font-size:16px }
+  .profile-intro { grid-template-columns:minmax(0,1fr) 31%; gap:16px 8px; padding-top:25px }
+  .profile .eyebrow { font-size:11.5px; letter-spacing:.055em; gap:7px; margin-bottom:9px }
+  .profile .eyebrow::before { width:20px }
+  .profile-identity .eyebrow { display:block; font-size:12px }
+  .profile-identity .eyebrow::before { display:inline-block; margin:0 8px 3px 0 }
+  .profile-identity .eyebrow span:first-child { display:none }
+  .profile-identity .eyebrow span[lang=en] { font-size:10.5px; letter-spacing:.09em; margin-top:1px }
+  .profile-identity h1 { font-size:clamp(34px,8.5vw,46px) }
+  .profile-identity h1>span[lang=en] { font-size:clamp(19px,4.4vw,25px); text-wrap:pretty }
+  .profile-position { margin:8px 0 0; font-size:15.5px }
+  .profile-position span[lang=en] { font-size:13px; margin:0 }
+  .profile-photo img { width:91%; border-radius:9px }
+  .profile-photo::before { inset:5% 0 -3% 8%; border-radius:9px }
+  .profile-photo svg { display:none }
+  .profile-affiliation { font-size:15px; text-wrap:pretty }
+  .profile-affiliation span[lang=en] { font-size:13px; text-wrap:pretty }
+  .profile-motto { margin-top:15px; padding-top:14px; font-size:clamp(17px,4.75vw,22px) }
+  .profile-motto span[lang=en] { font-size:16px }
+  .profile-bio { font-size:16px }
+  .profile p[lang=en] { font-size:15px }
+  .profile-links { gap:10px 14px; margin-top:15px }
+  .profile-links a { font-size:14px }
+  .profile .profile-nav a { padding-right:10px }
+  .profile-motto,.profile-motto span[lang=en] { text-wrap:pretty }
+  .profile-intro .profile-links { row-gap:5px }
+  .profile-intro .profile-links a { font-size:13.5px }
+  .profile .profile-nav { margin-top:25px }
+  .profile-section { padding-block:34px }
+  .profile-section h2 { margin-bottom:14px; font-size:25px; text-wrap:pretty }
+  .profile-section h2>span[lang=en] { font-size:19px }
+  .profile-lab h3 { font-size:19px }
+  .profile-aside { grid-template-columns:1fr }
+  .profile-aside .profile-project h3 { font-size:16px }
+  .profile-studies { margin-top:20px; gap:26px }
+  .profile-studies figure { float:none; width:100%; margin:0 0 16px }
+  .profile-figure { height:clamp(225px,73vw,305px) }
+  .profile-credit { margin-block:14px }
+  .profile-split { gap:17px }
+  .profile-cv li,.profile-courses li { grid-template-columns:1fr; gap:2px; font-size:16px }
+  .profile-contact a span[lang=en] { display:block; margin-left:0 }
+}
+@media(max-width:380px){
+  .profile-affiliation span+span:not([lang]) { display:block; margin:0 }
+  .profile-position span[lang=en] { display:block }
+  .profile-identity h1>span[lang=en] { font-size:18px }
+  .profile .profile-nav a { font-size:14px; padding:10px 7px }
+  .profile-motto,.profile-motto span[lang=en] { text-wrap:balance }
+  .profile-affiliation span[lang=en] { font-size:13px }
+}
+/* On narrow screens keep both floating tools on the same baseline. */
+@media screen and (max-width:860px){
+  .profile~#lab-helper[data-open="false"] { bottom:calc(10px + env(safe-area-inset-bottom)); right:max(10px,env(safe-area-inset-right)) }
+  .profile~.back-to-top { width:44px; height:44px; right:calc(58px + max(10px,env(safe-area-inset-right))); bottom:calc(12px + env(safe-area-inset-bottom)) }
+  .profile~.bx-colophon { padding-bottom:calc(46px + env(safe-area-inset-bottom)) }
+}
+@media print{
+  .site-header,.reading-progress,.profile .profile-nav,.profile-figure svg,.profile-contact,.profile-photo svg { display:none!important }
+  .profile-intro { grid-template-columns:1.6fr 1fr; padding:0 }
+  .profile-photo { grid-row:1/span 2 }
+  .profile-summary { grid-column:1 }
+  .profile-studies { display:block }
+  .profile-studies article,.profile-cv li,.profile-courses li,.profile-aside { break-inside:avoid }
+  .profile-studies figure { float:left; width:28%; margin:0 18px 8px 0 }
+  .profile-credit { clear:both }
+  .profile-section { padding-block:20px }
+}

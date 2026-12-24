@@ -1,0 +1,44 @@
+[
+  {
+    "key": "acoustic",
+    "doi": "https://doi.org/10.1016/j.snb.2023.134356",
+    "width": 1134,
+    "height": 1137,
+    "alt": "痰液前處理與聲學微流體裝置的設計",
+    "alt_en": "Sputum preparation and the acoustic microfluidic device",
+    "title": "黏稠痰液的前處理",
+    "title_en": "Preparing sputum for cytology",
+    "summary": "痰液黏稠，細胞不易集中。團隊設計聲學微流體液化裝置，並以抹片觀察評估細胞濃縮效果。臨床診斷效益仍需另行驗證。",
+    "summary_en": "Viscous sputum makes it difficult to concentrate cells. We used an acoustic microfluidic device and examined the resulting smears. The clinical diagnostic benefit remains to be established.",
+    "role": "第一作者。我參與方法設計、資料分析、驗證及初稿撰寫。",
+    "role_en": "First author. I contributed to methodology, formal analysis, validation and the original draft."
+  },
+  {
+    "key": "ebc",
+    "doi": "https://doi.org/10.1016/j.cej.2024.155994",
+    "width": 1366,
+    "height": 932,
+    "alt": "穿戴式呼氣冷凝液採集裝置、集液薄膜與分析示意",
+    "alt_en": "Wearable breath collector, collection film and analysis",
+    "title": "從呼氣收集可分析的液滴",
+    "title_en": "Collecting exhaled breath condensate",
+    "summary": "如何把呼出的水氣收集到足以分析的量？團隊將微流體冷凝裝置與親水薄膜整合在口罩中，並以液相層析質譜分析採得的咖啡因與尼古丁。",
+    "summary_en": "Can a mask collect enough condensate for analysis? We combined microfluidic cooling with a hydrophilic film and used LC–MS to analyse caffeine and nicotine in the collected samples.",
+    "role": "我與 Ying-Hsuan Yu、Hsiu-Pen Lin 同等貢獻，參與研究構想、初稿撰寫及修訂。",
+    "role_en": "Equal contribution with Ying-Hsuan Yu and Hsiu-Pen Lin. I contributed to conceptualisation, drafting and revision."
+  },
+  {
+    "key": "bacteria",
+    "doi": "https://doi.org/10.1016/j.bios.2023.115403",
+    "width": 1360,
+    "height": 1644,
+    "alt": "離心微流體晶片、濾膜與水樣檢測裝置",
+    "alt_en": "Centrifugal chip, membrane and water testing device",
+    "title": "水樣中的活菌訊號",
+    "title_en": "Detecting live bacteria in water",
+    "summary": "團隊將濾膜整合到離心微流體晶片，讀取水樣中的活菌訊號，並與菌落計數結果比較。這項研究的驗證範圍限於水樣。",
+    "summary_en": "We integrated a membrane into a centrifugal chip and compared its readout with colony counts. The study evaluated water samples, leaving performance in clinical specimens untested.",
+    "role": "我與 Chih-Ling Wang 同等貢獻，兩人共同列名第一作者。",
+    "role_en": "Chih-Ling Wang and I shared first authorship and contributed equally."
+  }
+]
