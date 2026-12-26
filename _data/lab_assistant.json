@@ -46,8 +46,8 @@
         "en": "What does the lab study?"
       },
       "answer": {
-        "zh": "實驗室以微流體、生物感測與體外診斷為核心，研究檢體處理、反應、訊號讀取與系統驗證。目前的研究方向之一，是整合微生物抗藥性的表現型與基因型檢測。",
-        "en": "The lab focuses on microfluidics, biosensing and in vitro diagnostics, including sample handling, reactions, signal readout and system validation. One current direction integrates phenotypic and genotypic microbial resistance detection."
+        "zh": "目前以臨床微生物檢驗為主，研究微流體晶片的量測結果與抗生素感受性判讀之間的關係。團隊也開發生物感測與儀器控制工具。",
+        "en": "Our main focus is how microfluidic measurements relate to antimicrobial susceptibility testing in clinical microbiology. We also develop biosensing and instrument control tools."
       },
       "keywords": [
         "研究方向",
@@ -253,8 +253,8 @@
         "en": "Is there research on bacterial detection?"
       },
       "answer": {
-        "zh": "目前研究探索將微生物抗藥性的表現型與基因型檢測整合於微流體平台。網站也介紹主持人於實驗室成立前參與、以濾膜與離心微流體偵測水中活菌的研究。",
-        "en": "Current work explores microfluidic phenotypic and genotypic detection of microbial antimicrobial resistance. The website also describes the PI’s earlier study using membrane concentration and centrifugal microfluidics to detect viable bacteria in water before the lab was established."
+        "zh": "目前主要研究抗生素感受性的判讀。網站上介紹的水樣活菌檢測，是主持人在實驗室成立前與合作者完成的研究。",
+        "en": "Our current work focuses on interpreting antimicrobial susceptibility. The PI and collaborators completed the study of live bacteria in water before the lab opened."
       },
       "keywords": [
         "細菌檢測",
@@ -1819,8 +1819,8 @@
         "en": "Is AI required for every project?"
       },
       "answer": {
-        "zh": "網站說明是否使用 AI 或深度學習，取決於研究問題、資料量與驗證方式；學生的技術訓練依專題內容安排。",
-        "en": "The student FAQ states that AI or deep-learning use depends on the research question, available data and validation needs. Training is tailored to the project."
+        "zh": "是否使用 AI 取決於專題。需要 AI 輔助程式設計或影像判讀時，學生也要能說明如何檢查結果。",
+        "en": "AI use depends on the project. Students who use AI for programming or image analysis also need to explain how they check the results."
       },
       "keywords": [
         "學生ai",
@@ -3212,8 +3212,8 @@
         "en": "What stipend or scholarship support is available?"
       },
       "answer": {
-        "zh": "系上有依規定發放的普發獎學金；實驗室的獎助則依國科會計畫預算彈性調整，適用對象及實際金額請向老師或系上確認。我們也希望同學以積極爭取校外獎學金為主。主持人就讀博士班期間，曾累計獲得超過新臺幣 50 萬元的業界獎學金；各項獎學金仍須依資格與評選結果申請。",
-        "en": "The department offers generally available scholarships under its applicable rules. Additional lab support may vary with the National Science and Technology Council (NSTC) project budget; please confirm eligibility and the actual amount with the PI or department. Students are encouraged to prioritize applying for competitive external scholarships. During his doctoral studies, the PI received more than NT$500,000 in industry scholarships in total; each award depends on its own eligibility and selection process."
+        "zh": "系上研究生獎助學金由符合資格的碩、博士生依系上規定申請。實驗室另依計畫經費與工作內容安排研究補助。大學部專題生的補助方式請另洽實驗室。校內外及企業獎學金的申請經驗也歡迎與老師討論。",
+        "en": "Eligible master’s and doctoral students may apply for departmental funding. Lab support depends on project funds and the work involved. Undergraduates can ask the lab about support for their projects. Students are also welcome to discuss university, external and industry scholarship applications with the PI."
       },
       "keywords": [
         "薪水",
@@ -3239,7 +3239,6 @@
         "assistantship",
         "實驗室獎學金",
         "基本獎學金",
-        "普發獎學金",
         "國科會",
         "國科會獎學金",
         "系上獎學金",
@@ -3252,13 +3251,24 @@
         "薪资",
         "补助",
         "资助",
-        "scholarships"
+        "scholarships",
+        "專題生補助",
+        "大學部補助",
+        "研究生獎助學金",
+        "專題補助",
+        "undergraduate funding",
+        "graduate funding"
       ],
       "links": [
         {
           "zh": "查看完整問答",
           "en": "Read the full FAQ",
           "href": "/#faq-student-funding"
+        },
+        {
+          "zh": "系上獎助學金辦法",
+          "en": "Department funding rules",
+          "href": "https://dmt.nycu.edu.tw/%E7%8D%8E%E5%AD%B8%E9%87%91/"
         },
         {
           "zh": "聯絡實驗室",
@@ -3650,8 +3660,8 @@
         "en": "Can I apply for external or industry scholarships?"
       },
       "answer": {
-        "zh": "我們希望同學以積極爭取校外獎學金為主，並依各獎項的資格、時程與研究成果準備申請。主持人就讀博士班期間，曾累計獲得超過新臺幣 50 萬元的業界獎學金；此為個人經驗，各項獎學金是否獲得仍取決於申請資格與評選結果。",
-        "en": "Students are encouraged to prioritize competitive external scholarships and prepare applications according to each award’s eligibility, deadlines and research requirements. During his doctoral studies, the PI received more than NT$500,000 in industry scholarships in total. This is a personal example; awards depend on individual eligibility and selection."
+        "zh": "可以。各項校內外及企業獎學金的資格、申請時間和所需文件不同。同學可以帶著有興趣的獎學金公告，和老師討論如何準備申請資料。",
+        "en": "Yes. Eligibility, deadlines and required documents vary by award. Bring the announcement for a university, external or industry scholarship to the PI to discuss your application."
       },
       "keywords": [
         "校外獎學金",
@@ -3661,9 +3671,6 @@
         "外部補助",
         "申請獎學金",
         "獎學金怎麼申請",
-        "五十萬",
-        "50萬",
-        "50 萬",
         "external scholarship",
         "external scholarships",
         "industry scholarships",
@@ -3697,8 +3704,8 @@
         "en": "Is the lab studying antimicrobial resistance?"
       },
       "answer": {
-        "zh": "目前研究探索將微生物多重抗藥性檢測整合於微流體平台，分為表現型與基因型兩個方向；並規劃結合光譜或機器視覺進行定性與定量分析。",
-        "en": "Current research explores microfluidic detection of microbial multidrug resistance through phenotypic and genotypic approaches, with spectral readout or computer vision for qualitative and quantitative analysis."
+        "zh": "有。團隊目前關注晶片影像中的微生物反應與抗生素感受性判讀。抗藥性相關基因是延伸研究方向。",
+        "en": "Yes. We study how microbial responses in chip images relate to antimicrobial susceptibility. Resistance genes are a related research interest."
       },
       "keywords": [
         "微生物抗藥性",
@@ -3762,8 +3769,8 @@
         "en": "What is the phenotypic resistance research direction?"
       },
       "answer": {
-        "zh": "表現型方向著重微生物在不同抗菌藥物條件下的生長或反應變化，探索以微流體分析抗藥性表現與多種藥物的反應。實際方法與驗證依研究進度調整。",
-        "en": "The phenotypic direction examines microbial growth or response under different antimicrobial conditions and explores microfluidic analysis of resistance phenotypes and responses to multiple agents. Methods and validation evolve with the research."
+        "zh": "表現型研究關注微生物對抗生素的實際反應，以及這些反應在晶片影像中如何呈現。",
+        "en": "Phenotypic research concerns the observed response of microorganisms to antibiotics and how that response appears in chip images."
       },
       "keywords": [
         "抗藥性表現型",
@@ -3814,8 +3821,8 @@
         "en": "What is the genotypic resistance research direction?"
       },
       "answer": {
-        "zh": "基因型方向以抗藥性相關基因為研究標的，探索核酸檢測與微流體整合，分析基因訊號並評估定性或定量檢測。實際標的與方法依研究進度調整。",
-        "en": "The genotypic direction targets resistance-associated genes and explores integrating nucleic acid detection with microfluidics for qualitative or quantitative assessment. Specific targets and methods evolve with the research."
+        "zh": "基因型研究關注與抗藥性有關的基因資訊。團隊把它與表現型結果的關係列為延伸研究方向。",
+        "en": "Genotypic research concerns genetic information associated with resistance. Its relationship to phenotypic results is an additional research interest for our group."
       },
       "keywords": [
         "抗藥性基因",
@@ -3859,8 +3866,8 @@
         "en": "How are resistance research signals read?"
       },
       "answer": {
-        "zh": "研究規劃依反應特性使用光譜或機器視覺進行定性與定量分析，並整合自動化二維掃描與影像擷取。AI 模型訓練與驗證將視學生研究進度及影像資料準備情形評估。",
-        "en": "The research explores spectral measurements or computer vision for qualitative and quantitative analysis and plans automated two-dimensional scanning and imaging. AI model training and validation will be evaluated according to student progress and image-data readiness."
+        "zh": "目前以影像判讀為主，也關注光譜與影像能提供哪些互補資訊。自動化影像擷取仍在規劃中。",
+        "en": "Our main focus is image interpretation. We are also interested in how spectral and imaging information complement one another. Automated image acquisition is in the planning stage."
       },
       "keywords": [
         "抗藥性光譜",

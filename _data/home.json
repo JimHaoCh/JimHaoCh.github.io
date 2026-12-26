@@ -1,6 +1,8 @@
 {
   "hero_zh": "從微尺度流動，\n解讀生命訊息。",
   "hero_en": "Decoding life’s messages through micro-scale flows.",
+  "intro_zh": "百洑傳息實驗室隸屬陽明交大醫技系。我們研究微流體與生物感測在臨床微生物檢驗上的應用，目前著重抗生素感受性的判讀。",
+  "intro_en": "At NYCU, we study how microfluidics and biosensors can help clinical microbiology labs interpret antimicrobial susceptibility tests.",
   "blocks": {
     "about_1": {
       "zh": "百洑傳息實驗室成立於 2026 年，隸屬國立陽明交通大學醫學生物技術暨檢驗學系。我們以微流體與生物感測為主要研究技術，研究臨床微生物檢驗、檢體前處理及診斷儀器。",
@@ -31,8 +33,8 @@
       "en": "Our methods include microfabrication, microfluidic device design, biosensing and instrument integration."
     },
     "research_1": {
-      "zh": "以下四項研究由張鈞豪與合作者在實驗室成立前完成。展開可查看圖表及原始論文。",
-      "en": "Chun-Hao Chang and colleagues completed these studies before the lab opened. Expand each entry for figures and the original paper."
+      "zh": "這四項研究由張鈞豪與合作者在百洑傳息實驗室成立前完成。各篇附原論文與圖表。",
+      "en": "Chun-Hao Chang and colleagues completed these four studies before the lab opened. Each entry links to the original paper and includes figures."
     },
     "research_2": {
       "zh": "呼氣冷凝液（EBC）提供呼吸道檢體與代謝物分析的途徑。這項研究將吸熱反應微流體與分枝狀仿生親水薄膜整合於口罩中：微流體控制水與硝酸銨接觸，產生降溫；薄膜引導冷凝液流向採集區，再以液相層析質譜（LC–MS）分析咖啡因與尼古丁。",
@@ -47,8 +49,8 @@
       "en": "High sputum viscosity complicates mixing, transfer and cell concentration. This study places vertical bubble arrays in a microchannel and drives the bubbles acoustically to create microstreaming that mixes sputum with liquefaction reagents. Liquid transport, acoustic actuation and a microcontroller were integrated into an automated system. Processed specimens were used for cell concentration and smear evaluation."
     },
     "research_5": {
-      "zh": "研究針對臨床檢體前處理設計封閉式混合模組，並以黏液模型及真實痰液測試液化與抹片表現。實驗結果呈現的是檢體處理與細胞觀察效能，臨床診斷效益仍需相應的臨床驗證。",
-      "en": "A closed mixing module addresses a clinical specimen-preparation step. Mucin models and real sputum were used to evaluate liquefaction and smear performance. The reported evidence concerns specimen processing and cellular observation; clinical diagnostic benefit requires corresponding clinical validation."
+      "zh": "以實際痰液檢體測試時，研究團隊觀察到經裝置處理並濃縮後，抹片上可見的細胞密度較高。",
+      "en": "In tests with sputum specimens, the researchers observed a higher density of cells on smears after processing and concentration."
     },
     "research_6": {
       "zh": "研究將尼龍濾膜嵌入離心微流體晶片，利用旋轉將水樣中的細菌集中於濾膜。活菌的代謝反應使 WST-8 生成橙色 formazan，訊號留在濾膜上，以目視或手機影像讀取。手持風扇提供旋轉驅動，充電式暖手器提供反應所需熱源，形成定點檢測平台。",
@@ -71,8 +73,8 @@
       "en": "Chun-Hao Chang is a licensed medical laboratory scientist and former biochip engineer. He earned his Ph.D. in electrical engineering at NYCU and joined the department in 2026."
     },
     "pi_2": {
-      "zh": "他的研究涵蓋呼氣採集、痰液前處理與微流體細菌檢測。目前帶領團隊研究微生物對抗生素的反應。",
-      "en": "His work spans breath collection, sputum preparation and microfluidic detection of bacteria. His group now studies microbial responses to antibiotics."
+      "zh": "過去與合作者研究呼氣採集、痰液前處理及水樣活菌檢測，現帶領團隊研究微流體量測與抗生素感受性判讀。",
+      "en": "His earlier collaborations covered breath collection, sputum preparation and detection of live bacteria in water. His group now studies how microfluidic measurements relate to antimicrobial susceptibility."
     },
     "pi_3": {
       "zh": "國立陽明交通大學 電機學院｜電機工程學系（生醫組）博士",
@@ -131,36 +133,36 @@
       "en": "Exploring microfluidics, biosensing and diagnostic technologies together."
     },
     "join_1": {
-      "zh": "醫學檢驗相關背景的學生，能從熟悉的採檢、前處理、反應、讀值與品管出發，把臨床需求轉成系統規格。我們重視從設計到製作、測試與驗證的實作訓練，並以體外診斷與可攜式檢測作為應用方向。",
-      "en": "Students with a Medical Laboratory Science background can build on sampling, pretreatment, reactions, readout and quality control to translate clinical requirements into system specifications. Training covers design, fabrication, testing and validation, with IVD and portable testing as application directions."
+      "zh": "有醫檢背景的同學可以從實習或課堂上遇到的問題開始，例如採檢量不足，或影像不容易判讀。研究訓練涵蓋晶片設計、原型製作與測試，題目依個人背景及研究進度安排。",
+      "en": "Students can start with an issue they encountered in class or during a clinical placement, such as limited specimen volume or images that are hard to interpret. Training covers chip design, prototyping and testing. Projects reflect each student’s background and progress."
     },
     "join_2": {
-      "zh": "微流體操作原理、流程規劃、晶片測試與優化，將檢驗流程晶片化與自動化。",
-      "en": "Microfluidic operating principles, workflow planning, chip testing and optimization for miniaturized and automated laboratory procedures."
+      "zh": "設計微流道並測試晶片，觀察液體在不同設計中的流動情形。",
+      "en": "Design and test microfluidic chips, then compare how liquid moves through different layouts."
     },
     "join_3": {
-      "zh": "從設計到製作的微影、蝕刻、薄膜與表面處理實作，理解製程對檢測效能的影響。",
-      "en": "Design-to-fabrication concepts and practice in lithography, etching, thin films and surface processing, linking fabrication to assay performance."
+      "zh": "透過微影、蝕刻等實作，了解製程如何影響元件表現。",
+      "en": "Explore how fabrication choices affect device performance through hands-on work with lithography and etching."
     },
     "join_4": {
-      "zh": "把臨床需求轉成規格，再將規格轉成可量測、可判讀、可驗證的系統與數據。",
-      "en": "Translate clinical needs into specifications, then into measurable, interpretable and validated systems and data."
+      "zh": "依檢體量、讀取時間等實際限制，訂出可量測的設計規格。",
+      "en": "Translate practical limits such as specimen volume and readout time into measurable design specifications."
     },
     "join_5": {
-      "zh": "系統整合、可靠度與干擾評估、流程可行性，以及產品導向的驗證方法。",
-      "en": "System integration, reliability, interference evaluation, workflow feasibility and product-oriented verification."
+      "zh": "整合晶片與儀器，評估量測結果的重複性與可能的干擾。",
+      "en": "Integrate chips and instruments, assess measurement repeatability and identify possible sources of interference."
     },
     "join_6": {
       "zh": "也歡迎醫學工程背景的學生合作。若你的專長在感測器、電子／訊號處理、機構設計、材料與製程或系統整合，可與你及你的指導老師共同規劃專題研究，結合醫檢需求與工程實作。",
       "en": "Biomedical Engineering students are welcome to collaborate. Projects can be planned with you and your primary supervisor through a co-advisor model, drawing on strengths in sensors, electronics and signal processing, mechanical design, materials and fabrication, or system integration."
     },
     "publications_1": {
-      "zh": "著作清單依系上教師介紹整理，完整書目請見各篇論文。",
-      "en": "This list draws on the faculty profile. Each DOI links to the original publication."
+      "zh": "書目更新於 2026 年 12 月。各篇 DOI 連至期刊原文。",
+      "en": "Bibliography updated in December 2026. Each DOI links to the journal article."
     },
     "questions_1": {
-      "zh": "百洑傳息實驗室以微流體、生物感測與體外診斷為核心。目前研究包括整合微流體與表現型、基因型微生物抗藥性檢測，網站亦介紹主持人於實驗室成立前參與的呼氣採集、聲學微流體、活菌檢測及 Au/SiC 光催化研究。",
-      "en": "Bioflumen & Xensor Lab focuses on microfluidics, biosensing and in vitro diagnostics. Current work includes microfluidic phenotypic and genotypic antimicrobial resistance detection. Featured past studies in which the PI participated before the lab was established cover breath sampling, acoustic microfluidics, viable-bacteria detection and Au/SiC photocatalysis."
+      "zh": "目前的研究以臨床微生物檢驗為主，探討微流體晶片上的影像能否用來判讀抗生素感受性。研究所用的技術包括微流體設計、生物感測與儀器自動化。呼氣採集、痰液前處理及水樣活菌檢測等研究則是主持人過去與合作者完成的工作。",
+      "en": "Our current research asks how images from microfluidic chips can inform antimicrobial susceptibility testing in clinical microbiology. We use microfluidics, biosensing and instrument automation. The PI’s earlier work with collaborators includes breath collection, sputum preparation and detection of live bacteria in water."
     },
     "questions_2": {
       "zh": "請在下方聯絡表單選擇產學合作或研究合作，填寫單位、聯絡 Email，以及研究問題或合作構想。亦可直接寄信至 jimhao@nycu.edu.tw。",

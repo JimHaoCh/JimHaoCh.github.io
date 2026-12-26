@@ -39,8 +39,8 @@
     "id": "microbial-amr-research",
     "question_zh": "微生物檢測與抗藥性研究有哪些合作切入點？",
     "question_en": "What collaboration topics are relevant to microbial detection and antimicrobial resistance?",
-    "answer_zh": "可討論樣本處理、不同抗菌藥物條件下的微生物反應觀察、晶片訊號讀取與資料分析。目前的抗藥性研究由表現型與基因型兩個方向探索。研究樣本、對照方法、判讀指標與測試範圍，需要在合作前共同界定。",
-    "answer_en": "Potential topics include sample handling, microbial response monitoring under different antimicrobial conditions, chip readout and data analysis. Current antimicrobial resistance research explores phenotypic and genotypic approaches. Samples, reference methods, interpretation criteria and study scope need to be defined together before a project begins.",
+    "answer_zh": "可討論樣本處理、不同抗菌藥物條件下的微生物反應觀察、晶片訊號讀取與資料分析。團隊目前以表現型判讀為主，基因型研究是延伸方向。研究樣本、對照方法、判讀指標與測試範圍，需要在合作前共同界定。",
+    "answer_en": "Potential topics include sample handling, microbial response monitoring under different antimicrobial conditions, chip readout and data analysis. Our current focus is phenotypic interpretation, with genotype as a related research interest. Samples, reference methods, interpretation criteria and study scope need to be defined together before a project begins.",
     "source_label": "進行中的微流體抗藥性研究 / Ongoing microfluidic antimicrobial resistance research",
     "source_href": "/#current-amr"
   },

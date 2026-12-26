@@ -187,9 +187,23 @@ document.querySelectorAll('.study-preview').forEach(study => {
   // A fresh load on Back must reopen the study even if it was expanded by hand.
   study.querySelector('.study-role')?.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    if (study.open && location.hash !== '#' + study.id) {
-      history.replaceState(history.state, '', '#' + study.id);
+    if (study.open) {
+      history.replaceState({...history.state, returnStudy: study.id}, '', '#' + study.id);
     }
+  });
+});
+// A browser can restore the old scroll offset after the study has reopened.
+window.addEventListener('pageshow', () => {
+  const id = history.state?.returnStudy;
+  if (!id || location.hash !== '#' + id) return;
+  const {returnStudy, ...rest} = history.state;
+  history.replaceState(rest, '');
+  const study = document.getElementById(id);
+  if (!study?.classList.contains('study-preview')) return;
+  requestAnimationFrame(() => {
+    if (location.hash !== '#' + id) return;
+    const top = study.getBoundingClientRect().top;
+    if (top < (pageHeader?.offsetHeight || 0) || top >= innerHeight) scrollToAnchor(study, false);
   });
 });
 updateScrollUI();

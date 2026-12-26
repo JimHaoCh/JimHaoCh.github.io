@@ -542,6 +542,12 @@ content:
   - name: hero_en
     label: 首頁英文標語
     type: text
+  - name: intro_zh
+    label: 首頁研究簡介（中文）
+    type: text
+  - name: intro_en
+    label: 首頁研究簡介（英文）
+    type: text
   - name: blocks
     label: 各區段中英文內容
     type: object
@@ -1231,7 +1237,7 @@ content:
           switcher: false
           media: images
     - name: publications_1
-      label: 著作區說明 · 段落 1
+      label: 書目更新日期與說明
       type: object
       fields:
       - name: zh

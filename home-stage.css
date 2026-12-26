@@ -15,6 +15,10 @@
 .bx-stage .hero-lead{font-size:clamp(18px,1.63vw,24px);font-weight:500;margin-top:clamp(18px,2vw,30px);letter-spacing:.035em;line-height:1.6}
 .bx-stage .hero-lead br,.bx-stage .hero-en br{display:none}
 .bx-stage .hero-en{font-size:clamp(15px,1.18vw,17px);line-height:1.55;max-width:38em;margin:4px 0 0;color:#516780;letter-spacing:normal}
+.bx-stage .stage-intro{margin-top:16px;max-width:34em}
+.bx-stage .stage-intro p{font:400 16px/1.72 var(--sans);color:var(--ink);margin:0;text-wrap:pretty}
+.bx-stage .stage-intro p[lang=en]{font-size:14px;line-height:1.55;color:#516780;margin:5px 0 0}
+@media(max-width:560px){.bx-stage .stage-intro{margin-top:13px}.bx-stage .stage-intro p{font-size:15px}}
 .bx-stage .hero-pi{display:inline-flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap;color:var(--navy);font-size:17px;font-weight:600;line-height:1.55;letter-spacing:.01em;margin-top:clamp(15px,1.6vw,24px);text-decoration:none}
 .bx-stage .hero-pi span{font-size:14px;font-weight:400;color:#455f7f;line-height:1.55;margin:0}
 .bx-stage .hero-actions.visitor-actions{margin-top:clamp(20px,2.05vw,31px);gap:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}

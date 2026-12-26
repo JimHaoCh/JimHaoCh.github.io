@@ -42,8 +42,8 @@
       "topic_id": "amr",
       "title_zh": "微流體與微生物抗藥性",
       "title_en": "Microfluidics and antimicrobial resistance",
-      "body_zh": "目前研究探索在微流體平台中觀察微生物對抗菌藥物的反應，並發展抗藥性相關基因的檢測方向。微生物學、分子生物學及醫學檢驗背景，可對應培養條件、檢測標的與驗證設計等問題。方法、設備配置與驗證範圍仍依研究進度調整。",
-      "body_en": "Current work explores microbial responses to antimicrobial agents in microfluidic platforms, alongside detection approaches for resistance-associated genes. Microbiology, molecular biology and laboratory science backgrounds connect with questions about culture conditions, detection targets and validation design. Methods, equipment configurations and validation scope continue to develop with the research.",
+      "body_zh": "這個方向適合對微生物學、分子生物學或醫學檢驗有興趣的同學。團隊目前關注如何判讀晶片影像中的微生物反應，並將抗藥性相關基因列為延伸方向。",
+      "body_en": "This area suits students interested in microbiology, molecular biology or laboratory medicine. Our current work focuses on interpreting microbial responses in chip images. Resistance genes are a related research interest.",
       "href": "./#current-amr",
       "label_zh": "了解進行中的抗藥性研究",
       "label_en": "Read about current AMR research",
@@ -54,8 +54,8 @@
           "href": "/#amr-phenotype"
         },
         {
-          "label_zh": "抗藥性相關基因檢測｜進行中方向",
-          "label_en": "Resistance-associated gene detection | Current direction",
+          "label_zh": "抗藥性相關基因｜延伸方向",
+          "label_en": "Resistance genes | Related interest",
           "href": "/#amr-genotype"
         },
         {
@@ -64,8 +64,8 @@
           "label_en": "Sketch · Image records"
         }
       ],
-      "discussion_zh": "可先討論要觀察哪些生長或反應變化、需要何種對照，以及如何區分表現型訊號與基因資訊。研究標的與實驗條件再依目前計畫確認。",
-      "discussion_en": "Discuss which growth or response changes to observe, the controls they require, and how phenotypic signals differ from genetic information. Targets and experimental conditions would be confirmed within the current research plan.",
+      "discussion_zh": "可以從你在課堂或實習中遇到的判讀問題談起，再和老師討論適合的專題範圍。",
+      "discussion_en": "Bring an interpretation question from a course or clinical placement and discuss the scope of your project with the PI.",
       "starter_resource": {
         "label_zh": "MIC 與 Checkerboard 教學",
         "label_en": "MIC and checkerboard teaching tool",

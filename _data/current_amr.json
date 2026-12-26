@@ -1,16 +1,16 @@
 {
-  "title_zh": "微流體與抗生素感受性研究",
-  "title_en": "Microfluidics and antimicrobial susceptibility",
-  "intro_zh": "我們研究晶片影像能否反映微生物對抗生素的反應。團隊已製作微井晶片原型，並公開多幫浦控制軟體的原始碼。晶片的臨床檢驗效能仍待驗證。",
-  "intro_en": "We study how well images from a chip reflect microbial responses to antibiotics. We have built a microwell chip prototype and released the source code for our pump controller. The chip’s clinical performance remains to be established.",
-  "phenotype_zh": "在不同抗菌藥物條件下觀察微生物的生長或反應變化，探索以微流體分析微生物抗藥性表現及多種藥物的反應。",
-  "phenotype_en": "Observe changes in microbial growth or response under different antimicrobial conditions, exploring microfluidic analysis of resistance phenotypes and responses to multiple agents.",
-  "genotype_zh": "以抗藥性相關基因為研究標的，探索核酸檢測與微流體平台的整合，分析基因訊號，並評估定性或定量檢測的可能性。",
-  "genotype_en": "Target resistance-associated genes and explore integration of nucleic acid detection with microfluidic platforms, analyzing genetic signals for qualitative or quantitative assessment.",
+  "title_zh": "微流體與抗生素感受性判讀",
+  "title_en": "Microfluidics and antimicrobial susceptibility testing",
+  "intro_zh": "我們想了解，晶片影像所記錄的微生物反應，能否用來判讀抗生素感受性。團隊已製作微井晶片原型，也開發了控制多台幫浦的軟體。",
+  "intro_en": "We study whether microbial responses recorded in chip images can inform antimicrobial susceptibility testing. Our team has built a microwell chip prototype and developed software to control multiple pumps.",
+  "phenotype_zh": "目前著重微生物對抗生素的反應，以及晶片影像能提供哪些判讀資訊。",
+  "phenotype_en": "Our current work focuses on microbial responses to antibiotics and what chip images can tell us about those responses.",
+  "genotype_zh": "抗藥性相關基因是團隊感興趣的延伸方向，探討基因資訊與表現型結果之間的關係。",
+  "genotype_en": "An additional research interest is how information about resistance genes relates to observed phenotypes.",
   "readout_zh": "我們探討光譜與影像能提供哪些互補資訊，以及這些訊號與檢驗結果的關係。",
   "readout_en": "We are investigating how spectral and imaging data complement each other and how these signals relate to test results.",
-  "automation_zh": "團隊規劃以自動化掃描記錄晶片影像。是否進一步使用 AI，將視研究進度、影像資料量與標註情形而定。",
-  "automation_en": "We plan to automate image acquisition. Any future use of AI will depend on research progress, the available images and their annotations.",
-  "status_zh": "目前仍在研究階段。概念圖中的裝置與訊號僅供說明。",
-  "status_en": "This work is in progress. The device and signals in the illustration are conceptual."
+  "automation_zh": "團隊規劃自動記錄晶片影像。未來是否採用 AI 輔助判讀，取決於研究問題及可用的標註資料。",
+  "automation_en": "We plan to automate image capture. Whether AI can assist interpretation will depend on the question and the labelled data available.",
+  "status_zh": "圖中的裝置與訊號為研究構想示意。",
+  "status_en": "The illustration shows a proposed device and illustrative signals."
 }

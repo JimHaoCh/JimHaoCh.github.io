@@ -11,7 +11,7 @@
     </nav>
   </div>
   <details class="amr-more">
-    <summary>研究方向與概念圖 <span lang="en">Research topics and illustration</span></summary>
+    <summary>研究技術與延伸方向 <span lang="en">Methods and related interests</span></summary>
     <figure class="current-amr__figure">
       <button type="button" class="image-button" aria-label="放大微生物抗藥性研究概念圖" data-image="/assets/current-amr-concept.webp" data-caption="微流體整合微生物抗藥性研究概念示意 / Microfluidic antimicrobial resistance research concept">
         <img src="/assets/current-amr-concept.webp" width="1752" height="897" alt="微流體晶片置於二維掃描載台，概念性呈現微生物與抗藥性基因的訊號讀取" loading="lazy" decoding="async">
@@ -19,17 +19,17 @@
       <figcaption>研究概念示意 · AI-generated conceptual illustration · 點圖放大<span lang="en">Chip geometry, scanner configuration and signals are illustrative.</span></figcaption>
     </figure>
     <div class="current-amr__body">
-      <div class="current-amr__section-heading"><div><p>01 / DUAL APPROACH</p><h4>兩條檢測方向<span lang="en">Two complementary approaches</span></h4></div><span>MICROFLUIDICS × AMR</span></div>
+      <div class="current-amr__section-heading"><div><p>01 / RESEARCH TOPICS</p><h4>目前研究與延伸方向<span lang="en">Current focus and related interests</span></h4></div><span>MICROFLUIDICS × AMR</span></div>
       <div class="current-amr__tracks">
         <section class="current-amr__track current-amr__track--blue" id="amr-phenotype">
           <p class="current-amr__track-num">01 <span>PHENOTYPIC</span></p>
-          <h5>表現型檢測<span lang="en">Phenotypic assessment</span></h5>
+          <h5>表現型判讀<span lang="en">Phenotypic assessment</span></h5>
           <p lang="zh-Hant">{{ current_amr.phenotype_zh | escape }}</p>
           <p lang="en">{{ current_amr.phenotype_en | escape }}</p>
         </section>
         <section class="current-amr__track current-amr__track--orange" id="amr-genotype">
           <p class="current-amr__track-num">02 <span>GENOTYPIC</span></p>
-          <h5>基因型檢測<span lang="en">Genotypic detection</span></h5>
+          <h5>基因型與表現型的關係<span lang="en">Genotype and phenotype</span></h5>
           <p lang="zh-Hant">{{ current_amr.genotype_zh | escape }}</p>
           <p lang="en">{{ current_amr.genotype_en | escape }}</p>
         </section>
@@ -37,7 +37,7 @@
       <div class="current-amr__readout" id="amr-readout">
         <div class="current-amr__section-heading"><div><p>02 / SIGNAL &amp; ANALYSIS</p><h4>光譜與影像判讀<span lang="en">Spectral and image analysis</span></h4></div></div>
         <ol class="current-amr__steps">
-          <li><span>01</span><strong>微流體雙軌檢測<small>Phenotype / genotype</small></strong></li>
+          <li><span>01</span><strong>微流體量測<small>Microfluidic measurements</small></strong></li>
           <li><span>02</span><strong>光譜或影像讀取<small>Spectral / image readout</small></strong></li>
           <li><span>03</span><strong>定性與定量分析<small>Qualitative / quantitative</small></strong></li>
         </ol>
@@ -45,7 +45,7 @@
       </div>
       <div class="current-amr__automation">
         <div class="current-amr__automation-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="6" stroke="currentColor" stroke-width="1.7"/><path d="M15 19h18M15 24h18M15 29h18M19 14v20M24 14v20M29 14v20" stroke="currentColor" stroke-width="1.2" opacity=".6"/><path d="M11 36h8M11 36v-8M37 12h-8M37 12v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
-        <div><p class="current-amr__automation-eyebrow">03 / IMAGING &amp; AI</p><h4>自動化二維掃描與 AI 探索<span lang="en">Automated 2D imaging &amp; AI exploration</span></h4><div class="bilingual"><p lang="zh-Hant">{{ current_amr.automation_zh | escape }}</p><p lang="en">{{ current_amr.automation_en | escape }}</p></div></div>
+        <div><p class="current-amr__automation-eyebrow">03 / INSTRUMENTATION</p><h4>影像擷取自動化<span lang="en">Automated image acquisition</span></h4><div class="bilingual"><p lang="zh-Hant">{{ current_amr.automation_zh | escape }}</p><p lang="en">{{ current_amr.automation_en | escape }}</p></div></div>
       </div>
       <div class="current-amr__note bilingual"><p lang="zh-Hant">{{ current_amr.status_zh | escape }}</p><p lang="en">{{ current_amr.status_en | escape }}</p></div>
     </div>

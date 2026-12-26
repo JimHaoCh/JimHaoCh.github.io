@@ -46,13 +46,13 @@
 .profile-section h3>span[lang=en] { font-size:19px }
 .profile-split { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); align-items:start; gap:clamp(32px,5vw,76px) }
 .profile-project a span { display:block; margin:4px 0 0; font-size:14px; font-weight:400; color:#4b617d }
-.profile-project { margin-top:0; padding-left:18px; border-left:3px solid #e59541 }
+.profile-project { margin:24px 0; padding-left:18px; border-left:3px solid #e59541 }
 .profile-project h3,#teaching h3 { font-family:var(--sans); margin-top:0 }
 .profile-project h3 { font-size:16px; margin-bottom:3px }
-.profile-project a { display:block; font:550 16px/1.68 var(--sans); color:#1b4d85; text-decoration:none }
+.profile-project a { display:block; width:fit-content; max-width:72ch; font:550 16px/1.68 var(--sans); color:#1b4d85; text-decoration:none }
 .profile-project a:hover,.profile-honours a:hover { text-decoration:underline; text-underline-offset:4px }
 .profile-project small span[lang=en],.profile-honours a span[lang=en] { display:inline; font:inherit; color:inherit }
-.profile-project p { font-size:16px; margin-top:12px }
+.profile-project p { font-size:16px; margin-top:6px }
 .profile-project p[lang=en],.profile-project p span[lang=en],.profile-project p.profile-term { color:#4b617d; font-size:15px }
 .profile-project p.profile-term { margin:3px 0 14px; font-variant-numeric:tabular-nums }
 .profile-project .profile-term span[lang=en] { display:inline-block; margin-left:18px; white-space:nowrap }

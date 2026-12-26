@@ -8,8 +8,8 @@
     "alt_en": "Sputum preparation and the acoustic microfluidic device",
     "title": "黏稠痰液的前處理",
     "title_en": "Preparing sputum for cytology",
-    "summary": "痰液黏稠，細胞不易集中。團隊設計聲學微流體液化裝置，並以抹片觀察評估細胞濃縮效果。臨床診斷效益仍需另行驗證。",
-    "summary_en": "Viscous sputum makes it difficult to concentrate cells. We used an acoustic microfluidic device and examined the resulting smears. The clinical diagnostic benefit remains to be established.",
+    "summary": "我們開發聲學微流體痰液液化裝置，並以實際痰液檢體評估前處理效果。處理後的抹片在顯微鏡下可見較高的細胞密度。",
+    "summary_en": "We developed an acoustic microfluidic device for sputum liquefaction. In tests with sputum specimens, we observed a higher density of cells on smears after processing.",
     "role": "第一作者。我參與方法設計、資料分析、驗證及初稿撰寫。",
     "role_en": "First author. I contributed to methodology, formal analysis, validation and the original draft."
   },
@@ -36,8 +36,8 @@
     "alt_en": "Centrifugal chip, membrane and water testing device",
     "title": "水樣中的活菌訊號",
     "title_en": "Detecting live bacteria in water",
-    "summary": "團隊將濾膜整合到離心微流體晶片，讀取水樣中的活菌訊號，並與菌落計數結果比較。這項研究的驗證範圍限於水樣。",
-    "summary_en": "We integrated a membrane into a centrifugal chip and compared its readout with colony counts. The study evaluated water samples, leaving performance in clinical specimens untested.",
+    "summary": "我們將濾膜整合到離心微流體晶片中，並以校園水樣比較晶片上的活菌訊號與菌落計數結果。",
+    "summary_en": "We integrated a membrane into a centrifugal microfluidic chip and compared its signal for live bacteria with colony counts in water samples collected on campus.",
     "role": "我與 Chih-Ling Wang 同等貢獻，兩人共同列名第一作者。",
     "role_en": "Chih-Ling Wang and I shared first authorship and contributed equally."
   }

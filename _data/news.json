@@ -20,25 +20,27 @@
     "published": true
   },
   {
-    "title": "賀!!!實驗室於 8/17 正式成立於 生醫工程館 2樓 223室",
+    "title": "百洑傳息實驗室成立",
     "date": "2026-08-17",
-    "body": "<p>PI 搬儀器搬得腰酸背痛，終於完成了實驗室初步建置，每天都好累，好想睡覺嗚嗚嗚</p>",
-    "body_en": "<p>We finished the first round of setting up the lab on August 17. After moving all those instruments, the PI was ready for a very long nap.</p>",
+    "body": "<p>百洑傳息實驗室於 8 月 17 日在陽明校區生醫工程館 2 樓 223 室正式成立。</p>",
+    "body_en": "<p>The lab opened on August 17 in Room 223 of the Biomedical Engineering Building on NYCU’s Yang Ming campus.</p>",
     "image": "/assets/uploads/img2745.jpg",
     "published": true,
     "slug": "lab-opening",
     "category": "life",
-    "title_en": "The lab opens in Room 223, Biomedical Engineering Building"
+    "title_en": "Bioflumen & Xensor Lab opens at NYCU",
+    "image_alt": "生醫工程館 223 室的百洑傳息實驗室門牌與入口 / Lab entrance and door sign, Room 223"
   },
   {
-    "title": "實驗室舉辦之生醫感測醫療器材工作坊圓滿成功",
+    "title": "2026 生物智慧感測醫療器材工作坊",
     "date": "2026-09-09",
-    "body": "<p>9 月 9 日，陽明校區生醫工程館舉辦「2026 生物智慧感測醫療器材工作坊」。當天的議題涵蓋半導體氣體感測、光學生物感測、電化學免疫分析與微流體醫檢。</p><p>PI邀了好多交大校區的大咖老師，很累，累到多長了白頭髮，但沒關係，生醫感測豪好玩，同學們都喜歡～</p><p>延伸練習｜兩種方法數出相同數量的粒子，能證明兩者都辨識正確嗎？用我們後來製作的合成影像練習，逐一檢查哪些位置被漏掉或多算。</p><p><a href=\"https://mditc.nycu.edu.tw/news_detail/165\" target=\"_blank\" rel=\"noopener\">校方活動公告 ↗</a>　<a href=\"/virtual-lab.html#challenge\">試做影像判讀題 →</a></p>",
-    "body_en": "<p>The September 9 workshop at NYCU’s Yang Ming campus brought semiconductor gas sensors, optical biosensing, electrochemical immunoassays and microfluidics into one conversation. Organizing it may have cost the PI a few grey hairs, but seeing students enjoy the science made it worthwhile.</p><p>In a follow-up activity, two methods report the same particle count. Can you find what each missed or counted twice?</p><p><a href=\"https://mditc.nycu.edu.tw/news_detail/165\" target=\"_blank\" rel=\"noopener\">Event notice in Chinese ↗</a>　<a href=\"/virtual-lab.html#challenge\">Try the image challenge →</a></p>",
+    "body": "<p>9 月 9 日，工作坊在陽明校區生醫工程館舉行。講者介紹半導體氣體感測、光學生物感測、電化學免疫分析及微流體在醫學檢驗上的應用。</p><p><a href=\"https://mditc.nycu.edu.tw/news_detail/165\" target=\"_blank\" rel=\"noopener\">校方活動公告 ↗</a>　<a href=\"/virtual-lab.html#challenge\">延伸練習｜影像判讀 →</a></p>",
+    "body_en": "<p>On September 9, the workshop took place at the Biomedical Engineering Building on NYCU’s Yang Ming campus. Speakers discussed semiconductor gas sensors, optical biosensing, electrochemical immunoassays and microfluidics in laboratory medicine.</p><p><a href=\"https://mditc.nycu.edu.tw/news_detail/165\" target=\"_blank\" rel=\"noopener\">Event notice in Chinese ↗</a>　<a href=\"/virtual-lab.html#challenge\">Image interpretation exercise →</a></p>",
     "image": "/assets/uploads/img2751.jpeg",
     "published": true,
     "slug": "biosensing-workshop",
     "category": "collaboration",
-    "title_en": "A look back at the biosensing and medical devices workshop"
+    "title_en": "2026 Workshop on Biosensing for Medical Devices",
+    "image_alt": "2026 生物智慧感測醫療器材工作坊議程海報 / Programme for the 2026 Workshop on Biosensing for Medical Devices"
   }
 ]
